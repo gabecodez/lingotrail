@@ -14,12 +14,19 @@ import { grammar } from './grammar.js';
 import { cue, setSoundEnabled, soundEnabled } from './sound.js';
 import { isNative, request, speakOnDevice, stopSpeech } from './platform.js';
 
-if (location.hostname === 'gabecodez.github.io') {
+const publicSite = !isNative && location.origin === 'https://gabecodez.github.io' && location.pathname.startsWith('/lingotrail/');
+if (publicSite) {
   const beacon = document.createElement('script');
   beacon.type = 'module';
   beacon.src = 'https://static.cloudflareinsights.com/beacon.min.js';
   beacon.dataset.cfBeacon = JSON.stringify({ token: '36ef973e33aa4863bb3443e5e3e0b329' });
   document.head.append(beacon);
+
+  const ads = document.createElement('script');
+  ads.async = true;
+  ads.crossOrigin = 'anonymous';
+  ads.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7669980320440394';
+  document.head.append(ads);
 }
 
 const icons = {
@@ -450,7 +457,8 @@ function settingsView() {
         <button type="button" class="sound-toggle" role="switch" aria-label="Sound effects" aria-checked="${soundEnabled()}" ${action('toggle-sound')}><span></span></button>
       </div>
       <button type="submit" class="button primary">Save settings</button>
-    </form>`;
+    </form>
+    ${publicSite ? '<p><a href="https://gabecodez.github.io/privacy.html">Privacy and ads</a></p>' : ''}`;
 }
 function shuffle(items) {
   const copy = [...items];
