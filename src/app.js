@@ -14,6 +14,14 @@ import { grammar } from './grammar.js';
 import { cue, setSoundEnabled, soundEnabled } from './sound.js';
 import { isNative, request, speakOnDevice, stopSpeech } from './platform.js';
 
+if (location.hostname === 'gabecodez.github.io') {
+  const beacon = document.createElement('script');
+  beacon.type = 'module';
+  beacon.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+  beacon.dataset.cfBeacon = JSON.stringify({ token: '36ef973e33aa4863bb3443e5e3e0b329' });
+  document.head.append(beacon);
+}
+
 const icons = {
   'arrow-right': ArrowRight,
   'audio-lines': AudioLines, 'bar-chart-3': BarChart3, 'book-open': BookOpen, bookmark: Bookmark,
