@@ -14,7 +14,7 @@ import { grammar } from './grammar.js';
 import { cue, setSoundEnabled, soundEnabled } from './sound.js';
 import { isNative, request, speakOnDevice, stopSpeech } from './platform.js';
 
-const publicSite = !isNative && location.origin === 'https://gabecodez.github.io' && location.pathname.startsWith('/lingotrail/');
+const publicSite = !isNative && location.origin === 'https://lingotrail.net';
 if (publicSite) {
   const beacon = document.createElement('script');
   beacon.type = 'module';
@@ -458,7 +458,7 @@ function settingsView() {
       </div>
       <button type="submit" class="button primary">Save settings</button>
     </form>
-    ${publicSite ? '<p><a href="https://gabecodez.github.io/privacy.html">Privacy and ads</a></p>' : ''}`;
+    ${publicSite ? '<p><a href="https://langcentral.net/privacy/#advertising">Privacy and ads</a></p>' : ''}`;
 }
 function shuffle(items) {
   const copy = [...items];

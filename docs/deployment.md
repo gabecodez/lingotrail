@@ -2,7 +2,7 @@
 
 ## Public web app
 
-The [build workflow](../.github/workflows/build.yml) tests and builds the web app on pull requests and pushes to `main`. Successful web builds on `main` publish `dist-static/` to [GitHub Pages](https://gabecodez.github.io/lingotrail/).
+The [build workflow](../.github/workflows/build.yml) tests and builds the web app on pull requests and pushes to `main`. Successful web builds on `main` publish `dist-static/` to [GitHub Pages](https://lingotrail.net/).
 
 To publish from a fork, enable **GitHub Actions** as the publishing source under **Settings → Pages**, then run **Build and deploy** on `main`. To use another static host, run `npm ci && npm run build:static` and publish the contents of `dist-static/`. [GitHub Pages publishing sources](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
 

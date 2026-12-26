@@ -1,6 +1,6 @@
 # Using LingoTrail
 
-Open [LingoTrail](https://gabecodez.github.io/lingotrail/) and choose Spanish or French from the language menu. In **Settings**, you can change your display name, set a daily XP goal, and mute the answer and completion sounds.
+Open [LingoTrail](https://lingotrail.net/) and choose Spanish or French from the language menu. In **Settings**, you can change your display name, set a daily XP goal, and mute the answer and completion sounds.
 
 ## Lessons and practice
 
