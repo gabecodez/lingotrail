@@ -152,6 +152,7 @@ function render() {
           <div class="main-column">${{ learn: learnView, practice: practiceView, stories: storiesView, grammar: grammarView, words: wordsView, progress: progressView, settings: settingsView }[page]()}</div>
           <aside class="right-rail" aria-label="Learning overview">${questCard()}${streakCard()}${(page === 'learn' ? readingCard() : wordCard())}</aside>
         </main>
+        <footer class="site-credit"><a class="gabe-credit" href="https://gabecodez.dev/"><img src="./gabecodez.png" width="24" height="24" alt="">Made by @gabecodez</a></footer>
       </div>
     `;
   }

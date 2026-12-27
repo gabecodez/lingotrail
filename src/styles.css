@@ -604,3 +604,17 @@ body:has(dialog[open]) { overflow: hidden; }
 .flashcard h2 { margin: 18px 0 12px; font-size: 30px; }
 .flashcard .sentence-audio { margin: 0 auto 22px; }
 .flashcard p { margin-bottom: 18px; }
+
+.gabe-credit {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: inherit;
+  text-decoration: none;
+  white-space: nowrap;
+  font: 600 14px/1.3 system-ui, sans-serif;
+}
+.gabe-credit img { width: 24px; height: 24px; border-radius: 50%; image-rendering: pixelated; }
+.gabe-credit:hover { text-decoration: underline; }
+.site-credit { display: flex; justify-content: center; padding: 20px 0; }
+@media (max-width: 900px) { .site-credit { padding-bottom: calc(96px + env(safe-area-inset-bottom)); } }
