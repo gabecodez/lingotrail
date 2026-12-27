@@ -1,3 +1,4 @@
+import { loadCourse } from './src/courses.js';
 import { createServer } from 'node:http';
 import { randomUUID } from 'node:crypto';
 import { createReadStream, mkdirSync } from 'node:fs';
@@ -63,10 +64,20 @@ function finished(id, course) {
 function stateFor(profile, today) {
   const { id, name, course, goal } = profile;
   const completed = finished(id, course);
+  const paths = db.prepare(`
+    WITH ranked AS (
+      SELECT course, lesson, xp, ROW_NUMBER() OVER (PARTITION BY course ORDER BY created DESC, rowid DESC) AS rank
+      FROM attempts WHERE profile = ? AND mode = 'lesson'
+    )
+    SELECT course, MAX(CASE WHEN rank = 1 THEN lesson END) AS last,
+      COUNT(DISTINCT CASE WHEN xp > 0 THEN lesson END) AS completed
+    FROM ranked GROUP BY course
+  `).all(id);
   const days = db.prepare('SELECT day, SUM(xp) AS xp FROM attempts WHERE profile = ? AND xp > 0 GROUP BY day').all(id);
   const totals = Object.fromEntries(days.map(({ day, xp }) => [day, xp]));
   return {
     name, course, goal, completed, ...activity(totals, today),
+    paths: Object.fromEntries(paths.map(({ course, last, completed }) => [course, { last, completed }])),
     todayLessons: db.prepare("SELECT COUNT(*) AS count FROM attempts WHERE profile = ? AND day = ? AND mode = 'lesson' AND xp > 0").get(id, today).count,
     bookmarks: db.prepare('SELECT word FROM bookmarks WHERE profile = ? AND course = ?').all(id, course).map((row) => row.word),
     readStories: db.prepare('SELECT story FROM readings WHERE profile = ? AND course = ?').all(id, course).map((row) => row.story),
@@ -82,7 +93,7 @@ async function readBody(req) {
   let length = 0;
   for await (const chunk of req) {
     length += chunk.length;
-    if (length > 4096) throw new RequestError(413, 'The request is too large.');
+    if (length > 8192) throw new RequestError(413, 'The request is too large.');
     chunks.push(chunk);
   }
   try {
@@ -134,6 +145,7 @@ async function api(req, res, route) {
   }
   if (req.method !== 'POST') throw new RequestError(404, 'This endpoint does not exist.');
   const body = await readBody(req);
+  await loadCourse(route === '/api/bookmark' ? profile.course : body.course);
   let result;
   if (route === '/api/settings') {
     const settings = readSettings(body);
@@ -161,7 +173,7 @@ async function api(req, res, route) {
 }
 
 const mime = {
-  '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8',
+  '.html': 'text/html; charset=utf-8', '.txt': 'text/plain; charset=utf-8', '.js': 'text/javascript; charset=utf-8',
   '.css': 'text/css; charset=utf-8', '.png': 'image/png', '.webp': 'image/webp',
   '.woff2': 'font/woff2', '.svg': 'image/svg+xml',
 };

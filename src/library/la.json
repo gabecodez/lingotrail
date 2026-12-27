@@ -1,0 +1,1661 @@
+{
+  "units": [
+    {
+      "title": "Shared foundations",
+      "level": "A1",
+      "lessons": [
+        {
+          "id": "path-introductions",
+          "name": "Read a greeting and a short identity statement",
+          "summary": "Use salvē and recognize forms of sum.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Salvē greets one person and salvēte addresses several. Sum means “I am,” es “you are” for one person, and est “is.” Macrons mark vowel length in teaching editions and are commonly absent in source texts.",
+              "examples": [
+                [
+                  "Salvē, amīce!",
+                  "Greetings, friend!"
+                ],
+                [
+                  "Discipulus sum.",
+                  "I am a student."
+                ],
+                [
+                  "Salvēte, amīcī!",
+                  "Greetings, friends!"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which greets several people?",
+            "choices": [
+              "Salvē!",
+              "Salvēte!",
+              "Sum."
+            ],
+            "answer": 1,
+            "explanation": "Salvēte is plural."
+          },
+          "practice": "Greet one person, then greet a group. Read the two greetings with a distinct ending."
+        }
+      ]
+    },
+    {
+      "title": "Classical and Ecclesiastical pronunciation",
+      "level": "A1",
+      "lessons": [
+        {
+          "id": "path-classical-pronunciation",
+          "name": "Read in reconstructed Classical pronunciation",
+          "summary": "Practice hard c and the Classical sound of consonantal v.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "In a common reconstructed Classical convention, c has a k sound even before e or i. Consonantal v is often taught as English w, and ae is pronounced as a diphthong. Length and syllable weight help determine stress.",
+              "examples": [
+                [
+                  "caelum",
+                  "sky, with hard c in this convention"
+                ],
+                [
+                  "Cicerō",
+                  "Cicero, with both c sounds hard"
+                ],
+                [
+                  "vīnum",
+                  "wine, with consonantal v like w"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "How is the first consonant of Cicerō read here?",
+            "choices": [
+              "Like ch in church",
+              "Like k",
+              "Like s"
+            ],
+            "answer": 1,
+            "explanation": "Reconstructed Classical c is hard."
+          },
+          "practice": "Read each word using the Classical convention, then identify the c or v sound."
+        },
+        {
+          "id": "path-ecclesiastical-pronunciation",
+          "name": "Read in Italianate Ecclesiastical pronunciation",
+          "summary": "Practice the soft c, Italianate v, and liturgical reading.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "In the Italianate convention commonly used for Ecclesiastical Latin, c before e, i, ae, or oe is like ch in church. Consonantal v sounds like English v. The c in canto stays hard.",
+              "examples": [
+                [
+                  "caelum",
+                  "heaven or sky, with soft c in this convention"
+                ],
+                [
+                  "cēna",
+                  "supper, with soft c"
+                ],
+                [
+                  "vīnum",
+                  "wine, with v as in English"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which word keeps a hard initial c in Italianate Ecclesiastical Latin?",
+            "choices": [
+              "caelum",
+              "cēna",
+              "canto"
+            ],
+            "answer": 2,
+            "explanation": "The c before a in canto stays hard."
+          },
+          "practice": "Read caelum twice, once in each convention. Then read vīnum and compare the consonantal v."
+        }
+      ]
+    },
+    {
+      "title": "Dictionary skills",
+      "level": "A1",
+      "lessons": [
+        {
+          "id": "path-read-four-principal-parts",
+          "name": "Read a verb’s principal parts",
+          "summary": "Find the dictionary forms that help build present and perfect stems.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "A dictionary often lists first-person present, present infinitive, first-person perfect, and a fourth form such as the supine. Learn the perfect separately. Its stem is not always the present stem with the same ending.",
+              "examples": [
+                [
+                  "amō, amāre, amāvī, amātum",
+                  "I love, to love, I loved, the listed supine"
+                ],
+                [
+                  "legō, legere, lēgī, lēctum",
+                  "I read, to read, I read or have read, the listed supine"
+                ],
+                [
+                  "dō, dare, dedī, datum",
+                  "I give, to give, I gave, the listed supine"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which principal part supplies the form “I gave”?",
+            "choices": [
+              "dō",
+              "dare",
+              "dedī"
+            ],
+            "answer": 2,
+            "explanation": "Dedī is the first-person perfect."
+          },
+          "practice": "Look up one other verb. Identify the infinitive and the first-person perfect before using the trainer."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "A1",
+      "lessons": [
+        {
+          "id": "path-practice-pack-three-everyday-items",
+          "name": "Recognize everyday items",
+          "summary": "Match common words to objects you could carry or use today.",
+          "sections": [
+            {
+              "title": "Vocabulary in this task",
+              "text": "Say each word while picturing its object. Look for accent marks or script features that let you recognize the word again. When there are alternatives, pick one for speaking practice.",
+              "examples": [
+                [
+                  "liber",
+                  "book"
+                ],
+                [
+                  "pānis",
+                  "bread"
+                ],
+                [
+                  "aqua",
+                  "water"
+                ],
+                [
+                  "cibus",
+                  "food"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which entry names bread?",
+            "choices": [
+              "liber",
+              "aqua",
+              "pānis",
+              "cibus"
+            ],
+            "answer": 2,
+            "explanation": "In this set, pānis corresponds to “bread.”"
+          },
+          "practice": "List three items for a study break, then recall each word from the English name. Use the dictionary to check its spelling."
+        }
+      ]
+    },
+    {
+      "title": "Elementary",
+      "level": "A2",
+      "lessons": [
+        {
+          "id": "path-read-subjects-and-objects",
+          "name": "Read subjects and objects from their endings",
+          "summary": "Use case to identify who acts and what they act on.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Puella aquam portat. Aquam puella amīcae dat. Tum amīca ambulat.",
+                  "A girl carries water. The girl gives water to a friend. Then the friend walks."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Puella is the subject of portat. Aquam is accusative in both sentences. Amīcae is dative here and identifies the recipient.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What does the girl give?",
+            "choices": [
+              "Water",
+              "A book",
+              "A friend"
+            ],
+            "answer": 0,
+            "explanation": "Aquam is the direct object of dat."
+          },
+          "practice": "Change the object to librum and explain what stays in the dative."
+        },
+        {
+          "id": "path-describe-background-with-the-imperfect",
+          "name": "Describe background with the imperfect",
+          "summary": "Read an action already in progress beside a completed event.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "In hortō ambulābam, cum amīcus vēnit. Is epistulam portābat. Epistulam lēgī.",
+                  "I was walking in the garden when a friend arrived. He was carrying a letter. I read the letter."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Ambulābam and portābat give ongoing background. Vēnit and lēgī give events that advance this particular story. A translation can make the distinction clear with “was walking” and “arrived.”",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which verb describes what the narrator was doing first?",
+            "choices": [
+              "vēnit",
+              "lēgī",
+              "ambulābam"
+            ],
+            "answer": 2,
+            "explanation": "Ambulābam sets the initial scene in the imperfect."
+          },
+          "practice": "Write two short clauses with one action in progress and one completed event. Try the imperfect forms in the trainer."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "A2",
+      "lessons": [
+        {
+          "id": "path-practice-look-up-a-venue",
+          "name": "Find the right place on a notice",
+          "summary": "Tell public buildings apart and choose the right term for a destination.",
+          "sections": [
+            {
+              "title": "Vocabulary in this task",
+              "text": "Compare the meanings before you turn the nouns into destination phrases. If a form changes in a sentence, write that form next to the dictionary form.",
+              "examples": [
+                [
+                  "bibliothēca",
+                  "library"
+                ],
+                [
+                  "schola, lūdus",
+                  "school"
+                ],
+                [
+                  "forum",
+                  "market"
+                ],
+                [
+                  "domus",
+                  "house"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which entry is the right destination for borrowing a book?",
+            "choices": [
+              "bibliothēca",
+              "schola, lūdus",
+              "forum",
+              "domus"
+            ],
+            "answer": 0,
+            "explanation": "In this set, bibliothēca corresponds to “library.”"
+          },
+          "practice": "Make two short notices for the same event in different places. Give a place and time in each. Then give a friend only one notice and ask them to identify the destination."
+        },
+        {
+          "id": "path-practice-read-a-changed-venue",
+          "name": "Find the time and the new venue",
+          "summary": "Read a short notice and locate its time, place, and the reason for a closure.",
+          "sections": [
+            {
+              "title": "Event notice",
+              "text": "",
+              "examples": [
+                [
+                  "Permūtātiō librōrum hōrā ūndecimā in bibliothēcā fīet. Locus conventūs sub dīvō propter imbrem clausus est.",
+                  "The book exchange will take place at eleven at the library. The outdoor meeting place is closed because of the rain."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Copy the time and the destination from the first sentence. Use the second sentence to identify the place to avoid and the reason it is unavailable.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Hōrā ūndecimā gives a time using the ablative. In bibliothēcā names the location with the ablative after in.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Where and when should a visitor arrive?",
+            "choices": [
+              "Outside at eleven",
+              "At the library in the evening",
+              "At the library at eleven"
+            ],
+            "answer": 2,
+            "explanation": "The first sentence gives eleven at the library. The second sentence rules out the outdoor meeting spot."
+          },
+          "practice": "Write a one-line reminder. Then move the event to the afternoon and change its location. Keep the two versions as separate messages."
+        },
+        {
+          "id": "path-practice-ask-about-a-late-arrival",
+          "name": "Ask a practical follow-up question",
+          "summary": "Pick out a yes/no request in a short message about plans.",
+          "sections": [
+            {
+              "title": "Visitor message",
+              "text": "",
+              "examples": [
+                [
+                  "Hōrā ūndecimā venīre possum, sed amīcus meus serius veniet. Possumusne librōs nostrōs post permūtātiōnem apud mēnsam relinquere?",
+                  "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Find the two arrival times before you read the request. Read the question separately and find the action the writer wants permission to take.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What permission does the writer ask for?",
+            "choices": [
+              "To move the event outside",
+              "To delay the start until the friend arrives",
+              "To leave books at the desk after the exchange"
+            ],
+            "answer": 2,
+            "explanation": "The writer’s friend will arrive later, and the question asks what can happen to their books after the event."
+          },
+          "practice": "Keep the opening sentence. Ask whether your friend can pick up a book at the desk instead. Give one affirmative reply and one polite refusal."
+        }
+      ]
+    },
+    {
+      "title": "Intermediate",
+      "level": "B1",
+      "lessons": [
+        {
+          "id": "path-read-a-classical-description",
+          "name": "Read a Classical geographical opening",
+          "summary": "Use agreement and a passive description to parse a short source.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Gallia est omnis divisa in partes tres.",
+                  "Gaul as a whole is divided into three parts."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Caesar opens De bello Gallico with a passive state. Omnis and divisa agree with Gallia. In with the accusative partes expresses the division into parts.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which word agrees with Gallia to describe its state?",
+            "choices": [
+              "partes",
+              "tres",
+              "divisa"
+            ],
+            "answer": 2,
+            "explanation": "Divisa is feminine singular nominative."
+          },
+          "practice": "Write a short description of a place divided into two or three parts. Mark which words agree with the subject."
+        },
+        {
+          "id": "path-parse-an-ablative-absolute",
+          "name": "Parse an ablative absolute",
+          "summary": "Find the ablative noun and participle that set the scene.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Portīs apertīs, cīvēs in forum vēnērunt. Nūntiō acceptō, magister discipulōs convocāvit.",
+                  "When the gates were opened, the citizens came to the forum. After receiving the message, the teacher summoned the pupils."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Portīs apertīs and nūntiō acceptō each pair an ablative noun with an agreeing participle. The constructions set circumstances for the verbs. Translate with a time or cause phrase as context warrants.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which words form the first ablative absolute?",
+            "choices": [
+              "cīvēs in forum",
+              "portīs apertīs",
+              "forum vēnērunt"
+            ],
+            "answer": 1,
+            "explanation": "The gates and the participle agree in the ablative plural."
+          },
+          "practice": "Translate the passages in two ways, with a subordinate clause and a phrase. Note any change in the implied causal link."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "B1",
+      "lessons": [
+        {
+          "id": "path-practice-retell-a-changed-plan",
+          "name": "Retell a change of plans",
+          "summary": "Connect a reason, a new arrangement, and a visitor’s next step.",
+          "sections": [
+            {
+              "title": "Event notice",
+              "text": "",
+              "examples": [
+                [
+                  "Permūtātiō librōrum hōrā ūndecimā in bibliothēcā fīet. Locus conventūs sub dīvō propter imbrem clausus est.",
+                  "The book exchange will take place at eleven at the library. The outdoor meeting place is closed because of the rain."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Visitor message",
+              "text": "",
+              "examples": [
+                [
+                  "Hōrā ūndecimā venīre possum, sed amīcus meus serius veniet. Possumusne librōs nostrōs post permūtātiōnem apud mēnsam relinquere?",
+                  "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Arrange the facts in order. Start with the outdoor spot becoming unavailable, move to the library arrangement, then add what the visitor needs to find out.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Hōrā ūndecimā gives a time using the ablative. In bibliothēcā names the location with the ablative after in.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which sequence preserves the two sources?",
+            "choices": [
+              "The drop-off is rejected, causing the site to move outside.",
+              "Rain closes the outdoor spot, the exchange is at the library, and a visitor asks about a late drop-off.",
+              "The friend arrives first and decides to close the library."
+            ],
+            "answer": 1,
+            "explanation": "The notice explains the venue and the visitor adds a practical question. Neither announces an answer to that question."
+          },
+          "practice": "Retell the change in three sentences, keeping the reason and the unresolved question. Then add a fourth sentence describing what you would do next."
+        },
+        {
+          "id": "path-practice-answer-with-an-alternative",
+          "name": "Offer an alternative in a reply",
+          "summary": "Write a practical response that acknowledges a difficulty and gives a next step.",
+          "sections": [
+            {
+              "title": "Visitor message",
+              "text": "",
+              "examples": [
+                [
+                  "Hōrā ūndecimā venīre possum, sed amīcus meus serius veniet. Possumusne librōs nostrōs post permūtātiōnem apud mēnsam relinquere?",
+                  "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Separate what you can confirm from what you need to propose. As a writing exercise, assume the desk closes after the exchange and a volunteer can meet the friend at the door.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Given the exercise assumptions, which reply is most helpful?",
+            "choices": [
+              "The desk will be closed, so ask the friend to meet a volunteer at the door.",
+              "Yes, the desk is open all day.",
+              "Thanks for letting us know."
+            ],
+            "answer": 0,
+            "explanation": "This reply answers the request, explains the limit, and offers the available alternative."
+          },
+          "practice": "Write the reply in the course language. Then make a second version in which the visitor is allowed to leave the books but needs to label them."
+        },
+        {
+          "id": "path-practice-recount-results-with-a-limit",
+          "name": "Report what happened and name the limit",
+          "summary": "Use a contrast to distinguish a recorded result from a missing observation.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Quī conventum parāvērunt plūrēs librōs permūtātōs hāc vice in tabulās rettulērunt. Eōs quī spectandī tantum causā vēnērunt nōn numerāvērunt.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Underline the result in the first sentence and the exclusion in the second. Write two connected clauses that give both facts.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Plūrēs modifies librōs, the books being counted. Tantum limits the purpose of those who came only to look.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which contrast is supported?",
+            "choices": [
+              "More books were exchanged, but people who only looked were omitted from the count.",
+              "Fewer books were exchanged, but visits increased.",
+              "More people arrived, so more books were counted."
+            ],
+            "answer": 0,
+            "explanation": "The unit of the recorded result is books. This source also names a group missing from the record."
+          },
+          "practice": "Tell a friend what the organizers found. Use “but” or another natural contrast marker to name the excluded group."
+        }
+      ]
+    },
+    {
+      "title": "Upper intermediate",
+      "level": "B2",
+      "lessons": [
+        {
+          "id": "path-parse-a-liturgical-request",
+          "name": "Parse a liturgical request",
+          "summary": "Recognize a jussive subjunctive and preserve its force in translation.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Fiat voluntas tua, sicut in caelo et in terra.",
+                  "May your will be done, as in heaven so on earth."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "In this line from the Lord’s Prayer, fiat expresses a wish or request. Voluntas is the subject, and sicut introduces the comparison. Compare the force with the indicative fit.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which rendering preserves fiat as a request?",
+            "choices": [
+              "Your will is already done.",
+              "May your will be done.",
+              "Your will was done yesterday."
+            ],
+            "answer": 1,
+            "explanation": "May expresses the jussive force."
+          },
+          "practice": "Read the line in two pronunciation conventions. Then explain how changing fiat to fit would change the meaning."
+        },
+        {
+          "id": "path-read-the-time-of-an-infinitive",
+          "name": "Read relative time in indirect speech",
+          "summary": "Use the infinitive to distinguish earlier, simultaneous, and later events.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Dīcit puellam venīre. Dīcit puellam vēnisse. Dīcit puellam ventūram esse.",
+                  "She says the girl is coming. She says the girl has come. She says the girl will come."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Puellam is the accusative subject in each indirect statement. Venīre is simultaneous relative to dīcit. Vēnisse gives earlier time, and ventūram esse gives later time.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which form makes the coming earlier than the report?",
+            "choices": [
+              "venīre",
+              "vēnisse",
+              "ventūram esse"
+            ],
+            "answer": 1,
+            "explanation": "Vēnisse is the perfect infinitive."
+          },
+          "practice": "Change the reporting verb to dīxit. Translate all three sentences again, preserving each relative time."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "B2",
+      "lessons": [
+        {
+          "id": "path-practice-compare-sign-and-location",
+          "name": "Balance a good location with clearer signs",
+          "summary": "Acknowledge what improved and recommend a proportionate change.",
+          "sections": [
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Mulier quae operam suam ultrō obtulit ait novam aulam facilius invenīrī potuisse, sed nōnnūllōs visitātōrēs titulum legere nōn potuisse. Monet ut proximā vice titulus clārior adhibeātur.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Separate convenience of the room from readability of the sign. State a recommendation that addresses the observed problem while preserving any benefit.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Plūrēs modifies librōs, the books being counted. Tantum limits the purpose of those who came only to look.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which recommendation addresses both points?",
+            "choices": [
+              "Move the exchange outdoors immediately.",
+              "Keep the sign exactly as it is.",
+              "Keep the easier-to-find room and test a clearer sign."
+            ],
+            "answer": 2,
+            "explanation": "The room and the sign are separate parts of the visitor experience. Changing the sign can address the problem without giving up the room’s advantage."
+          },
+          "practice": "Make your recommendation in three sentences. Acknowledge the current sign’s purpose and explain what you would test."
+        },
+        {
+          "id": "path-practice-argue-for-a-better-count",
+          "name": "Argue for a better count",
+          "summary": "Propose a measurement that answers a different question from the original count.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Quī conventum parāvērunt plūrēs librōs permūtātōs hāc vice in tabulās rettulērunt. Eōs quī spectandī tantum causā vēnērunt nōn numerāvērunt.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Mulier quae operam suam ultrō obtulit ait novam aulam facilius invenīrī potuisse, sed nōnnūllōs visitātōrēs titulum legere nōn potuisse. Monet ut proximā vice titulus clārior adhibeātur.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "List two outcomes that the organizers might care about. The record counts exchanges, while the feedback suggests a reason some visitors may have had trouble navigating.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Plūrēs modifies librōs, the books being counted. Tantum limits the purpose of those who came only to look.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which measurement would add information about who visited?",
+            "choices": [
+              "Count each book twice.",
+              "Count arrivals separately from book exchanges.",
+              "Ask staff to estimate the number of signs."
+            ],
+            "answer": 1,
+            "explanation": "A separate arrival count would cover people who came without exchanging a book."
+          },
+          "practice": "Write a short proposal for separate arrival and exchange counts. Include an objection about effort and a way to keep the task manageable."
+        },
+        {
+          "id": "path-practice-anticipate-a-counterargument",
+          "name": "Anticipate a counterargument",
+          "summary": "Answer an objection without overstating the evidence.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Quī conventum parāvērunt plūrēs librōs permūtātōs hāc vice in tabulās rettulērunt. Eōs quī spectandī tantum causā vēnērunt nōn numerāvērunt.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Mulier quae operam suam ultrō obtulit ait novam aulam facilius invenīrī potuisse, sed nōnnūllōs visitātōrēs titulum legere nōn potuisse. Monet ut proximā vice titulus clārior adhibeātur.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Imagine someone says a clearer sign is unnecessary because the exchange count rose. Test whether that evidence actually addresses readability.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Plūrēs modifies librōs, the books being counted. Tantum limits the purpose of those who came only to look.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which reply deals with the objection?",
+            "choices": [
+              "The count proves fewer people could read the sign.",
+              "The exchange count increased, but it does not measure whether visitors could read the sign.",
+              "The count proves the room must be abandoned."
+            ],
+            "answer": 1,
+            "explanation": "Rising exchanges and difficulty reading the sign can coexist. The count measures a different outcome."
+          },
+          "practice": "Write a polite concession followed by a reason to run a small sign test. Say what result would make you change your mind."
+        }
+      ]
+    },
+    {
+      "title": "Advanced",
+      "level": "C1",
+      "lessons": [
+        {
+          "id": "path-compare-purpose-and-result",
+          "name": "Distinguish purpose from result",
+          "summary": "Interpret two ut clauses by examining their framing.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Portas aperuērunt ut cīvēs convenīrent. Tanta autem erat multitūdō ut omnēs in forum intrāre nōn possent.",
+                  "They opened the gates so the citizens could gather. But the crowd was so large that not everyone could enter the forum."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Both clauses use ut with a subjunctive. The first gives the purpose of opening the gates. Tanta supplies the cue for the result in the second sentence.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which clause names an intended objective?",
+            "choices": [
+              "ut cīvēs convenīrent",
+              "ut omnēs in forum intrāre nōn possent",
+              "tanta autem erat multitūdō"
+            ],
+            "answer": 0,
+            "explanation": "Gathering is what the people opening the gates intended."
+          },
+          "practice": "Translate both sentences and explain how the framing disambiguates purpose and result."
+        },
+        {
+          "id": "path-read-an-invitation-in-the-vulgate",
+          "name": "Read an invitation in the Vulgate",
+          "summary": "Identify imperative, address, and promise in a short Ecclesiastical reading.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Venite ad me, omnes qui laboratis et onerati estis, et ego reficiam vos.",
+                  "Come to me, all of you who labor and are burdened, and I will refresh you."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "In Matthew 11:28, venite invites a plural audience to act. The relative clause specifies the audience and reficiam voices a promise. Keep the person speaking visible in a translation so the promise remains attributable.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which verb expresses the promise?",
+            "choices": [
+              "venite",
+              "laboratis",
+              "reficiam"
+            ],
+            "answer": 2,
+            "explanation": "Reficiam is the first-person future."
+          },
+          "practice": "Read the line in the Italianate Ecclesiastical convention. Write one translation for reading aloud and one close rendering that marks the imperative and future."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "C1",
+      "lessons": [
+        {
+          "id": "path-practice-preserve-attribution",
+          "name": "Keep claims attached to their sources",
+          "summary": "Distinguish information in a record from a person’s observation.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Quī conventum parāvērunt plūrēs librōs permūtātōs hāc vice in tabulās rettulērunt. Eōs quī spectandī tantum causā vēnērunt nōn numerāvērunt.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Mulier quae operam suam ultrō obtulit ait novam aulam facilius invenīrī potuisse, sed nōnnūllōs visitātōrēs titulum legere nōn potuisse. Monet ut proximā vice titulus clārior adhibeātur.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Trace each claim to the organizers or the volunteer. Identify where the language formally introduces reported speech or uses a phrase equivalent to “according to.”",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Plūrēs modifies librōs, the books being counted. Tantum limits the purpose of those who came only to look.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which claim is attributed to the volunteer?",
+            "choices": [
+              "Some visitors could not read the sign.",
+              "More books were exchanged.",
+              "Visitors who only looked were omitted from the count."
+            ],
+            "answer": 0,
+            "explanation": "The second source gives the volunteer’s observations. The organizers provide the count and its limit."
+          },
+          "practice": "Write a two-sentence briefing with a distinct attribution for each source. Then rewrite it as an email without changing who said what."
+        },
+        {
+          "id": "path-practice-detect-an-inference-gap",
+          "name": "Detect a gap between evidence and a claim",
+          "summary": "Identify the evidence required to say whether more people attended.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Quī conventum parāvērunt plūrēs librōs permūtātōs hāc vice in tabulās rettulērunt. Eōs quī spectandī tantum causā vēnērunt nōn numerāvērunt.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Mulier quae operam suam ultrō obtulit ait novam aulam facilius invenīrī potuisse, sed nōnnūllōs visitātōrēs titulum legere nōn potuisse. Monet ut proximā vice titulus clārior adhibeātur.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Separate the unit being counted from the population being discussed. Decide whether both the count and the testimony answer the question of overall attendance.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Plūrēs modifies librōs, the books being counted. Tantum limits the purpose of those who came only to look.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What can the sources establish about overall attendance?",
+            "choices": [
+              "They show that every visitor exchanged a book.",
+              "They prove that fewer people came than before.",
+              "They give no complete attendance count."
+            ],
+            "answer": 2,
+            "explanation": "The count covers exchanged books, and the volunteer reports a problem with the sign. Neither gives total attendance."
+          },
+          "practice": "Draft a brief note that gives a supported result, an uncertain finding, and the evidence you would need to resolve it."
+        },
+        {
+          "id": "path-practice-edit-an-overstated-headline",
+          "name": "Edit an overstated headline",
+          "summary": "Make a headline accurate without burying the main result.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Quī conventum parāvērunt plūrēs librōs permūtātōs hāc vice in tabulās rettulērunt. Eōs quī spectandī tantum causā vēnērunt nōn numerāvērunt.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Test the headline “Record visitor turnout at the library” against the report. Look for the comparative phrase and the category it describes.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Plūrēs modifies librōs, the books being counted. Tantum limits the purpose of those who came only to look.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which rewrite keeps the reported comparison?",
+            "choices": [
+              "All library visitors took part",
+              "No attendance changes this time",
+              "More books exchanged at the library event"
+            ],
+            "answer": 2,
+            "explanation": "The original comparison is between numbers of exchanged books. The headline can state that clearly without claiming a turnout record."
+          },
+          "practice": "Write an accurate headline and a one-sentence caption that identifies the count’s limitation. Then make a version suitable for the organizers’ newsletter."
+        }
+      ]
+    },
+    {
+      "title": "Proficiency",
+      "level": "C2",
+      "lessons": [
+        {
+          "id": "path-synthesize-classical-and-ecclesiastical-registers",
+          "name": "Synthesize Classical and Ecclesiastical voices",
+          "summary": "Compare a civic argument and a pastoral exhortation while preserving modality.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Cīvēs in forum recipiendī sunt, dum aditus omnibus pateat. Si custōdēs dēsunt, professiō aperti aditūs parum valet.",
+                  "Citizens ought to be admitted to the forum, provided that access is open to everyone. If guards are absent, a declaration of open access means little."
+                ],
+                [
+                  "Frātrēs, hospitēs recipiāmus. Nōn sufficit dīcere ianuam patēre, nisi etiam viam ostendimus eīs quī locum ignōrant.",
+                  "Brothers, let us welcome strangers. It is not enough to say the door is open unless we also show the way to people unfamiliar with the place."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "The constructed civic passage uses a gerundive obligation. The pastoral passage uses a first-person exhortation. Both require practical conditions beyond announcing access, but their speakers and appeals differ.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What should a synthesis preserve?",
+            "choices": [
+              "Both passages use identical demands and audiences.",
+              "Both connect openness to practice, using different voices and obligations.",
+              "Both merely describe a door that is open."
+            ],
+            "answer": 1,
+            "explanation": "The common concern does not erase the difference in rhetoric."
+          },
+          "practice": "Translate each passage for its own audience. Write a short comparative note explaining the force of recipiendī sunt, recipiāmus, and nisi, then read each in its corresponding pronunciation convention."
+        },
+        {
+          "id": "path-interpret-basilica-in-two-registers",
+          "name": "Interpret basilica across two registers",
+          "summary": "Use genre and action to disambiguate a building’s role.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Si pluet, conventus in basilica habebitur. Magistratus ibi verba faciet, deinde cives sententias suas dicent.",
+                  "If it rains, the assembly will take place in the basilica. The magistrate will speak there, and then citizens will give their views."
+                ],
+                [
+                  "Fratres ad basilicam conveniant, ut vespere una orent. Ibi post preces hospites accipientur.",
+                  "Let the brothers gather at the basilica so that they may pray together in the evening. The visitors will be received there after prayers."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "The constructed civic passage presents a public hall used by a magistrate and citizens. The ecclesiastical model uses the building as a place for prayer and reception. Conveniant is an exhortation, whereas habebitur is a future assertion under an explicit condition.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which rendering preserves the distinction?",
+            "choices": [
+              "The first concerns a civic assembly, and the second calls a group to prayer.",
+              "Both are fixed announcements of church services.",
+              "Each requires a civic election."
+            ],
+            "answer": 0,
+            "explanation": "The actions and speakers establish the functions of the building in each account."
+          },
+          "practice": "Translate each example for a public history exhibit. Decide whether to retain basilica as a term or gloss the function, and explain how your choice preserves the distinction in genre."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "C2",
+      "lessons": [
+        {
+          "id": "path-practice-synthesize-a-decision-note",
+          "name": "Synthesize evidence for a decision",
+          "summary": "Write a recommendation with sources, limits, and a follow-up measure.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Quī conventum parāvērunt plūrēs librōs permūtātōs hāc vice in tabulās rettulērunt. Eōs quī spectandī tantum causā vēnērunt nōn numerāvērunt.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Mulier quae operam suam ultrō obtulit ait novam aulam facilius invenīrī potuisse, sed nōnnūllōs visitātōrēs titulum legere nōn potuisse. Monet ut proximā vice titulus clārior adhibeātur.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Start with what the count establishes, add the volunteer’s observations separately, then recommend a test. Make clear which decision can be taken before the next event and what would need later evidence.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Plūrēs modifies librōs, the books being counted. Tantum limits the purpose of those who came only to look.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which brief supports a decision while respecting both sources?",
+            "choices": [
+              "Attendance rose because the new room was universally easier to find.",
+              "More books were exchanged. Test clearer signs and count arrivals separately next time.",
+              "The exchange failed because nobody could read the sign."
+            ],
+            "answer": 1,
+            "explanation": "A limited test can respond to the feedback. Counting arrivals separately would answer the attendance question."
+          },
+          "practice": "Write a decision note of 100–150 words for organizers. Include two pieces of evidence, one unresolved question, and one test with a success criterion."
+        },
+        {
+          "id": "path-practice-write-for-two-audiences",
+          "name": "Write for two audiences from the same record",
+          "summary": "Adapt register and detail while keeping the findings consistent.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Quī conventum parāvērunt plūrēs librōs permūtātōs hāc vice in tabulās rettulērunt. Eōs quī spectandī tantum causā vēnērunt nōn numerāvērunt.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Mulier quae operam suam ultrō obtulit ait novam aulam facilius invenīrī potuisse, sed nōnnūllōs visitātōrēs titulum legere nōn potuisse. Monet ut proximā vice titulus clārior adhibeātur.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Write separately for the event committee and for future visitors. The committee needs the evidence and its limits. Visitors need an action they can take or an expectation they can rely on.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Plūrēs modifies librōs, the books being counted. Tantum limits the purpose of those who came only to look.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which point can appear accurately in both versions?",
+            "choices": [
+              "The team received a suggestion for a clearer sign.",
+              "The new sign has already been installed.",
+              "The report proves every visitor found the room."
+            ],
+            "answer": 0,
+            "explanation": "A clearer sign is proposed. Neither passage says it has been installed or confirms every visitor’s experience."
+          },
+          "practice": "Draft a formal committee note and a public message. Compare them line by line to check that every statement about what has happened remains consistent."
+        },
+        {
+          "id": "path-practice-revise-a-misleading-summary",
+          "name": "Revise a misleading summary",
+          "summary": "Edit a short summary that overstates both the numbers and the feedback.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Quī conventum parāvērunt plūrēs librōs permūtātōs hāc vice in tabulās rettulērunt. Eōs quī spectandī tantum causā vēnērunt nōn numerāvērunt.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Mulier quae operam suam ultrō obtulit ait novam aulam facilius invenīrī potuisse, sed nōnnūllōs visitātōrēs titulum legere nōn potuisse. Monet ut proximā vice titulus clārior adhibeātur.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Review this draft: “More people came, and everyone found the room easily.” Identify the two changes of scope, then determine which details can be retained in a translation.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Plūrēs modifies librōs, the books being counted. Tantum limits the purpose of those who came only to look.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What are the two overstatements?",
+            "choices": [
+              "The draft converts books into people and a volunteer’s observation into a claim about everyone.",
+              "It gives too much detail about the weather and the start time.",
+              "It repeats the exact units and attribution of both sources."
+            ],
+            "answer": 0,
+            "explanation": "Neither passage supplies those broad visitor claims. The counts and the feedback should remain distinct."
+          },
+          "practice": "Rewrite the two claims as an accurate brief. Add a translator’s note explaining exactly which words in your draft make the scope clear."
+        }
+      ]
+    }
+  ],
+  "study": [
+    {
+      "id": "guide-latin-guide-to-reading-a-notice",
+      "title": "Read a short notice in Classical and Ecclesiastical Latin",
+      "summary": "Find the time, place, and exception before checking the full translation.",
+      "minutes": 5,
+      "lesson": "path-practice-read-a-changed-venue",
+      "sections": [
+        [
+          "Find the detail you came for",
+          "Hide the English line below and skim the notice. Write the time and destination as separate notes. Underline the phrase that explains why the other meeting spot is closed."
+        ],
+        [
+          "Notice to annotate",
+          "The book exchange will take place at eleven at the library. The outdoor meeting place is closed because of the rain.",
+          "Permūtātiō librōrum hōrā ūndecimā in bibliothēcā fīet. Locus conventūs sub dīvō propter imbrem clausus est."
+        ],
+        [
+          "Check one word in context",
+          "Look up “bibliothēca” and compare its entry with the way it appears in the notice. Record the complete place phrase. If the form differs, copy both forms onto the same card."
+        ],
+        [
+          "Test yourself with a new plan",
+          "Change the hour and the place. Write your own notice and give it to a partner. Ask them when and where to go and which place to avoid. Check whether they can answer without translating everything."
+        ]
+      ]
+    },
+    {
+      "id": "guide-latin-guide-to-giving-a-useful-reply",
+      "title": "Write a useful reply in Classical and Ecclesiastical Latin",
+      "summary": "Practice answering a request while preserving its timing and practical details.",
+      "minutes": 5,
+      "lesson": "path-practice-ask-about-a-late-arrival",
+      "sections": [
+        [
+          "Read the visitor’s message",
+          "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?",
+          "Hōrā ūndecimā venīre possum, sed amīcus meus serius veniet. Possumusne librōs nostrōs post permūtātiōnem apud mēnsam relinquere?"
+        ],
+        [
+          "Split the message into two jobs",
+          "Circle what the visitor has already told you about the two arrivals. Underline the question about leaving books. Read it as a request for permission. Plan a reply that directly answers it."
+        ],
+        [
+          "Change how you address the reader",
+          "Write an affirmative response to a friend and a polite refusal from the front desk. Give a brief reason and an alternative in the refusal. Keep the timing consistent in both answers."
+        ],
+        [
+          "Check with a new reader",
+          "Remove the original message and give someone just your reply. Ask them what action they should take. If their answer is uncertain, revise the instruction or the time reference."
+        ]
+      ]
+    },
+    {
+      "id": "guide-latin-guide-to-verb-retrieval",
+      "title": "Retrieve verb forms in Classical and Ecclesiastical Latin",
+      "summary": "Learn a contrast from the trainer, then use both forms in short sentences.",
+      "minutes": 5,
+      "lesson": "path-read-a-classical-description",
+      "sections": [
+        [
+          "Start with a single verb",
+          "Filter the trainer to “amāre.” Begin with “Present, I,” then switch to “Present, he/she/it.” Read the full prompt each time. Say who or what the form represents before answering."
+        ],
+        [
+          "Put the forms side by side",
+          "Use “amō” for “amāre” in the first prompt and “amat” for “amāre” in the second. Underline the part that changes. If the main verb stays the same, identify the subject, marker, or auxiliary that supplies the difference."
+        ],
+        [
+          "Try the contrast in context",
+          "Write two short sentences that make the contrast useful. Ask someone to read one English gloss and try to say or write the course-language version from memory. Check it against the trainer before switching verbs."
+        ]
+      ]
+    },
+    {
+      "id": "guide-latin-guide-to-summarizing-evidence",
+      "title": "Summarize two sources in Classical and Ecclesiastical Latin",
+      "summary": "Write a short summary that keeps a count, an observation, and an open question distinct.",
+      "minutes": 5,
+      "lesson": "path-practice-synthesize-a-decision-note",
+      "sections": [
+        [
+          "What the organizers recorded",
+          "The organizers recorded more books exchanged this time. They did not count the people who came just to look.",
+          "Quī conventum parāvērunt plūrēs librōs permūtātōs hāc vice in tabulās rettulērunt. Eōs quī spectandī tantum causā vēnērunt nōn numerāvērunt."
+        ],
+        [
+          "What the volunteer observed",
+          "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time.",
+          "Mulier quae operam suam ultrō obtulit ait novam aulam facilius invenīrī potuisse, sed nōnnūllōs visitātōrēs titulum legere nōn potuisse. Monet ut proximā vice titulus clārior adhibeātur."
+        ],
+        [
+          "Name the thing being counted",
+          "Write the unit of the first account and identify the group that was omitted. In a second column record the volunteer’s observations and suggestion. Mark which details can be attributed to one source only."
+        ],
+        [
+          "Write for someone deciding what to do",
+          "Draft two sentences that report the findings and one that recommends a reversible test. Keep the suggestion for a clearer sign distinct from what has already happened. Give one question for people who were left out of the records."
+        ]
+      ]
+    }
+  ],
+  "trainer": {
+    "language": "la",
+    "subjectLabels": {
+      "1": ""
+    },
+    "formLabels": {
+      "first": "Present, I",
+      "third": "Present, he/she/it",
+      "perfect": "Perfect, I",
+      "imperfect": "Imperfect, I"
+    },
+    "characters": [
+      "ā",
+      "ē",
+      "ī",
+      "ō",
+      "ū"
+    ],
+    "verbs": [
+      {
+        "infinitive": "amāre",
+        "conjugations": {
+          "first": {
+            "1": [
+              "amō",
+              "amo"
+            ]
+          },
+          "third": {
+            "1": "amat"
+          },
+          "perfect": {
+            "1": [
+              "amāvī",
+              "amavi"
+            ]
+          },
+          "imperfect": {
+            "1": [
+              "amābam",
+              "amabam"
+            ]
+          }
+        }
+      },
+      {
+        "infinitive": "portāre",
+        "conjugations": {
+          "first": {
+            "1": [
+              "portō",
+              "porto"
+            ]
+          },
+          "third": {
+            "1": "portat"
+          },
+          "perfect": {
+            "1": [
+              "portāvī",
+              "portavi"
+            ]
+          },
+          "imperfect": {
+            "1": [
+              "portābam",
+              "portabam"
+            ]
+          }
+        }
+      },
+      {
+        "infinitive": "docēre",
+        "conjugations": {
+          "first": {
+            "1": [
+              "doceō",
+              "doceo"
+            ]
+          },
+          "third": {
+            "1": "docet"
+          },
+          "perfect": {
+            "1": [
+              "docuī",
+              "docui"
+            ]
+          },
+          "imperfect": {
+            "1": [
+              "docēbam",
+              "docebam"
+            ]
+          }
+        }
+      },
+      {
+        "infinitive": "vidēre",
+        "conjugations": {
+          "first": {
+            "1": [
+              "videō",
+              "video"
+            ]
+          },
+          "third": {
+            "1": "videt"
+          },
+          "perfect": {
+            "1": [
+              "vīdī",
+              "vidi"
+            ]
+          },
+          "imperfect": {
+            "1": [
+              "vidēbam",
+              "videbam"
+            ]
+          }
+        }
+      },
+      {
+        "infinitive": "legere",
+        "conjugations": {
+          "first": {
+            "1": [
+              "legō",
+              "lego"
+            ]
+          },
+          "third": {
+            "1": "legit"
+          },
+          "perfect": {
+            "1": [
+              "lēgī",
+              "legi"
+            ]
+          },
+          "imperfect": {
+            "1": [
+              "legēbam",
+              "legebam"
+            ]
+          }
+        }
+      },
+      {
+        "infinitive": "audīre",
+        "conjugations": {
+          "first": {
+            "1": [
+              "audiō",
+              "audio"
+            ]
+          },
+          "third": {
+            "1": "audit"
+          },
+          "perfect": {
+            "1": [
+              "audīvī",
+              "audivi"
+            ]
+          },
+          "imperfect": {
+            "1": [
+              "audiēbam",
+              "audiebam"
+            ]
+          }
+        }
+      },
+      {
+        "infinitive": "venīre",
+        "conjugations": {
+          "first": {
+            "1": [
+              "veniō",
+              "venio"
+            ]
+          },
+          "third": {
+            "1": "venit"
+          },
+          "perfect": {
+            "1": [
+              "vēnī",
+              "veni"
+            ]
+          },
+          "imperfect": {
+            "1": [
+              "veniēbam",
+              "veniebam"
+            ]
+          }
+        }
+      },
+      {
+        "infinitive": "dare",
+        "conjugations": {
+          "first": {
+            "1": [
+              "dō",
+              "do"
+            ]
+          },
+          "third": {
+            "1": "dat"
+          },
+          "perfect": {
+            "1": [
+              "dedī",
+              "dedi"
+            ]
+          },
+          "imperfect": {
+            "1": "dabam"
+          }
+        }
+      },
+      {
+        "infinitive": "facere",
+        "conjugations": {
+          "first": {
+            "1": [
+              "faciō",
+              "facio"
+            ]
+          },
+          "third": {
+            "1": "facit"
+          },
+          "perfect": {
+            "1": [
+              "fēcī",
+              "feci"
+            ]
+          },
+          "imperfect": {
+            "1": [
+              "faciēbam",
+              "faciebam"
+            ]
+          }
+        }
+      },
+      {
+        "infinitive": "esse",
+        "conjugations": {
+          "first": {
+            "1": "sum"
+          },
+          "third": {
+            "1": "est"
+          },
+          "perfect": {
+            "1": [
+              "fuī",
+              "fui"
+            ]
+          },
+          "imperfect": {
+            "1": "eram"
+          }
+        }
+      }
+    ],
+    "description": "Type the requested Latin verb form. The listed forms with or without teaching macrons are accepted."
+  }
+}

@@ -1,0 +1,1500 @@
+{
+  "units": [
+    {
+      "title": "Core Bavarian",
+      "level": "A1",
+      "lessons": [
+        {
+          "id": "path-introductions",
+          "name": "Greet someone in Central Bavarian",
+          "summary": "Start with greetings for familiar and polite encounters.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Servus can open or close an informal exchange. Griaß di addresses one familiar person, while Griaß Gott is a common polite greeting. Local pronunciation and spelling vary.",
+              "examples": [
+                [
+                  "Servus, i bin d’ Lena.",
+                  "Hi, I’m Lena."
+                ],
+                [
+                  "Griaß di!",
+                  "Hello, to one familiar person."
+                ],
+                [
+                  "Pfiat di!",
+                  "Bye, to one familiar person."
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which greeting addresses one familiar person?",
+            "choices": [
+              "Griaß di!",
+              "Mia san dahoam.",
+              "I mog des."
+            ],
+            "answer": 0,
+            "explanation": "Di addresses the familiar singular listener."
+          },
+          "practice": "Introduce yourself in one sentence and end with an informal goodbye."
+        },
+        {
+          "id": "path-pronouns-and-being",
+          "name": "Use i bin and mia san",
+          "summary": "Connect frequent pronouns to forms of “to be.”",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Compare i bin, du bist or bisd, and mia san. Some Central Bavarian speakers use han where these examples use san. Dahoam means at home.",
+              "examples": [
+                [
+                  "I bin dahoam.",
+                  "I’m at home."
+                ],
+                [
+                  "Du bist do.",
+                  "You’re here."
+                ],
+                [
+                  "Mia san dahoam.",
+                  "We’re at home."
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Complete “Mia ___ dahoam” in the model used here.",
+            "choices": [
+              "bin",
+              "san",
+              "bist"
+            ],
+            "answer": 1,
+            "explanation": "Mia takes san in this model."
+          },
+          "practice": "Swap i for mia in the first example and change the verb."
+        },
+        {
+          "id": "path-preferences-and-negation",
+          "name": "Talk about what you like",
+          "summary": "Use mog and recognize the negative particle ned.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "I mog is “I like” or “I want” in context. Ned means “not.” A word such as des can stand for something already mentioned.",
+              "examples": [
+                [
+                  "I mog des.",
+                  "I like that."
+                ],
+                [
+                  "I mog des ned.",
+                  "I don’t like that."
+                ],
+                [
+                  "I woaß ned.",
+                  "I don’t know."
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which means “I don’t know”?",
+            "choices": [
+              "I bin do.",
+              "I mog des.",
+              "I woaß ned."
+            ],
+            "answer": 2,
+            "explanation": "Woaß is the form for “know,” and ned negates it."
+          },
+          "practice": "Say that you like an item, then turn the same statement into a negative."
+        },
+        {
+          "id": "path-ask-for-a-small-amount",
+          "name": "Ask for a small amount",
+          "summary": "Order something with a quantity and a polite form.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "A bissl means “a little.” A Glasl is a small glass or a glassful in this exchange. A model spelling can vary by speaker and locality.",
+              "examples": [
+                [
+                  "I hätt gern a Glasl Wassa.",
+                  "I’d like a glass of water."
+                ],
+                [
+                  "Mechst a bissl Brot?",
+                  "Would you like a little bread?"
+                ],
+                [
+                  "Na, dankschee.",
+                  "No, thank you."
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which phrase asks for water?",
+            "choices": [
+              "a Glasl Wassa",
+              "a bissl Brot",
+              "Na, dankschee."
+            ],
+            "answer": 0,
+            "explanation": "Wassa is the word for water."
+          },
+          "practice": "Make an offer and give both a polite acceptance and a refusal."
+        }
+      ]
+    },
+    {
+      "title": "Sounds and everyday situations",
+      "level": "A1",
+      "lessons": [
+        {
+          "id": "path-home-and-direction",
+          "name": "Say where you are and where you are going",
+          "summary": "Hear the difference between hoam and dahoam.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "In this Central Bavarian model, hoam expresses movement home, and dahoam means at home. Wording and vowel length vary by speaker. Compare the vowel written oa in hoam and the one written ua in guad.",
+              "examples": [
+                [
+                  "I geh hoam.",
+                  "I’m going home."
+                ],
+                [
+                  "I bin dahoam.",
+                  "I’m at home."
+                ],
+                [
+                  "Des is guad.",
+                  "That’s good."
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which line says the speaker is already at home?",
+            "choices": [
+              "I geh hoam.",
+              "Des is guad.",
+              "I bin dahoam."
+            ],
+            "answer": 2,
+            "explanation": "Dahoam gives the current location."
+          },
+          "practice": "Say both home sentences aloud. In the linked atlas, choose one word and listen to it in two Central Bavarian locations. Note one difference you hear."
+        },
+        {
+          "id": "path-ask-where-to-go",
+          "name": "Ask where to go",
+          "summary": "Recognize a simple location question and a direction question.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Wo is asks where something is. In Wo gehst hi?, the directional hi belongs with the question and marks a destination. Start with the whole expression before trying a regional spelling.",
+              "examples": [
+                [
+                  "Wo is da Bahnhof?",
+                  "Where is the station?"
+                ],
+                [
+                  "Wo gehst hi?",
+                  "Where are you going?"
+                ],
+                [
+                  "I geh zum Bahnhof.",
+                  "I’m going to the station."
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which sentence asks about a destination?",
+            "choices": [
+              "Wo gehst hi?",
+              "Wo is da Bahnhof?",
+              "I bin dahoam."
+            ],
+            "answer": 0,
+            "explanation": "Hi marks the direction of going."
+          },
+          "practice": "Ask where a friend is heading. Give one answer with hoam and one with zum Bahnhof."
+        },
+        {
+          "id": "path-order-brezn-and-water",
+          "name": "Order at a counter",
+          "summary": "Ask for food and say whether you’ll pay together.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "A Brezn orders one pretzel. Bittschee is a polite please. Zam is a frequent reduced spelling of zusammen in this model. It tells the server that one bill will cover the group.",
+              "examples": [
+                [
+                  "A Brezn und a Wasser, bittschee.",
+                  "A pretzel and a water, please."
+                ],
+                [
+                  "Zam, bittschee.",
+                  "Together, please."
+                ],
+                [
+                  "I möcht zahln.",
+                  "I’d like to pay."
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "What does Zam, bittschee ask for when paying?",
+            "choices": [
+              "The bill for one person only",
+              "The bill together",
+              "Another pretzel"
+            ],
+            "answer": 1,
+            "explanation": "Zam asks for a single bill for the group."
+          },
+          "practice": "Make a two-item order. Then reply to a server who asks whether the group will pay together."
+        }
+      ]
+    },
+    {
+      "title": "Elementary",
+      "level": "A2",
+      "lessons": [
+        {
+          "id": "path-agree-on-a-meeting",
+          "name": "Agree on a meeting",
+          "summary": "Read a brief informal arrangement.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "I bin um fünfe beim Bahnhof. Wennst ned kannst, schreib ma.",
+                  "I’ll be at the station at five. If you can’t make it, write to me."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Beim gives the meeting point. Wennst combines wenn with a second-person ending in familiar speech.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Where are they meeting?",
+            "choices": [
+              "At home",
+              "At the station",
+              "At a market"
+            ],
+            "answer": 1,
+            "explanation": "Beim Bahnhof names the station."
+          },
+          "practice": "Reply by agreeing to five or proposing six."
+        },
+        {
+          "id": "path-recognize-di-and-dia",
+          "name": "Recognize di and dia",
+          "summary": "Distinguish the person you see from the person you help.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "I kenn di vom Markt. Konn i dia heit helfa? Wennst magst, zeig i dia den Weg.",
+                  "I know you from the market. Can I help you today? If you like, I’ll show you the way."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Kenn takes the direct object di here. Helfa takes the dative dia. The person receiving directions is also dia, with den Weg as the thing shown.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which form goes with helfa in this exchange?",
+            "choices": [
+              "di",
+              "du",
+              "dia"
+            ],
+            "answer": 2,
+            "explanation": "Helfa here takes the dative form dia."
+          },
+          "practice": "Rewrite the exchange for someone you know. Underline the pronoun for the helper’s recipient and circle the one for the person they recognize."
+        },
+        {
+          "id": "path-invite-and-answer-with-ko",
+          "name": "Invite someone and answer with ko",
+          "summary": "Use a modal verb and keep the action verb near the end.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Kimmst morgn zum Essn? I ko heit ned kemma, aber morgn dad’s geh. Dann bring i a Brot mit.",
+                  "Are you coming for the meal tomorrow? I can’t come today, but tomorrow would work. Then I’ll bring some bread."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Ko is the first-person form of kenna in this model. The action appears as kemma. Dad’s geh is a conversational way of saying that the alternative would work.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "When does the speaker say they can come?",
+            "choices": [
+              "Tomorrow",
+              "Only today",
+              "Neither day"
+            ],
+            "answer": 0,
+            "explanation": "Aber morgn dad’s geh gives the workable day."
+          },
+          "practice": "Write a quick reply with i ko, a reason, and a different time or day."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "A2",
+      "lessons": [
+        {
+          "id": "path-practice-look-up-a-venue",
+          "name": "Find the right place on a notice",
+          "summary": "Tell public buildings apart and choose the right term for a destination.",
+          "sections": [
+            {
+              "title": "Vocabulary in this task",
+              "text": "Compare the meanings before you turn the nouns into destination phrases. If a form changes in a sentence, write that form next to the dictionary form.",
+              "examples": [
+                [
+                  "Bibliothek",
+                  "library"
+                ],
+                [
+                  "Schui",
+                  "school"
+                ],
+                [
+                  "Markt",
+                  "market"
+                ],
+                [
+                  "Haus",
+                  "house"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which entry is the right destination for borrowing a book?",
+            "choices": [
+              "Schui",
+              "Markt",
+              "Bibliothek",
+              "Haus"
+            ],
+            "answer": 2,
+            "explanation": "In this set, Bibliothek corresponds to “library.”"
+          },
+          "practice": "Make two short notices for the same event in different places. Give a place and time in each. Then give a friend only one notice and ask them to identify the destination."
+        },
+        {
+          "id": "path-practice-read-a-changed-venue",
+          "name": "Find the time and the new venue",
+          "summary": "Read a short notice and locate its time, place, and the reason for a closure.",
+          "sections": [
+            {
+              "title": "Event notice",
+              "text": "",
+              "examples": [
+                [
+                  "Da Buachdausch is um aife in da Bibliothek. Da Treffpunkt draußn is wegn am Reng zua.",
+                  "The book exchange will take place at eleven at the library. The outdoor meeting place is closed because of the rain."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Copy the time and the destination from the first sentence. Use the second sentence to identify the place to avoid and the reason it is unavailable.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Um aife gives the time and in da Bibliothek gives the new meeting place in this Central Bavarian model.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Where and when should a visitor arrive?",
+            "choices": [
+              "Outside at eleven",
+              "At the library at eleven",
+              "At the library in the evening"
+            ],
+            "answer": 1,
+            "explanation": "The first sentence gives eleven at the library. The second sentence rules out the outdoor meeting spot."
+          },
+          "practice": "Write a one-line reminder. Then move the event to the afternoon and change its location. Keep the two versions as separate messages."
+        }
+      ]
+    },
+    {
+      "title": "Intermediate",
+      "level": "B1",
+      "lessons": [
+        {
+          "id": "path-retell-a-missed-bus",
+          "name": "Retell a missed bus",
+          "summary": "Link an interruption and a response in spoken-style Bavarian.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "I bin z’spät kemma, und da Bus war scho weg. Dann hab i da Lena gschriebn, dass i mit’m nächsten Bus kimm.",
+                  "I arrived too late and the bus was already gone. Then I wrote to Lena that I’d come on the next bus."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Listen for bin … kemma and hab … gschriebn. The reduced forms scho and mit’m belong to the spoken register.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What will the speaker do?",
+            "choices": [
+              "Take the next bus",
+              "Walk home",
+              "Call the station"
+            ],
+            "answer": 0,
+            "explanation": "Mit’m nächsten Bus identifies the plan."
+          },
+          "practice": "Retell the delay in three linked sentences. Include a cause and a next step."
+        },
+        {
+          "id": "path-retell-how-a-thing-was-found",
+          "name": "Retell how something was found",
+          "summary": "Use a sequence and a reason to recount an everyday event.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Zerst hamma dahoam gsuacht. Dann is da Nachbar kemma und hod uns gsagt, dass da Schlüssel no in da Tür steckt.",
+                  "First we looked at home. Then the neighbor came and told us the key was still in the door."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Zerst and dann give the sequence. No adds the fact that the key was still there. Identify who did each action.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Where did the neighbor say the key was?",
+            "choices": [
+              "Still in the door",
+              "In the street",
+              "At the market"
+            ],
+            "answer": 0,
+            "explanation": "In da Tür gives the location."
+          },
+          "practice": "Retell the story with a different object and one earlier clue."
+        },
+        {
+          "id": "path-tell-a-story-in-the-perfect",
+          "name": "Retell the trip with bin and hab",
+          "summary": "Group completed events by their perfect auxiliary.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Gestern bin i in d’Stadt gfahrn. Dort hab i a Gschenk kauft und meiner Schwester gschriebn. Am Abend bin i wieder hoam kemma.",
+                  "Yesterday I went into town. There I bought a present and wrote to my sister. In the evening I came back home."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "The movement events use bin with gfahrn and kemma. The two activities in town use hab. Say each auxiliary and participle together when rehearsing the story.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which phrase describes the movement back home?",
+            "choices": [
+              "hab i a Gschenk kauft",
+              "hab i … gschriebn",
+              "bin i wieder hoam kemma"
+            ],
+            "answer": 2,
+            "explanation": "Bin and kemma make the last completed movement event."
+          },
+          "practice": "Make a four-line account of yesterday. Use bin with a trip or arrival and hab with a purchase or message."
+        },
+        {
+          "id": "path-retell-an-instruction-with-an-ending",
+          "name": "Follow an instruction with a split verb",
+          "summary": "Hear how a verb particle and a reason fit around the rest of a sentence.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Mia fanga um sechse o, weil da Saal erst um fünfe frei is. Sogt’s des bitte vorher weida. Dann wissn’s d’Leit scho.",
+                  "We start at six because the hall isn’t free until five. Please announce that beforehand. Then people will already know."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Fanga … o belongs to ofanga. The weil clause gives a reason and places is at the end in this example. The time words erst and vorher clarify two separate milestones.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Why is the start at six?",
+            "choices": [
+              "The hall is only free from five.",
+              "The guests have already announced it.",
+              "The event ends at five."
+            ],
+            "answer": 0,
+            "explanation": "Erst um fünfe frei is explains why it cannot begin earlier."
+          },
+          "practice": "Change the hours. Write a reason for the new start and keep the starting time distinct from when the room is available."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "B1",
+      "lessons": [
+        {
+          "id": "path-practice-retell-a-changed-plan",
+          "name": "Retell a change of plans",
+          "summary": "Connect a reason, a new arrangement, and a visitor’s next step.",
+          "sections": [
+            {
+              "title": "Event notice",
+              "text": "",
+              "examples": [
+                [
+                  "Da Buachdausch is um aife in da Bibliothek. Da Treffpunkt draußn is wegn am Reng zua.",
+                  "The book exchange will take place at eleven at the library. The outdoor meeting place is closed because of the rain."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Visitor message",
+              "text": "",
+              "examples": [
+                [
+                  "I ko um aife kemma, aber mei Freind kimmt spada. Kinna ma unsre Biacha nachm Tauschn an da Thekn abgebn?",
+                  "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Arrange the facts in order. Start with the outdoor spot becoming unavailable, move to the library arrangement, then add what the visitor needs to find out.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Um aife gives the time and in da Bibliothek gives the new meeting place in this Central Bavarian model.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which sequence preserves the two sources?",
+            "choices": [
+              "The drop-off is rejected, causing the site to move outside.",
+              "The friend arrives first and decides to close the library.",
+              "Rain closes the outdoor spot, the exchange is at the library, and a visitor asks about a late drop-off."
+            ],
+            "answer": 2,
+            "explanation": "The notice explains the venue and the visitor adds a practical question. Neither announces an answer to that question."
+          },
+          "practice": "Retell the change in three sentences, keeping the reason and the unresolved question. Then add a fourth sentence describing what you would do next."
+        }
+      ]
+    },
+    {
+      "title": "Upper intermediate",
+      "level": "B2",
+      "lessons": [
+        {
+          "id": "path-weigh-a-time-change",
+          "name": "Weigh a change of time",
+          "summary": "Acknowledge a trade-off while finding a time that works.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Um fünfe war’s für mi guad, aber für di is des z’friah. Fang ma um sechse o, wenn des für de andern aa passt.",
+                  "Five would be good for me, but that is too early for you. Let’s start at six if it works for the others too."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Aber signals the trade-off. Aa means “too,” and the wenn clause keeps the proposal conditional.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Is six fixed?",
+            "choices": [
+              "Yes, it is settled.",
+              "No, the others still have to agree.",
+              "Six is too early for the speaker."
+            ],
+            "answer": 1,
+            "explanation": "Wenn … passt keeps the time provisional."
+          },
+          "practice": "Respond with a concession, a time, and a condition for confirming it."
+        },
+        {
+          "id": "path-read-a-dult-invitation",
+          "name": "Explain what a Dult visit includes",
+          "summary": "Use context to gloss a local term without losing the plan.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Mia gehma auf d’Dult, wenn’s am Nachmittag trocken bleibt. I möcht zuerst bei de Standl schaun. Wenn’s regnt, treffa ma uns stattdessen zum Essn.",
+                  "We’re going to the fair if it stays dry in the afternoon. I’d like to look at the stalls first. If it rains, we’ll meet for food instead."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Dult in this setting is a local fair with stalls. Standl points to the market setting, and stattdessen tells the reader the meal is the fallback.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What is the rainy-weather plan?",
+            "choices": [
+              "Visit the stalls in the morning.",
+              "Meet for food.",
+              "Move the fair indoors."
+            ],
+            "answer": 1,
+            "explanation": "The last sentence gives a separate rain option."
+          },
+          "practice": "Summarize the plan for a visitor who has never heard Dult. Give the condition, what to expect at the fair, and the fallback."
+        },
+        {
+          "id": "path-choose-a-response-to-a-favor",
+          "name": "Respond to a favor with a condition",
+          "summary": "Use a friendly response while keeping the commitment clear.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Konnst ma morgn beim Aufräuma helfa? — I dad scho, wenn i bis fünfe fertig bin. Wenn’s länger dauert, schreib i dia vorher.",
+                  "Can you help me clear up tomorrow? I’d be willing if I’m finished by five. If it takes longer, I’ll message you first."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Dad scho signals willingness. The first wenn clause sets a limit, and vorher establishes the promise to give notice if the plan falls through.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What is already promised if work runs late?",
+            "choices": [
+              "A message beforehand",
+              "Help at exactly five",
+              "A longer cleanup"
+            ],
+            "answer": 0,
+            "explanation": "Schreib i dia vorher promises an update."
+          },
+          "practice": "Accept a favor conditionally. Add a time by which you can confirm and a practical alternative."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "B2",
+      "lessons": [
+        {
+          "id": "path-practice-compare-sign-and-location",
+          "name": "Balance a good location with clearer signs",
+          "summary": "Acknowledge what improved and recommend a proportionate change.",
+          "sections": [
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "A Helferin sogt, dass ma an neia Raum leichter gfundn hod. Aber manche Leit ham as Schuid ned lesn kenna. Sie schlogt fürs nächste Moi a deutlicheres Schuid vor.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Separate convenience of the room from readability of the sign. State a recommendation that addresses the observed problem while preserving any benefit.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Bloß zum Schaun narrows the uncounted group. Ned zählt supplies the negative in this model spelling.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which recommendation addresses both points?",
+            "choices": [
+              "Move the exchange outdoors immediately.",
+              "Keep the sign exactly as it is.",
+              "Keep the easier-to-find room and test a clearer sign."
+            ],
+            "answer": 2,
+            "explanation": "The room and the sign are separate parts of the visitor experience. Changing the sign can address the problem without giving up the room’s advantage."
+          },
+          "practice": "Make your recommendation in three sentences. Acknowledge the current sign’s purpose and explain what you would test."
+        },
+        {
+          "id": "path-practice-argue-for-a-better-count",
+          "name": "Argue for a better count",
+          "summary": "Propose a measurement that answers a different question from the original count.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "De Organisatoren ham des Moi mehr tauschte Biacha aufgschriebn. De Leit, de bloß zum Schaun kemma san, ham s’ ned zählt.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "A Helferin sogt, dass ma an neia Raum leichter gfundn hod. Aber manche Leit ham as Schuid ned lesn kenna. Sie schlogt fürs nächste Moi a deutlicheres Schuid vor.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "List two outcomes that the organizers might care about. The record counts exchanges, while the feedback suggests a reason some visitors may have had trouble navigating.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Bloß zum Schaun narrows the uncounted group. Ned zählt supplies the negative in this model spelling.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which measurement would add information about who visited?",
+            "choices": [
+              "Count arrivals separately from book exchanges.",
+              "Count each book twice.",
+              "Ask staff to estimate the number of signs."
+            ],
+            "answer": 0,
+            "explanation": "A separate arrival count would cover people who came without exchanging a book."
+          },
+          "practice": "Write a short proposal for separate arrival and exchange counts. Include an objection about effort and a way to keep the task manageable."
+        }
+      ]
+    },
+    {
+      "title": "Advanced",
+      "level": "C1",
+      "lessons": [
+        {
+          "id": "path-read-a-soft-refusal",
+          "name": "Read a softened refusal",
+          "summary": "Interpret a reply whose meaning depends on the surrounding sentence.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Des war scho schee, aber i woaß ned, ob i’s heit no schaff. Wart lieber ned auf mi.",
+                  "That would be nice, but I don’t know whether I’ll still manage today. You’d better not wait for me."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "The initial approval is genuine, but the final directive signals that the listener should proceed independently. The short forms i’s and no carry ordinary conversational rhythm.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "How should the listener plan?",
+            "choices": [
+              "Assume the speaker will be there.",
+              "Keep waiting indefinitely.",
+              "Go ahead without relying on the speaker."
+            ],
+            "answer": 2,
+            "explanation": "Wart lieber ned resolves the practical implication."
+          },
+          "practice": "Write two replies, one familiar and one suitable for a group announcement. Keep the uncertainty in both."
+        },
+        {
+          "id": "path-hear-the-force-of-fei",
+          "name": "Hear what fei adds to a reminder",
+          "summary": "Identify whether an utterance warns, corrects, or just gives information.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "I geh um sechse. — Des Tor macht fei scho um fünfe zua. Wennst erst um sechse kimmst, muaßt zum Seiteneigang.",
+                  "I’m going at six. — The gate actually closes as early as five. If you come at six, you’ll need to use the side entrance."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Fei draws attention to information the listener may have overlooked. Scho reinforces the early cutoff. In this exchange it works as a corrective reminder. Tone and the prior turn determine how forceful it sounds.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What did the second person hear that prompted the reminder?",
+            "choices": [
+              "The listener intends to arrive after the gate closes.",
+              "The gate is broken.",
+              "The side entrance is already locked."
+            ],
+            "answer": 0,
+            "explanation": "The first person says six, while the gate closes at five."
+          },
+          "practice": "Read the reply gently as a tip, then firmly as an important warning. Write two English paraphrases that preserve the same facts and convey the different force."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "C1",
+      "lessons": [
+        {
+          "id": "path-practice-preserve-attribution",
+          "name": "Keep claims attached to their sources",
+          "summary": "Distinguish information in a record from a person’s observation.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "De Organisatoren ham des Moi mehr tauschte Biacha aufgschriebn. De Leit, de bloß zum Schaun kemma san, ham s’ ned zählt.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "A Helferin sogt, dass ma an neia Raum leichter gfundn hod. Aber manche Leit ham as Schuid ned lesn kenna. Sie schlogt fürs nächste Moi a deutlicheres Schuid vor.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Trace each claim to the organizers or the volunteer. Identify where the language formally introduces reported speech or uses a phrase equivalent to “according to.”",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Bloß zum Schaun narrows the uncounted group. Ned zählt supplies the negative in this model spelling.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which claim is attributed to the volunteer?",
+            "choices": [
+              "Some visitors could not read the sign.",
+              "More books were exchanged.",
+              "Visitors who only looked were omitted from the count."
+            ],
+            "answer": 0,
+            "explanation": "The second source gives the volunteer’s observations. The organizers provide the count and its limit."
+          },
+          "practice": "Write a two-sentence briefing with a distinct attribution for each source. Then rewrite it as an email without changing who said what."
+        },
+        {
+          "id": "path-practice-detect-an-inference-gap",
+          "name": "Detect a gap between evidence and a claim",
+          "summary": "Identify the evidence required to say whether more people attended.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "De Organisatoren ham des Moi mehr tauschte Biacha aufgschriebn. De Leit, de bloß zum Schaun kemma san, ham s’ ned zählt.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "A Helferin sogt, dass ma an neia Raum leichter gfundn hod. Aber manche Leit ham as Schuid ned lesn kenna. Sie schlogt fürs nächste Moi a deutlicheres Schuid vor.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Separate the unit being counted from the population being discussed. Decide whether both the count and the testimony answer the question of overall attendance.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Bloß zum Schaun narrows the uncounted group. Ned zählt supplies the negative in this model spelling.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What can the sources establish about overall attendance?",
+            "choices": [
+              "They give no complete attendance count.",
+              "They show that every visitor exchanged a book.",
+              "They prove that fewer people came than before."
+            ],
+            "answer": 0,
+            "explanation": "The count covers exchanged books, and the volunteer reports a problem with the sign. Neither gives total attendance."
+          },
+          "practice": "Draft a brief note that gives a supported result, an uncertain finding, and the evidence you would need to resolve it."
+        }
+      ]
+    },
+    {
+      "title": "Proficiency",
+      "level": "C2",
+      "lessons": [
+        {
+          "id": "path-mediate-a-local-meeting",
+          "name": "Mediate a local planning discussion",
+          "summary": "Keep each speaker’s condition intact when retelling the discussion.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Mia kenna scho um sechse ofanga. Aber wenn d’Kellnerin no ned do is, muaß jemand anders de Leit neilassn.",
+                  "We can start at six. But if the server isn’t there yet, someone else has to let people in."
+                ],
+                [
+                  "I bin für siebene, damit ma alle zam ofanga. Wenn allerdings oana d’Tiar aufmacht, war sechse für mi aa in Ordnung.",
+                  "I favor seven so we can all start together. But if someone opens the door, I’d be fine with six too."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Separate each preferred time from the condition that makes an earlier start workable. Retain the difference between kenna and muaß when rephrasing.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What could make six work for both?",
+            "choices": [
+              "Someone is responsible for admitting people.",
+              "Everyone stays home.",
+              "The door remains locked."
+            ],
+            "answer": 0,
+            "explanation": "Both accept six if someone handles entry."
+          },
+          "practice": "Write a three-sentence recap for the local chat and a Standard German notice for visitors. Preserve the condition and the different preferences."
+        },
+        {
+          "id": "path-label-a-dialect-recording",
+          "name": "Write a dialect recording label",
+          "summary": "Keep a local word, a source note, and an appropriate gloss distinct.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Auf da Aufnahme muaß ma guad hihörn. D’Frau sogt heid, und ihr Bruada sogt an andan Laut im selben Wort.",
+                  "You have to listen closely to the recording. The woman says heid, and her brother uses a different sound in the same word."
+                ],
+                [
+                  "Für d’Sachsuach brauchan ma aa des standarddeitsche Wort. Beim Mitschreibn lass ma aber stehn, wia’s d’Leit wirklich gsagt ham.",
+                  "For topic searches we also need the Standard German word. In the transcription, though, we keep how people actually said it."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "The spelling is a model for the exercise. A recording can preserve fine sound distinctions while a search label gives readers a familiar way to retrieve the item.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which label serves both recording and lookup?",
+            "choices": [
+              "Include a faithful transcription and a Standard German search term.",
+              "Change the recording to fit the label.",
+              "Remove the searchable reference word."
+            ],
+            "answer": 0,
+            "explanation": "The transcription and the search term serve different purposes."
+          },
+          "practice": "Choose a recording from the atlas and write a gloss, a locality, and a short note about one audible feature."
+        },
+        {
+          "id": "path-translate-brotzeit-for-visitors",
+          "name": "Translate a Brotzeit invitation for visitors",
+          "summary": "Preserve the social expectation as well as the food vocabulary.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Nach’m Wandern mach ma a Brotzeit. Jede und jeder bringt a bissl was zum Teilen mit. Getränke hamma da, soweit’s reicht.",
+                  "After the walk we’ll have a snack meal. Everyone brings a little something to share. We’ll have drinks while they last."
+                ],
+                [
+                  "Für de Leit von auswärts war’s guad, wenn ma dazuschreibn, dass ma aa ohne Mitbringsel kemma ko. A Platz is für jede und jeden da.",
+                  "For visitors from out of town, it would be good to say people can come even without bringing anything. There is a place for everyone."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Brotzeit names the meal, while the rest of the exchange negotiates what counts as participation. The first speaker suggests sharing, and the second protects the invitation from sounding conditional on a contribution.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which public wording keeps both speakers’ intent?",
+            "choices": [
+              "Bring food or stay away.",
+              "We’ll offer a snack meal. Contributions to share are welcome and everyone can join.",
+              "The organizers guarantee unlimited drinks."
+            ],
+            "answer": 1,
+            "explanation": "This keeps the shared-food invitation, optional contribution, and open attendance."
+          },
+          "practice": "Write one short note for local participants and a Standard German notice for visitors. Clarify what to bring, who can come, and how certain the drink supply is."
+        },
+        {
+          "id": "path-compare-two-bavarian-recordings",
+          "name": "Compare two Bavarian speech models",
+          "summary": "Interpret different verb spellings and explain what the examples do establish.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Mia san heit im Saal. Wennst uns suachst, kimmst einfach nach de Probn vorbei.",
+                  "We’re in the hall today. If you’re looking for us, simply stop by after rehearsal."
+                ],
+                [
+                  "Mia han heit im Saal. Vor de Probn is de Tiar no zua. Kumm lieber nachha.",
+                  "We’re in the hall today. The door is still closed before rehearsal; come afterward instead."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "San and han both do the work of sind in these models. The shared plan is a visit after rehearsal. Identify which added detail is only in the second account. Sound recordings can support a description of particular speakers and places.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which conclusion follows from the two messages?",
+            "choices": [
+              "The first speaker says the door is open before rehearsal.",
+              "Both speakers invite a visit afterward, using different forms of “we are.”",
+              "The examples establish a single spelling for all Bavarian speakers."
+            ],
+            "answer": 1,
+            "explanation": "Both schedule the visit after rehearsal, and their verbs differ."
+          },
+          "practice": "Write a two-sentence summary for someone planning the visit. Then use the atlas to compare one recorded word from two towns and label each observation by recording location."
+        }
+      ]
+    }
+  ],
+  "study": [
+    {
+      "id": "guide-bavarian-guide-to-reading-a-notice",
+      "title": "Read a short notice in Bavarian",
+      "summary": "Find the time, place, and exception before checking the full translation.",
+      "minutes": 5,
+      "lesson": "path-practice-read-a-changed-venue",
+      "sections": [
+        [
+          "Find the detail you came for",
+          "Hide the English line below and skim the notice. Write the time and destination as separate notes. Underline the phrase that explains why the other meeting spot is closed."
+        ],
+        [
+          "Notice to annotate",
+          "The book exchange will take place at eleven at the library. The outdoor meeting place is closed because of the rain.",
+          "Da Buachdausch is um aife in da Bibliothek. Da Treffpunkt draußn is wegn am Reng zua."
+        ],
+        [
+          "Check one word in context",
+          "Look up “Bibliothek” and compare its entry with the way it appears in the notice. Record the complete place phrase. If the form differs, copy both forms onto the same card."
+        ],
+        [
+          "Test yourself with a new plan",
+          "Change the hour and the place. Write your own notice and give it to a partner. Ask them when and where to go and which place to avoid. Check whether they can answer without translating everything."
+        ]
+      ]
+    },
+    {
+      "id": "guide-bavarian-guide-to-giving-a-useful-reply",
+      "title": "Write a useful reply in Bavarian",
+      "summary": "Practice answering a request while preserving its timing and practical details.",
+      "minutes": 5,
+      "lesson": "path-agree-on-a-meeting",
+      "sections": [
+        [
+          "Read the visitor’s message",
+          "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?",
+          "I ko um aife kemma, aber mei Freind kimmt spada. Kinna ma unsre Biacha nachm Tauschn an da Thekn abgebn?"
+        ],
+        [
+          "Split the message into two jobs",
+          "Circle what the visitor has already told you about the two arrivals. Underline the question about leaving books. Read it as a request for permission. Plan a reply that directly answers it."
+        ],
+        [
+          "Change how you address the reader",
+          "Write an affirmative response to a friend and a polite refusal from the front desk. Give a brief reason and an alternative in the refusal. Keep the timing consistent in both answers."
+        ],
+        [
+          "Check with a new reader",
+          "Remove the original message and give someone just your reply. Ask them what action they should take. If their answer is uncertain, revise the instruction or the time reference."
+        ]
+      ]
+    },
+    {
+      "id": "guide-bavarian-guide-to-verb-retrieval",
+      "title": "Retrieve verb forms in Bavarian",
+      "summary": "Learn a contrast from the trainer, then use both forms in short sentences.",
+      "minutes": 5,
+      "lesson": "path-retell-a-missed-bus",
+      "sections": [
+        [
+          "Start with a single verb",
+          "Filter the trainer to “sei (be).” Begin with “i (present),” then switch to “i (negative).” Read the full prompt each time. Say who or what the form represents before answering."
+        ],
+        [
+          "Put the forms side by side",
+          "Use “i bin” for “sei (be)” in the first prompt and “i bin ned” for “sei (be)” in the second. Underline the part that changes. If the main verb stays the same, identify the subject, marker, or auxiliary that supplies the difference."
+        ],
+        [
+          "Try the contrast in context",
+          "Write two short sentences that make the contrast useful. Ask someone to read one English gloss and try to say or write the course-language version from memory. Check it against the trainer before switching verbs."
+        ]
+      ]
+    },
+    {
+      "id": "guide-bavarian-guide-to-summarizing-evidence",
+      "title": "Summarize two sources in Bavarian",
+      "summary": "Write a short summary that keeps a count, an observation, and an open question distinct.",
+      "minutes": 5,
+      "lesson": "path-mediate-a-local-meeting",
+      "sections": [
+        [
+          "What the organizers recorded",
+          "The organizers recorded more books exchanged this time. They did not count the people who came just to look.",
+          "De Organisatoren ham des Moi mehr tauschte Biacha aufgschriebn. De Leit, de bloß zum Schaun kemma san, ham s’ ned zählt."
+        ],
+        [
+          "What the volunteer observed",
+          "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time.",
+          "A Helferin sogt, dass ma an neia Raum leichter gfundn hod. Aber manche Leit ham as Schuid ned lesn kenna. Sie schlogt fürs nächste Moi a deutlicheres Schuid vor."
+        ],
+        [
+          "Name the thing being counted",
+          "Write the unit of the first account and identify the group that was omitted. In a second column record the volunteer’s observations and suggestion. Mark which details can be attributed to one source only."
+        ],
+        [
+          "Write for someone deciding what to do",
+          "Draft two sentences that report the findings and one that recommends a reversible test. Keep the suggestion for a clearer sign distinct from what has already happened. Give one question for people who were left out of the records."
+        ]
+      ]
+    }
+  ],
+  "trainer": {
+    "language": "bar",
+    "subjectLabels": {
+      "1": ""
+    },
+    "formLabels": {
+      "present": "i (present)",
+      "negative": "i (negative)",
+      "familiar": "du (present)"
+    },
+    "characters": [
+      "ä",
+      "ö",
+      "ü",
+      "ß"
+    ],
+    "verbs": [
+      {
+        "infinitive": "sei (be)",
+        "conjugations": {
+          "present": {
+            "1": "i bin"
+          },
+          "negative": {
+            "1": "i bin ned"
+          },
+          "familiar": {
+            "1": [
+              "du bist",
+              "du bisd"
+            ]
+          }
+        }
+      },
+      {
+        "infinitive": "ham (have)",
+        "conjugations": {
+          "present": {
+            "1": [
+              "i hab",
+              "i hoab",
+              "i hob"
+            ]
+          },
+          "negative": {
+            "1": [
+              "i hab ned",
+              "i hoab ned",
+              "i hob ned"
+            ]
+          },
+          "familiar": {
+            "1": [
+              "du host",
+              "du hast"
+            ]
+          }
+        }
+      },
+      {
+        "infinitive": "geh (go)",
+        "conjugations": {
+          "present": {
+            "1": "i geh"
+          },
+          "negative": {
+            "1": "i geh ned"
+          },
+          "familiar": {
+            "1": "du gehst"
+          }
+        }
+      },
+      {
+        "infinitive": "kemma (come)",
+        "conjugations": {
+          "present": {
+            "1": "i kimm"
+          },
+          "negative": {
+            "1": "i kimm ned"
+          },
+          "familiar": {
+            "1": "du kimmst"
+          }
+        }
+      },
+      {
+        "infinitive": "mögn (like)",
+        "conjugations": {
+          "present": {
+            "1": "i mog"
+          },
+          "negative": {
+            "1": "i mog ned"
+          },
+          "familiar": {
+            "1": "du mogst"
+          }
+        }
+      },
+      {
+        "infinitive": "wissen (know)",
+        "conjugations": {
+          "present": {
+            "1": "i woaß"
+          },
+          "negative": {
+            "1": "i woaß ned"
+          },
+          "familiar": {
+            "1": "du woaßt"
+          }
+        }
+      },
+      {
+        "infinitive": "machn (do)",
+        "conjugations": {
+          "present": {
+            "1": "i mach"
+          },
+          "negative": {
+            "1": "i mach ned"
+          },
+          "familiar": {
+            "1": "du machst"
+          }
+        }
+      },
+      {
+        "infinitive": "kenna (can)",
+        "conjugations": {
+          "present": {
+            "1": "i ko"
+          },
+          "negative": {
+            "1": "i ko ned"
+          },
+          "familiar": {
+            "1": [
+              "du kannst",
+              "du konnst"
+            ]
+          }
+        }
+      },
+      {
+        "infinitive": "sogn (say)",
+        "conjugations": {
+          "present": {
+            "1": "i sog"
+          },
+          "negative": {
+            "1": "i sog ned"
+          },
+          "familiar": {
+            "1": "du sogst"
+          }
+        }
+      },
+      {
+        "infinitive": "doa (do)",
+        "conjugations": {
+          "present": {
+            "1": "i dua"
+          },
+          "negative": {
+            "1": "i dua ned"
+          },
+          "familiar": {
+            "1": [
+              "du duasd",
+              "du duast"
+            ]
+          }
+        }
+      },
+      {
+        "infinitive": "seng (see)",
+        "conjugations": {
+          "present": {
+            "1": "i sigg"
+          },
+          "negative": {
+            "1": "i sigg ned"
+          },
+          "familiar": {
+            "1": [
+              "du siggsd",
+              "du siggst"
+            ]
+          }
+        }
+      }
+    ],
+    "description": "Write the whole phrase with i or du as shown. Use ned for the negative in this Central Bavarian model."
+  }
+}

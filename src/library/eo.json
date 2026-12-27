@@ -1,0 +1,1748 @@
+{
+  "units": [
+    {
+      "title": "Core sentence patterns",
+      "level": "A1",
+      "lessons": [
+        {
+          "id": "path-introductions",
+          "name": "Say hello and give your name",
+          "summary": "Use Saluton and Mi nomiĝas.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Saluton is a common greeting. Mi means “I,” vi means “you,” and estas is the present of esti. Nomiĝas is useful for giving your name.",
+              "examples": [
+                [
+                  "Saluton!",
+                  "Hello!"
+                ],
+                [
+                  "Mi nomiĝas Ada.",
+                  "My name is Ada."
+                ],
+                [
+                  "Kiel vi nomiĝas?",
+                  "What is your name?"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "What asks for a name?",
+            "choices": [
+              "Mi estas Ada.",
+              "Kiel vi nomiĝas?",
+              "Ĝis revido!"
+            ],
+            "answer": 1,
+            "explanation": "Kiel vi nomiĝas? asks “What are you called?”"
+          },
+          "practice": "Introduce yourself and ask a partner their name."
+        },
+        {
+          "id": "path-noun-and-object-endings",
+          "name": "Recognize noun and object endings",
+          "summary": "Use -o for a noun and -n for a common direct object.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Nouns have -o as their base ending. Plural nouns add -j. A direct object usually adds -n after the singular or plural ending. An adjective commonly matches its noun in number and case.",
+              "examples": [
+                [
+                  "la libro",
+                  "the book"
+                ],
+                [
+                  "Mi legas la libron.",
+                  "I read the book."
+                ],
+                [
+                  "Mi legas bonajn librojn.",
+                  "I read good books."
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which marks a plural direct object?",
+            "choices": [
+              "-o",
+              "-oj",
+              "-ojn"
+            ],
+            "answer": 2,
+            "explanation": "The plural -j comes before the object marker -n."
+          },
+          "practice": "Rewrite Mi vidas belan domon with two houses and match the adjective."
+        },
+        {
+          "id": "path-regular-verb-endings",
+          "name": "Use regular verb endings",
+          "summary": "Change time without changing the form for different subjects.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Use -i for the infinitive, -as for the present, -is for the past, and -os for the future. These endings stay the same across subjects.",
+              "examples": [
+                [
+                  "Mi lernas Esperanton.",
+                  "I study Esperanto."
+                ],
+                [
+                  "Ni lernis hieraŭ.",
+                  "We studied yesterday."
+                ],
+                [
+                  "Ŝi lernos morgaŭ.",
+                  "She’ll study tomorrow."
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "What is the future of legi?",
+            "choices": [
+              "legas",
+              "legos",
+              "legis"
+            ],
+            "answer": 1,
+            "explanation": "Replace -i with -os."
+          },
+          "practice": "Use legi in one present, one past, and one future sentence."
+        },
+        {
+          "id": "path-build-tools-and-places",
+          "name": "Build names for tools and places",
+          "summary": "Notice the difference between -il- and -ej-.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "With an appropriate root, -il- names a tool for an action and -ej- names a place associated with it. The final -o produces a noun.",
+              "examples": [
+                [
+                  "tranĉilo",
+                  "a knife or cutting tool"
+                ],
+                [
+                  "kuirejo",
+                  "a kitchen"
+                ],
+                [
+                  "lernejo",
+                  "a school"
+                ],
+                [
+                  "ludilo",
+                  "a toy"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which word names a place for learning?",
+            "choices": [
+              "ludilo",
+              "lernejo",
+              "tranĉilo"
+            ],
+            "answer": 1,
+            "explanation": "Lern-ej-o combines learning with the place suffix."
+          },
+          "practice": "Choose two familiar actions and invent a tool name or place name for each. Explain your choices."
+        }
+      ]
+    },
+    {
+      "title": "Sounds, questions, and possession",
+      "level": "A1",
+      "lessons": [
+        {
+          "id": "path-accented-letters-and-stress",
+          "name": "Read Esperanto’s accented letters",
+          "summary": "Connect accented letters to sounds and find the stressed syllable.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Esperanto normally stresses the next-to-last syllable. Ĉ sounds like ch in “chair,” ŝ like sh in “ship,” and ĝ like the j in “jam.” In aŭ, ŭ is a glide and the two letters belong to one syllable.",
+              "examples": [
+                [
+                  "ĉevalo",
+                  "horse, stressed on va"
+                ],
+                [
+                  "ŝlosilo",
+                  "key, stressed on si"
+                ],
+                [
+                  "morgaŭ",
+                  "tomorrow, stressed on mor"
+                ],
+                [
+                  "aŭdi",
+                  "to hear, stressed on aŭ"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which syllable is stressed in ĉevalo?",
+            "choices": [
+              "ĉe",
+              "va",
+              "lo"
+            ],
+            "answer": 1,
+            "explanation": "Ĉe-va-lo has three syllables, so va gets the stress."
+          },
+          "practice": "Divide ŝlosilo and morgaŭ into syllables. Tap the stressed syllable as you read each word."
+        },
+        {
+          "id": "path-ask-with-chu-and-kiu",
+          "name": "Ask yes/no and identification questions",
+          "summary": "Choose ĉu for a yes/no answer and kiu to identify a person.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Ĉu starts a yes/no question and can keep the word order of a statement. Kiu asks which person or thing. Kie asks for a place.",
+              "examples": [
+                [
+                  "Ĉu vi studas?",
+                  "Do you study?"
+                ],
+                [
+                  "Kiu studas kun vi?",
+                  "Who studies with you?"
+                ],
+                [
+                  "Kie vi studas?",
+                  "Where do you study?"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which question asks for the identity of a person?",
+            "choices": [
+              "Ĉu vi studas?",
+              "Kiu studas kun vi?",
+              "Kie vi studas?"
+            ],
+            "answer": 1,
+            "explanation": "Kiu requests an identity."
+          },
+          "practice": "Ask about one study partner using ĉu, kiu, and kie. Give a different kind of answer to each question."
+        },
+        {
+          "id": "path-agree-with-mia-and-viaj",
+          "name": "Match possessives to nouns",
+          "summary": "Use mia, viaj, and an object ending together.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Possessives formed from pronouns behave like adjectives. In viaj libroj, the plural -j appears on both words. Add -n to both when the phrase is a direct object.",
+              "examples": [
+                [
+                  "mia libro",
+                  "my book"
+                ],
+                [
+                  "viaj libroj",
+                  "your books"
+                ],
+                [
+                  "Mi vidas viajn librojn.",
+                  "I see your books."
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which phrase fits “I see your books”?",
+            "choices": [
+              "via libro",
+              "viaj libroj",
+              "viajn librojn"
+            ],
+            "answer": 2,
+            "explanation": "Both adjective and noun take plural -j and object -n."
+          },
+          "practice": "Change viajn librojn to “my books,” and then to one of your own possessions."
+        }
+      ]
+    },
+    {
+      "title": "Elementary",
+      "level": "A2",
+      "lessons": [
+        {
+          "id": "path-confirm-a-meeting",
+          "name": "Confirm a meeting time",
+          "summary": "Read an arrangement and reply with an alternative.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Ni renkontiĝos ĉe la biblioteko je la tria. Se vi ne povos veni, bonvolu skribi antaŭ tagmezo.",
+                  "We’ll meet at the library at three. If you can’t come, please write before noon."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Je introduces the clock time and antaŭ marks the deadline. Se introduces the condition.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "When should someone write if they can’t come?",
+            "choices": [
+              "Before noon",
+              "At three",
+              "After the meeting"
+            ],
+            "answer": 0,
+            "explanation": "Antaŭ tagmezo is the deadline."
+          },
+          "practice": "Send a short reply accepting three or proposing another time."
+        },
+        {
+          "id": "path-order-quantities-with-da",
+          "name": "Order a quantity with da",
+          "summary": "Recognize a measure and a part of a known whole.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Mi mendis du tasojn da teo kaj pecon de la kuko. La teo jam venis. Ĉu vi povas alporti la kukon ankaŭ?",
+                  "I ordered two cups of tea and a piece of the cake. The tea has already come. Can you bring the cake too?"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Da follows a quantity, as in du tasojn da teo. De in pecon de la kuko identifies the particular cake from which the portion comes. The quantity word takes the object ending where the whole phrase is an object.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which phrase expresses a quantity of tea?",
+            "choices": [
+              "de la kuko",
+              "du tasojn da teo",
+              "la teo jam venis"
+            ],
+            "answer": 1,
+            "explanation": "Tasojn counts the cups and da attaches the substance measured."
+          },
+          "practice": "Order one measured drink and a portion of a specific item. Underline the -n on the quantity phrase."
+        },
+        {
+          "id": "path-make-requests-with-u",
+          "name": "Make a request with -u",
+          "summary": "Use paragraph context and bonvolu to hear the force of the volitive.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Bonvolu fermi la fenestron. Poste malfermu la pordon por la vizitantoj.",
+                  "Please close the window. Then open the door for the visitors."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "The -u ending presents an action as desired, requested, or commanded. Bonvolu fermi uses an infinitive after the politeness formula. Malfermu illustrates a direct instruction with -u.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which form is the direct request for opening the door?",
+            "choices": [
+              "malfermas",
+              "malfermis",
+              "malfermu"
+            ],
+            "answer": 2,
+            "explanation": "Malfermu uses the volitive ending -u."
+          },
+          "practice": "Write one request using bonvolu plus an infinitive, and one direct instruction with -u. Compare fermu and malfermu in the verb trainer."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "A2",
+      "lessons": [
+        {
+          "id": "path-practice-look-up-a-venue",
+          "name": "Find the right place on a notice",
+          "summary": "Tell public buildings apart and choose the right term for a destination.",
+          "sections": [
+            {
+              "title": "Vocabulary in this task",
+              "text": "Compare the meanings before you turn the nouns into destination phrases. If a form changes in a sentence, write that form next to the dictionary form.",
+              "examples": [
+                [
+                  "biblioteko",
+                  "library"
+                ],
+                [
+                  "lernejo",
+                  "school"
+                ],
+                [
+                  "merkato",
+                  "market"
+                ],
+                [
+                  "domo",
+                  "house"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which entry is the right destination for borrowing a book?",
+            "choices": [
+              "biblioteko",
+              "lernejo",
+              "merkato",
+              "domo"
+            ],
+            "answer": 0,
+            "explanation": "In this set, biblioteko corresponds to “library.”"
+          },
+          "practice": "Make two short notices for the same event in different places. Give a place and time in each. Then give a friend only one notice and ask them to identify the destination."
+        },
+        {
+          "id": "path-practice-read-a-changed-venue",
+          "name": "Find the time and the new venue",
+          "summary": "Read a short notice and locate its time, place, and the reason for a closure.",
+          "sections": [
+            {
+              "title": "Event notice",
+              "text": "",
+              "examples": [
+                [
+                  "La librointerŝanĝo okazos je la dekunua en la biblioteko. La subĉiela rendevuejo estas fermita pro la pluvo.",
+                  "The book exchange will take place at eleven at the library. The outdoor meeting place is closed because of the rain."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Copy the time and the destination from the first sentence. Use the second sentence to identify the place to avoid and the reason it is unavailable.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Je la dekunua gives the time. Pro la pluvo introduces the reason for closing the outdoor place.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Where and when should a visitor arrive?",
+            "choices": [
+              "Outside at eleven",
+              "At the library at eleven",
+              "At the library in the evening"
+            ],
+            "answer": 1,
+            "explanation": "The first sentence gives eleven at the library. The second sentence rules out the outdoor meeting spot."
+          },
+          "practice": "Write a one-line reminder. Then move the event to the afternoon and change its location. Keep the two versions as separate messages."
+        }
+      ]
+    },
+    {
+      "title": "Intermediate",
+      "level": "B1",
+      "lessons": [
+        {
+          "id": "path-retell-a-delayed-trip",
+          "name": "Retell a delayed trip",
+          "summary": "Connect an interrupted journey to the choice you made.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Dum mi atendis la trajnon, oni anoncis longan prokraston. Ĉar mi devis alveni antaŭ la vespero, mi prenis buson. Fine mi alvenis nur dek minutojn malfrue.",
+                  "While I was waiting for the train, they announced a long delay. Because I had to arrive before evening, I took a bus. In the end I was only ten minutes late."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Dum gives an ongoing background event, ĉar states a reason, and fine introduces the outcome.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Why did the speaker take a bus?",
+            "choices": [
+              "They had to arrive before evening.",
+              "The bus was already full.",
+              "They had never ridden a train."
+            ],
+            "answer": 0,
+            "explanation": "The ĉar clause states the reason."
+          },
+          "practice": "Tell a different story with dum, ĉar, and fine."
+        },
+        {
+          "id": "path-compare-quantities-with-kiom",
+          "name": "Ask and compare quantities",
+          "summary": "Compare kiom and tiom without losing the noun they measure.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Kiom da libroj ni kunportu? Ni havas du skatolojn, sed tiom da libroj ne necesas. Kunportu nur la librojn, kiujn la lernantoj elektis.",
+                  "How many books should we bring? We have two boxes, but that many books are unnecessary. Bring only the books the learners chose."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Kiom da asks for a quantity, and tiom da refers to an amount already understood. Nur limits which books the speaker wants.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which books should be brought?",
+            "choices": [
+              "The ones chosen by the learners",
+              "Anything that fills both boxes",
+              "Only handwritten ones"
+            ],
+            "answer": 0,
+            "explanation": "The last sentence identifies the chosen books."
+          },
+          "practice": "Ask how many chairs to bring, then give a precise count and a condition."
+        },
+        {
+          "id": "path-show-cause-with-ig",
+          "name": "Show who caused a change",
+          "summary": "Use -ig and -iĝ to distinguish causing a change from undergoing it.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Mi varmigis la supon, ĉar ĝi estis malvarma. Dum mi metis la telerojn sur la tablon, la ĉambro ankaŭ varmiĝis.",
+                  "I heated the soup because it was cold. While I set the plates on the table, the room also warmed up."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Varmigis assigns the speaker the role of cause and names the soup as the object. Varmiĝis describes the room becoming warmer. The second clause can stand without specifying who caused the change.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which thing undergoes a change without a stated agent in its clause?",
+            "choices": [
+              "La teleroj",
+              "La ĉambro",
+              "La tablo"
+            ],
+            "answer": 1,
+            "explanation": "La ĉambro varmiĝis describes the room’s change."
+          },
+          "practice": "Write two pairs with a cause and a change. Try purigi/puriĝi or sekigi/sekiĝi."
+        },
+        {
+          "id": "path-connect-events-with-kiam-and-tiam",
+          "name": "Connect events with kiam and tiam",
+          "summary": "Use correlatives to link a time, place, and object.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Kiam la trajno alvenis, tiam ni ekiris. Tie, kie ni atendis la buson, mi trovis la libron, kiun vi perdis.",
+                  "When the train arrived, that was when we set out. There, where we waited for the bus, I found the book you lost."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Kiam introduces a time clause and tiam points back to that time. Kie introduces the place. Kiun takes -n because it is the object of perdis in its own clause.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Why does kiun end in -n?",
+            "choices": [
+              "It is plural.",
+              "It is the object of perdis.",
+              "It comes after kie."
+            ],
+            "answer": 1,
+            "explanation": "The noun’s role in its own clause determines the ending."
+          },
+          "practice": "Retell the trip with a different location and object. Use kie once and check whether your relative pronoun needs -n."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "B1",
+      "lessons": [
+        {
+          "id": "path-practice-retell-a-changed-plan",
+          "name": "Retell a change of plans",
+          "summary": "Connect a reason, a new arrangement, and a visitor’s next step.",
+          "sections": [
+            {
+              "title": "Event notice",
+              "text": "",
+              "examples": [
+                [
+                  "La librointerŝanĝo okazos je la dekunua en la biblioteko. La subĉiela rendevuejo estas fermita pro la pluvo.",
+                  "The book exchange will take place at eleven at the library. The outdoor meeting place is closed because of the rain."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Visitor message",
+              "text": "",
+              "examples": [
+                [
+                  "Mi povas veni je la dekunua, sed mia amiko alvenos poste. Ĉu ni povas lasi niajn librojn ĉe la akceptejo post la interŝanĝo?",
+                  "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Arrange the facts in order. Start with the outdoor spot becoming unavailable, move to the library arrangement, then add what the visitor needs to find out.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Je la dekunua gives the time. Pro la pluvo introduces the reason for closing the outdoor place.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which sequence preserves the two sources?",
+            "choices": [
+              "The drop-off is rejected, causing the site to move outside.",
+              "The friend arrives first and decides to close the library.",
+              "Rain closes the outdoor spot, the exchange is at the library, and a visitor asks about a late drop-off."
+            ],
+            "answer": 2,
+            "explanation": "The notice explains the venue and the visitor adds a practical question. Neither announces an answer to that question."
+          },
+          "practice": "Retell the change in three sentences, keeping the reason and the unresolved question. Then add a fourth sentence describing what you would do next."
+        }
+      ]
+    },
+    {
+      "title": "Upper intermediate",
+      "level": "B2",
+      "lessons": [
+        {
+          "id": "path-propose-a-reversible-change",
+          "name": "Propose a reversible change",
+          "summary": "Use conditional verbs and a criterion for judging a trial.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Pli longa malfermado utilus al laborantoj, kvankam ĝi kostus pli. Ni povus provi ĝin dum unu monato, kondiĉe ke ni aparte mezuru vizitojn kaj elspezojn.",
+                  "Longer opening hours would help workers, although they would cost more. We could try them for a month provided we measure visits and expenses separately."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "The -us ending presents possibilities. Kvankam concedes a cost, and kondiĉe ke states what the trial depends on.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What condition does the author attach?",
+            "choices": [
+              "Measure visits and expenses separately.",
+              "End all evening hours.",
+              "Measure only costs."
+            ],
+            "answer": 0,
+            "explanation": "The kondiĉe clause names both measures."
+          },
+          "practice": "Write a short alternative proposal. Include a real drawback and a test that could change your recommendation."
+        },
+        {
+          "id": "path-distinguish-reading-from-having-read",
+          "name": "Distinguish reading from having read",
+          "summary": "Compare active participles -anta and -inta against a reference time.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "La redaktanto ankoraŭ leganta la tekston markis la erarojn. La redaktanto jam leginta ĝin sendis resumon al la aŭtoro.",
+                  "The editor still reading the text marked the errors. The editor who had already read it sent the author a summary."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Leganta describes ongoing reading at the reference point. Leginta describes the reading as complete. The main verbs are both past, so the difference comes from the participle, reinforced by ankoraŭ and jam.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which editor had finished reading before the action described?",
+            "choices": [
+              "The one described with leganta",
+              "The one described with leginta",
+              "Both, because the main verbs are past"
+            ],
+            "answer": 1,
+            "explanation": "Leginta marks the reading as completed relative to the rest of the sentence."
+          },
+          "practice": "Write two parallel descriptions with skribanta and skribinta. Explain what moment each participle is relative to."
+        },
+        {
+          "id": "path-report-a-process-and-a-result",
+          "name": "Report a process and a finished result",
+          "summary": "Choose between passive -ata and -ita as a project changes state.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "La raporto estas reviziata ĉi-matene. Kiam ĝi estos reviziita, la teamo sendos ĝin al la komitato.",
+                  "The report is being revised this morning. When it has been revised, the team will send it to the committee."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Reviziata presents the process. Reviziita marks completion. Estos puts that completed state in the future. Read the participle and the auxiliary together.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "When will the team send the report?",
+            "choices": [
+              "While someone is still revising it",
+              "Once the revision is complete",
+              "Before the committee exists"
+            ],
+            "answer": 1,
+            "explanation": "Estos reviziita sets completion as the condition."
+          },
+          "practice": "Write a project update with one task in progress and one condition that requires a finished task."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "B2",
+      "lessons": [
+        {
+          "id": "path-practice-compare-sign-and-location",
+          "name": "Balance a good location with clearer signs",
+          "summary": "Acknowledge what improved and recommend a proportionate change.",
+          "sections": [
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Volontulino diras, ke la novan ĉambron estis pli facile trovi, sed ke kelkaj vizitantoj ne povis legi la ŝildon. Ŝi proponas pli klaran ŝildon por la venonta fojo.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Separate convenience of the room from readability of the sign. State a recommendation that addresses the observed problem while preserving any benefit.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Nur limits the purpose, and kelkaj points to some visitors. Keep those two scope markers separate.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which recommendation addresses both points?",
+            "choices": [
+              "Move the exchange outdoors immediately.",
+              "Keep the sign exactly as it is.",
+              "Keep the easier-to-find room and test a clearer sign."
+            ],
+            "answer": 2,
+            "explanation": "The room and the sign are separate parts of the visitor experience. Changing the sign can address the problem without giving up the room’s advantage."
+          },
+          "practice": "Make your recommendation in three sentences. Acknowledge the current sign’s purpose and explain what you would test."
+        },
+        {
+          "id": "path-practice-argue-for-a-better-count",
+          "name": "Argue for a better count",
+          "summary": "Propose a measurement that answers a different question from the original count.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "La organizantoj registris pli da interŝanĝitaj libroj ĉi-foje. Ili ne kalkulis la homojn, kiuj venis nur por rigardi.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Volontulino diras, ke la novan ĉambron estis pli facile trovi, sed ke kelkaj vizitantoj ne povis legi la ŝildon. Ŝi proponas pli klaran ŝildon por la venonta fojo.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "List two outcomes that the organizers might care about. The record counts exchanges, while the feedback suggests a reason some visitors may have had trouble navigating.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Nur limits the purpose, and kelkaj points to some visitors. Keep those two scope markers separate.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which measurement would add information about who visited?",
+            "choices": [
+              "Count arrivals separately from book exchanges.",
+              "Count each book twice.",
+              "Ask staff to estimate the number of signs."
+            ],
+            "answer": 0,
+            "explanation": "A separate arrival count would cover people who came without exchanging a book."
+          },
+          "practice": "Write a short proposal for separate arrival and exchange counts. Include an objection about effort and a way to keep the task manageable."
+        }
+      ]
+    },
+    {
+      "title": "Advanced",
+      "level": "C1",
+      "lessons": [
+        {
+          "id": "path-qualify-a-survey-claim",
+          "name": "Qualify a survey claim",
+          "summary": "Separate a finding about respondents from a wider claim.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Multaj respondintoj preferis la novan horaron. Tamen la enketo atingis ĉefe homojn, kiuj jam vizitis la lokon. Oni ne povas konkludi el tio sola, ke la horaro plaĉus al la tuta kvartalo.",
+                  "Many respondents preferred the new timetable. However, the survey mainly reached people who already visited. That alone cannot show that the whole neighborhood would like the hours."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Ĉefe limits the group. El tio sola limits the basis for drawing an inference. Preserve both when turning the report into a recommendation.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Who is directly described?",
+            "choices": [
+              "People who responded",
+              "Everyone in the city",
+              "Only people who never visited"
+            ],
+            "answer": 0,
+            "explanation": "The observation refers to respondents."
+          },
+          "practice": "Recast the paragraph as a three-sentence briefing that names one additional group to survey."
+        },
+        {
+          "id": "path-report-speech-with-original-tense",
+          "name": "Report someone’s words without automatic backshift",
+          "summary": "Retain the reported time while changing the speaker and calendar references.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Lunde Lea diris: «Mi venos morgaŭ.» Poste mi raportis, ke Lea diris, ke ŝi venos la sekvan tagon.",
+                  "On Monday Lea said, “I’ll come tomorrow.” Later I reported that Lea had said she would come the following day."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Venos is retained from the original statement. Mi becomes ŝi, and la sekvan tagon anchors the day to the original Monday. A past reporting verb does not by itself turn the quoted future into -is.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "On which day did Lea plan to come?",
+            "choices": [
+              "Monday",
+              "Tuesday",
+              "The day after the later report"
+            ],
+            "answer": 1,
+            "explanation": "Morgaŭ is relative to what Lea said on Monday."
+          },
+          "practice": "Report a promise originally made last week. Preserve its future form and replace any pronouns and calendar expressions that would otherwise be ambiguous."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "C1",
+      "lessons": [
+        {
+          "id": "path-practice-preserve-attribution",
+          "name": "Keep claims attached to their sources",
+          "summary": "Distinguish information in a record from a person’s observation.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "La organizantoj registris pli da interŝanĝitaj libroj ĉi-foje. Ili ne kalkulis la homojn, kiuj venis nur por rigardi.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Volontulino diras, ke la novan ĉambron estis pli facile trovi, sed ke kelkaj vizitantoj ne povis legi la ŝildon. Ŝi proponas pli klaran ŝildon por la venonta fojo.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Trace each claim to the organizers or the volunteer. Identify where the language formally introduces reported speech or uses a phrase equivalent to “according to.”",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Nur limits the purpose, and kelkaj points to some visitors. Keep those two scope markers separate.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which claim is attributed to the volunteer?",
+            "choices": [
+              "Some visitors could not read the sign.",
+              "More books were exchanged.",
+              "Visitors who only looked were omitted from the count."
+            ],
+            "answer": 0,
+            "explanation": "The second source gives the volunteer’s observations. The organizers provide the count and its limit."
+          },
+          "practice": "Write a two-sentence briefing with a distinct attribution for each source. Then rewrite it as an email without changing who said what."
+        },
+        {
+          "id": "path-practice-detect-an-inference-gap",
+          "name": "Detect a gap between evidence and a claim",
+          "summary": "Identify the evidence required to say whether more people attended.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "La organizantoj registris pli da interŝanĝitaj libroj ĉi-foje. Ili ne kalkulis la homojn, kiuj venis nur por rigardi.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Volontulino diras, ke la novan ĉambron estis pli facile trovi, sed ke kelkaj vizitantoj ne povis legi la ŝildon. Ŝi proponas pli klaran ŝildon por la venonta fojo.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Separate the unit being counted from the population being discussed. Decide whether both the count and the testimony answer the question of overall attendance.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Nur limits the purpose, and kelkaj points to some visitors. Keep those two scope markers separate.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What can the sources establish about overall attendance?",
+            "choices": [
+              "They give no complete attendance count.",
+              "They show that every visitor exchanged a book.",
+              "They prove that fewer people came than before."
+            ],
+            "answer": 0,
+            "explanation": "The count covers exchanged books, and the volunteer reports a problem with the sign. Neither gives total attendance."
+          },
+          "practice": "Draft a brief note that gives a supported result, an uncertain finding, and the evidence you would need to resolve it."
+        }
+      ]
+    },
+    {
+      "title": "Proficiency",
+      "level": "C2",
+      "lessons": [
+        {
+          "id": "path-mediate-two-esperanto-accounts",
+          "name": "Mediate two accounts of participation",
+          "summary": "Distinguish language access from the time or tools needed to participate.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "La organizantoj diras, ke la kunveno estas alirebla, ĉar la materialoj estas haveblaj en pluraj lingvoj. Ili pretas traduki pliajn dokumentojn, se la partoprenantoj tion petos.",
+                  "The organizers say the meeting is accessible because materials are available in several languages. They will translate additional documents if participants request them."
+                ],
+                [
+                  "La partoprenantoj dankas pro la tradukoj, sed atentigas, ke la petila proceduro kostas tempon. Krome, homoj sen stabila retkonekto eble ne ricevos la dokumentojn antaŭ la kunveno.",
+                  "Participants appreciate the translations but point out that submitting a request takes time. In addition, people without a stable internet connection may not receive the documents before the meeting."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Distinguish linguistic availability from delivery. Dankas … sed atentigas preserves approval and an unresolved problem. Avoid converting a conditional translation offer into universal access.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What improvement follows from both accounts?",
+            "choices": [
+              "Remove the existing translations.",
+              "Offer timely translated materials through a reachable channel.",
+              "Assume no participants need additional documents."
+            ],
+            "answer": 1,
+            "explanation": "Access requires both translation and a practical way to obtain it."
+          },
+          "practice": "Write a neutral committee summary and a short invitation. Explain how to request documents and preserve uncertainty about what is already available."
+        },
+        {
+          "id": "path-edit-a-notice-for-precise-scope",
+          "name": "Edit a notice for precise scope",
+          "summary": "Clarify which conditions apply to whom in a public notice.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Nur la vizitantoj kun antaŭa rezervo rajtas eniri la salonon antaŭ la deka. Post la deka, ankaŭ vizitantoj sen rezervo rajtas eniri, se restas liberaj lokoj.",
+                  "Only visitors with an advance reservation may enter the room before ten. After ten, visitors without a reservation may also enter if places remain."
+                ],
+                [
+                  "En la pli mallonga versio iu skribis, ke ĉiuj povas eniri post la deka. La teamo petis aldoni la kondiĉon pri liberaj lokoj, ĉar sen ĝi la mesaĝo promesas tro multe.",
+                  "In the shorter version someone wrote that everyone can enter after ten. The team asked for the condition about free places to be added, because without it the message promises too much."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Nur sets the scope before ten. Ankaŭ expands eligibility after ten, and se retains the capacity condition. Preserve both rules when shortening.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which fact must the short notice keep?",
+            "choices": [
+              "After ten, unreserved visitors may enter if places remain.",
+              "All visitors may always enter.",
+              "All reservations expire before ten."
+            ],
+            "answer": 0,
+            "explanation": "The condition applies to the added group."
+          },
+          "practice": "Write a one-line sign and a slightly longer explanation. Check that both preserve the time and capacity rules."
+        },
+        {
+          "id": "path-mediate-a-volitive-and-a-proposal",
+          "name": "Preserve the distinction between a request and a proposal",
+          "summary": "Turn two committee statements into a precise note without changing their force.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "La komitato petas, ke oni sendu komentojn ĝis vendredo. Ĝi ankaŭ proponas, ke mallongaj komentoj estu bonvenaj en la sama formularo kiel pli longaj tekstoj.",
+                  "The committee asks people to send comments by Friday. It also proposes that short comments be welcome in the same form as longer submissions."
+                ],
+                [
+                  "La redaktantoj diras, ke ili povus akcepti komentojn per retpoŝto, se la formularo malsukcesus. Ili ankoraŭ ne aprobis duan kanalon por ordinaraj okazoj.",
+                  "The editors say they could accept emailed comments if the form were to fail. They have not yet approved a second channel for ordinary cases."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Sendu presents a request. Estu expresses a proposed policy, while povus and malsukcesus keep email conditional. Distinguish the approved submission deadline from proposals about where comments can be received.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which instruction reflects both statements?",
+            "choices": [
+              "Email is now always accepted.",
+              "The deadline is Friday, and email is a possible fallback if the form fails.",
+              "Only long comments can be submitted."
+            ],
+            "answer": 1,
+            "explanation": "The first statement fixes the deadline and the second keeps email conditional."
+          },
+          "practice": "Write a formal summary for the committee and a short notice for contributors. Preserve the deadline, the proposal about comment length, and email’s conditional status."
+        },
+        {
+          "id": "path-edit-a-translation-for-its-audience",
+          "name": "Edit a translation for its audience",
+          "summary": "Preserve different expectations for access to a record.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "La arkivo disponigas la protokolon tuj post la kunveno. Tio utilas al partoprenintoj, kiuj jam konas la diskuton. Laŭ la redaktoro, pli mallonga versio sekvos kiam eblos kontroli la detalojn.",
+                  "The archive makes the minutes available right after the meeting. This helps participants who already know the discussion. The editor says a shorter version will follow once the details can be checked."
+                ],
+                [
+                  "La legantoj petas mallongan orientiĝilon jam ĉe la unua publikigo. Ili ne postulas konkludojn antaŭ ol la informoj estas kontrolitaj; ili volas trovi la deciditajn aferojn sen tralegi la tutan protokolon.",
+                  "Readers ask for a brief guide at the first publication. They do not demand conclusions before the information is checked. They want to find the decisions without reading the whole record."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Partoprenintoj describes people who took part. Deciditajn describes decisions already taken. Keep these separate from conclusions that still need checking. An orientiĝilo could describe how to find decisions while leaving the shorter checked summary for later.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What could the archive publish immediately without anticipating the later review?",
+            "choices": [
+              "An index to the confirmed decisions",
+              "A final account of every unresolved topic",
+              "A summary phrased as if all readers attended"
+            ],
+            "answer": 0,
+            "explanation": "The guide answers the navigation request without turning pending information into conclusions."
+          },
+          "practice": "Write a public introduction in Esperanto and a separate note for the editor. Identify which facts are settled and which wording requires later verification."
+        }
+      ]
+    }
+  ],
+  "study": [
+    {
+      "id": "guide-esperanto-two-kinds-of-close",
+      "title": "Practice Esperanto opposites with real instructions",
+      "summary": "Use fermi and malfermi in an instruction with a clear order and purpose.",
+      "minutes": 4,
+      "lesson": "path-make-requests-with-u",
+      "sections": [
+        [
+          "Choose a concrete object",
+          "Use a door or window and write fermu la pordon and malfermu la pordon. Underline mal- in the second line and -u in both. The two endings and prefixes have separate roles in the instruction."
+        ],
+        [
+          "Put the instructions in order",
+          "Write a reason to open the door, then say when to close it. If the instruction is a polite request, compare bonvolu followed by the infinitive with an instruction that uses -u on the action verb."
+        ],
+        [
+          "Compare familiar verbs",
+          "Open the dictionary meaning for open and choose a language you already know. Say the same instruction twice, keeping the object and order consistent."
+        ]
+      ]
+    },
+    {
+      "id": "guide-esperanto-guide-to-giving-a-useful-reply",
+      "title": "Write a useful reply in Esperanto",
+      "summary": "Practice answering a request while preserving its timing and practical details.",
+      "minutes": 5,
+      "lesson": "path-confirm-a-meeting",
+      "sections": [
+        [
+          "Read the visitor’s message",
+          "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?",
+          "Mi povas veni je la dekunua, sed mia amiko alvenos poste. Ĉu ni povas lasi niajn librojn ĉe la akceptejo post la interŝanĝo?"
+        ],
+        [
+          "Split the message into two jobs",
+          "Circle what the visitor has already told you about the two arrivals. Underline the question about leaving books. Read it as a request for permission. Plan a reply that directly answers it."
+        ],
+        [
+          "Change how you address the reader",
+          "Write an affirmative response to a friend and a polite refusal from the front desk. Give a brief reason and an alternative in the refusal. Keep the timing consistent in both answers."
+        ],
+        [
+          "Check with a new reader",
+          "Remove the original message and give someone just your reply. Ask them what action they should take. If their answer is uncertain, revise the instruction or the time reference."
+        ]
+      ]
+    },
+    {
+      "id": "guide-esperanto-guide-to-verb-retrieval",
+      "title": "Retrieve verb forms in Esperanto",
+      "summary": "Learn a contrast from the trainer, then use both forms in short sentences.",
+      "minutes": 5,
+      "lesson": "path-retell-a-delayed-trip",
+      "sections": [
+        [
+          "Start with a single verb",
+          "Filter the trainer to “esti.” Begin with “Present (-as),” then switch to “Past (-is).” Read the full prompt each time. Say who or what the form represents before answering."
+        ],
+        [
+          "Put the forms side by side",
+          "Use “estas” for “esti” in the first prompt and “estis” for “esti” in the second. Underline the part that changes. If the main verb stays the same, identify the subject, marker, or auxiliary that supplies the difference."
+        ],
+        [
+          "Try the contrast in context",
+          "Write two short sentences that make the contrast useful. Ask someone to read one English gloss and try to say or write the course-language version from memory. Check it against the trainer before switching verbs."
+        ]
+      ]
+    },
+    {
+      "id": "guide-esperanto-guide-to-summarizing-evidence",
+      "title": "Summarize two sources in Esperanto",
+      "summary": "Write a short summary that keeps a count, an observation, and an open question distinct.",
+      "minutes": 5,
+      "lesson": "path-mediate-two-esperanto-accounts",
+      "sections": [
+        [
+          "What the organizers recorded",
+          "The organizers recorded more books exchanged this time. They did not count the people who came just to look.",
+          "La organizantoj registris pli da interŝanĝitaj libroj ĉi-foje. Ili ne kalkulis la homojn, kiuj venis nur por rigardi."
+        ],
+        [
+          "What the volunteer observed",
+          "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time.",
+          "Volontulino diras, ke la novan ĉambron estis pli facile trovi, sed ke kelkaj vizitantoj ne povis legi la ŝildon. Ŝi proponas pli klaran ŝildon por la venonta fojo."
+        ],
+        [
+          "Name the thing being counted",
+          "Write the unit of the first account and identify the group that was omitted. In a second column record the volunteer’s observations and suggestion. Mark which details can be attributed to one source only."
+        ],
+        [
+          "Write for someone deciding what to do",
+          "Draft two sentences that report the findings and one that recommends a reversible test. Keep the suggestion for a clearer sign distinct from what has already happened. Give one question for people who were left out of the records."
+        ]
+      ]
+    }
+  ],
+  "trainer": {
+    "language": "eo",
+    "subjectLabels": {
+      "1": ""
+    },
+    "formLabels": {
+      "present": "Present (-as)",
+      "past": "Past (-is)",
+      "future": "Future (-os)",
+      "conditional": "Conditional (-us)",
+      "volitive": "Request or wish (-u)",
+      "ongoing": "Ongoing active participle (-anta)",
+      "finished": "Completed active participle (-inta)"
+    },
+    "characters": [
+      "ĉ",
+      "ĝ",
+      "ĥ",
+      "ĵ",
+      "ŝ",
+      "ŭ"
+    ],
+    "verbs": [
+      {
+        "infinitive": "esti",
+        "conjugations": {
+          "present": {
+            "1": "estas"
+          },
+          "past": {
+            "1": "estis"
+          },
+          "future": {
+            "1": "estos"
+          },
+          "conditional": {
+            "1": "estus"
+          },
+          "volitive": {
+            "1": "estu"
+          },
+          "ongoing": {
+            "1": "estanta"
+          },
+          "finished": {
+            "1": "estinta"
+          }
+        }
+      },
+      {
+        "infinitive": "havi",
+        "conjugations": {
+          "present": {
+            "1": "havas"
+          },
+          "past": {
+            "1": "havis"
+          },
+          "future": {
+            "1": "havos"
+          },
+          "conditional": {
+            "1": "havus"
+          },
+          "volitive": {
+            "1": "havu"
+          },
+          "ongoing": {
+            "1": "havanta"
+          },
+          "finished": {
+            "1": "havinta"
+          }
+        }
+      },
+      {
+        "infinitive": "lerni",
+        "conjugations": {
+          "present": {
+            "1": "lernas"
+          },
+          "past": {
+            "1": "lernis"
+          },
+          "future": {
+            "1": "lernos"
+          },
+          "conditional": {
+            "1": "lernus"
+          },
+          "volitive": {
+            "1": "lernu"
+          },
+          "ongoing": {
+            "1": "lernanta"
+          },
+          "finished": {
+            "1": "lerninta"
+          }
+        }
+      },
+      {
+        "infinitive": "legi",
+        "conjugations": {
+          "present": {
+            "1": "legas"
+          },
+          "past": {
+            "1": "legis"
+          },
+          "future": {
+            "1": "legos"
+          },
+          "conditional": {
+            "1": "legus"
+          },
+          "volitive": {
+            "1": "legu"
+          },
+          "ongoing": {
+            "1": "leganta"
+          },
+          "finished": {
+            "1": "leginta"
+          }
+        }
+      },
+      {
+        "infinitive": "skribi",
+        "conjugations": {
+          "present": {
+            "1": "skribas"
+          },
+          "past": {
+            "1": "skribis"
+          },
+          "future": {
+            "1": "skribos"
+          },
+          "conditional": {
+            "1": "skribus"
+          },
+          "volitive": {
+            "1": "skribu"
+          },
+          "ongoing": {
+            "1": "skribanta"
+          },
+          "finished": {
+            "1": "skribinta"
+          }
+        }
+      },
+      {
+        "infinitive": "fari",
+        "conjugations": {
+          "present": {
+            "1": "faras"
+          },
+          "past": {
+            "1": "faris"
+          },
+          "future": {
+            "1": "faros"
+          },
+          "conditional": {
+            "1": "farus"
+          },
+          "volitive": {
+            "1": "faru"
+          },
+          "ongoing": {
+            "1": "faranta"
+          },
+          "finished": {
+            "1": "farinta"
+          }
+        }
+      },
+      {
+        "infinitive": "iri",
+        "conjugations": {
+          "present": {
+            "1": "iras"
+          },
+          "past": {
+            "1": "iris"
+          },
+          "future": {
+            "1": "iros"
+          },
+          "conditional": {
+            "1": "irus"
+          },
+          "volitive": {
+            "1": "iru"
+          },
+          "ongoing": {
+            "1": "iranta"
+          },
+          "finished": {
+            "1": "irinta"
+          }
+        }
+      },
+      {
+        "infinitive": "manĝi",
+        "conjugations": {
+          "present": {
+            "1": "manĝas"
+          },
+          "past": {
+            "1": "manĝis"
+          },
+          "future": {
+            "1": "manĝos"
+          },
+          "conditional": {
+            "1": "manĝus"
+          },
+          "volitive": {
+            "1": "manĝu"
+          },
+          "ongoing": {
+            "1": "manĝanta"
+          },
+          "finished": {
+            "1": "manĝinta"
+          }
+        }
+      },
+      {
+        "infinitive": "trinki",
+        "conjugations": {
+          "present": {
+            "1": "trinkas"
+          },
+          "past": {
+            "1": "trinkis"
+          },
+          "future": {
+            "1": "trinkos"
+          },
+          "conditional": {
+            "1": "trinkus"
+          },
+          "volitive": {
+            "1": "trinku"
+          },
+          "ongoing": {
+            "1": "trinkanta"
+          },
+          "finished": {
+            "1": "trinkinta"
+          }
+        }
+      },
+      {
+        "infinitive": "aŭdi",
+        "conjugations": {
+          "present": {
+            "1": "aŭdas"
+          },
+          "past": {
+            "1": "aŭdis"
+          },
+          "future": {
+            "1": "aŭdos"
+          },
+          "conditional": {
+            "1": "aŭdus"
+          },
+          "volitive": {
+            "1": "aŭdu"
+          },
+          "ongoing": {
+            "1": "aŭdanta"
+          },
+          "finished": {
+            "1": "aŭdinta"
+          }
+        }
+      },
+      {
+        "infinitive": "fermi",
+        "conjugations": {
+          "present": {
+            "1": "fermas"
+          },
+          "past": {
+            "1": "fermis"
+          },
+          "future": {
+            "1": "fermos"
+          },
+          "conditional": {
+            "1": "fermus"
+          },
+          "volitive": {
+            "1": "fermu"
+          },
+          "ongoing": {
+            "1": "fermanta"
+          },
+          "finished": {
+            "1": "ferminta"
+          }
+        }
+      },
+      {
+        "infinitive": "malfermi",
+        "conjugations": {
+          "present": {
+            "1": "malfermas"
+          },
+          "past": {
+            "1": "malfermis"
+          },
+          "future": {
+            "1": "malfermos"
+          },
+          "conditional": {
+            "1": "malfermus"
+          },
+          "volitive": {
+            "1": "malfermu"
+          },
+          "ongoing": {
+            "1": "malfermanta"
+          },
+          "finished": {
+            "1": "malferminta"
+          }
+        }
+      },
+      {
+        "infinitive": "sendi",
+        "conjugations": {
+          "present": {
+            "1": "sendas"
+          },
+          "past": {
+            "1": "sendis"
+          },
+          "future": {
+            "1": "sendos"
+          },
+          "conditional": {
+            "1": "sendus"
+          },
+          "volitive": {
+            "1": "sendu"
+          },
+          "ongoing": {
+            "1": "sendanta"
+          },
+          "finished": {
+            "1": "sendinta"
+          }
+        }
+      },
+      {
+        "infinitive": "varmigi",
+        "conjugations": {
+          "present": {
+            "1": "varmigas"
+          },
+          "past": {
+            "1": "varmigis"
+          },
+          "future": {
+            "1": "varmigos"
+          },
+          "conditional": {
+            "1": "varmigus"
+          },
+          "volitive": {
+            "1": "varmigu"
+          },
+          "ongoing": {
+            "1": "varmiganta"
+          },
+          "finished": {
+            "1": "varmiginta"
+          }
+        }
+      },
+      {
+        "infinitive": "varmiĝi",
+        "conjugations": {
+          "present": {
+            "1": "varmiĝas"
+          },
+          "past": {
+            "1": "varmiĝis"
+          },
+          "future": {
+            "1": "varmiĝos"
+          },
+          "conditional": {
+            "1": "varmiĝus"
+          },
+          "volitive": {
+            "1": "varmiĝu"
+          },
+          "ongoing": {
+            "1": "varmiĝanta"
+          },
+          "finished": {
+            "1": "varmiĝinta"
+          }
+        }
+      },
+      {
+        "infinitive": "raporti",
+        "conjugations": {
+          "present": {
+            "1": "raportas"
+          },
+          "past": {
+            "1": "raportis"
+          },
+          "future": {
+            "1": "raportos"
+          },
+          "conditional": {
+            "1": "raportus"
+          },
+          "volitive": {
+            "1": "raportu"
+          },
+          "ongoing": {
+            "1": "raportanta"
+          },
+          "finished": {
+            "1": "raportinta"
+          }
+        }
+      }
+    ],
+    "description": "Replace the infinitive ending with the requested tense, mood, or active participle ending."
+  }
+}

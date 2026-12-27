@@ -1,0 +1,1789 @@
+{
+  "units": [
+    {
+      "title": "Introductions, spelling, and basic verbs",
+      "level": "A1",
+      "lessons": [
+        {
+          "id": "path-introductions",
+          "name": "Say hello and give your name",
+          "summary": "Use cześć, dzień dobry, and mam na imię.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Cześć is an informal greeting. Dzień dobry fits shops and more formal encounters in the daytime. Mam na imię introduces a given name. Use miło mi when meeting someone.",
+              "examples": [
+                [
+                  "Cześć, mam na imię Ola.",
+                  "Hi, my name is Ola."
+                ],
+                [
+                  "Dzień dobry, jestem Adam.",
+                  "Hello, I’m Adam."
+                ],
+                [
+                  "Miło mi.",
+                  "Nice to meet you."
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which is an appropriate greeting when entering a shop during the day?",
+            "choices": [
+              "Dobranoc.",
+              "Dzień dobry.",
+              "Do widzenia."
+            ],
+            "answer": 1,
+            "explanation": "Dzień dobry is a polite daytime greeting."
+          },
+          "practice": "Greet a friend and introduce yourself. Then try the greeting you would use in a shop."
+        },
+        {
+          "id": "path-spelling",
+          "name": "Recognize Polish spelling patterns",
+          "summary": "Notice letters such as ł and ó and consonant pairs like sz.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "In standard Polish, ł roughly resembles English w, and ó and u represent the same vowel sound. The pair sz roughly resembles English sh. The written forms are important for recognizing individual words.",
+              "examples": [
+                [
+                  "mały",
+                  "small"
+                ],
+                [
+                  "stół",
+                  "table"
+                ],
+                [
+                  "szkoła",
+                  "school"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which word contains the pair sz?",
+            "choices": [
+              "stół",
+              "szkoła",
+              "mały"
+            ],
+            "answer": 1,
+            "explanation": "Sz is the opening pair in szkoła."
+          },
+          "practice": "Copy these three words and mark each ł, ó, or sz before saying them aloud."
+        },
+        {
+          "id": "path-present-tense",
+          "name": "Say what you do every day",
+          "summary": "Practice present forms of czytać and mieszkać.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Polish often leaves the subject pronoun out when the verb ending makes it clear. With czytać, learn czytam, czytasz, and czyta. Mieszkać follows the same set of endings. Other present-tense verbs may use different endings.",
+              "examples": [
+                [
+                  "Czytam książkę.",
+                  "I’m reading a book."
+                ],
+                [
+                  "Mieszkasz tutaj?",
+                  "Do you live here?"
+                ],
+                [
+                  "Ona mieszka w Krakowie.",
+                  "She lives in Kraków."
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Complete “Ja ___ książkę.”",
+            "choices": [
+              "czyta",
+              "czytasz",
+              "czytam"
+            ],
+            "answer": 2,
+            "explanation": "Czytam is the present-tense form for ja."
+          },
+          "practice": "Say where you live using mieszkam and ask someone where they live with Gdzie mieszkasz?"
+        },
+        {
+          "id": "path-byc-miec",
+          "name": "Say what you are and what you have",
+          "summary": "Learn common forms of być and mieć.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Być and mieć have common irregular forms. Begin with jestem, jesteś, jest for być and mam, masz, ma for mieć. Use mam to talk about what you have, including time or a ticket.",
+              "examples": [
+                [
+                  "Jestem w domu.",
+                  "I’m at home."
+                ],
+                [
+                  "Czy masz czas?",
+                  "Do you have time?"
+                ],
+                [
+                  "Ona ma bilet.",
+                  "She has a ticket."
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which says “I have a ticket”?",
+            "choices": [
+              "Jestem biletem.",
+              "Masz bilet.",
+              "Mam bilet."
+            ],
+            "answer": 2,
+            "explanation": "Mam is the first-person singular of mieć."
+          },
+          "practice": "Say where you are and whether you have time, using jestem and mam."
+        }
+      ]
+    },
+    {
+      "title": "Questions and noun forms",
+      "level": "A1",
+      "lessons": [
+        {
+          "id": "path-questions-negation",
+          "name": "Ask a question and say no",
+          "summary": "Use czy for yes/no questions and nie before a verb.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Begin a yes/no question with czy or use a questioning tone in conversation. Put nie before the verb in a negative statement. Question words such as gdzie ask for specific information.",
+              "examples": [
+                [
+                  "Czy pracujesz w sobotę?",
+                  "Do you work on Saturday?"
+                ],
+                [
+                  "Nie pracuję w sobotę.",
+                  "I don’t work on Saturday."
+                ],
+                [
+                  "Gdzie jest toaleta?",
+                  "Where is the restroom?"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Make “Pracuję tutaj” negative.",
+            "choices": [
+              "Pracuję czy tutaj.",
+              "Nie pracuję tutaj.",
+              "Tutaj pracuję nie."
+            ],
+            "answer": 1,
+            "explanation": "Put nie before pracuję."
+          },
+          "practice": "Ask whether someone lives here. Give a negative answer using nie."
+        },
+        {
+          "id": "path-accusative",
+          "name": "Recognize a direct object",
+          "summary": "Use the accusative after a verb such as czytać.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "A direct object in an affirmative sentence commonly takes the accusative. Many feminine nouns in -a change to -ę, such as książka → książkę. Common masculine inanimate nouns often retain their basic form, as in bilet → bilet.",
+              "examples": [
+                [
+                  "Czytam książkę.",
+                  "I’m reading a book."
+                ],
+                [
+                  "Kupuję gazetę.",
+                  "I’m buying a newspaper."
+                ],
+                [
+                  "Mam bilet.",
+                  "I have a ticket."
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which form fills “Czytam ___”?",
+            "choices": [
+              "książka",
+              "książkę",
+              "książką"
+            ],
+            "answer": 1,
+            "explanation": "Książkę is the direct-object form here."
+          },
+          "practice": "Say you are buying a newspaper and then replace newspaper with book."
+        },
+        {
+          "id": "path-locations",
+          "name": "Say where something is",
+          "summary": "Use common place phrases with w and na.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "When w or na answers “where?” about a fixed location, the noun generally takes the locative. Learn complete phrases first, because endings depend on the noun and its spelling.",
+              "examples": [
+                [
+                  "Jestem w szkole.",
+                  "I’m at school."
+                ],
+                [
+                  "Mieszkam w Warszawie.",
+                  "I live in Warsaw."
+                ],
+                [
+                  "Bilet jest na stole.",
+                  "The ticket is on the table."
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which means “in Warsaw”?",
+            "choices": [
+              "z Warszawy",
+              "do Warszawy",
+              "w Warszawie"
+            ],
+            "answer": 2,
+            "explanation": "W Warszawie says where something or someone is."
+          },
+          "practice": "Say that you are at school and that your book is on the table."
+        },
+        {
+          "id": "path-instrumental",
+          "name": "Say what someone does for a living",
+          "summary": "Use the instrumental with jobs after być.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "When a job noun follows a form of być as a description of the subject, it commonly takes the instrumental. Many masculine nouns add -em, while many feminine nouns ending in -a change to -ą.",
+              "examples": [
+                [
+                  "Jestem studentem.",
+                  "I’m a student."
+                ],
+                [
+                  "Jestem studentką.",
+                  "I’m a student."
+                ],
+                [
+                  "Ona jest lekarką.",
+                  "She is a doctor."
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Complete “Ona jest ___” with the feminine form for student.",
+            "choices": [
+              "studentka",
+              "studentkę",
+              "studentką"
+            ],
+            "answer": 2,
+            "explanation": "Studentką is the instrumental form of studentka."
+          },
+          "practice": "Write a sentence with jestem using studentem or studentką, and a sentence about a doctor."
+        }
+      ]
+    },
+    {
+      "title": "Past events and everyday errands",
+      "level": "A1",
+      "lessons": [
+        {
+          "id": "path-past-events",
+          "name": "Talk about what you did yesterday",
+          "summary": "Recognize past forms that change with person and gender.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "A Polish past-tense verb agrees with the subject. For example, “I read” can be czytałem or czytałam. In the third-person singular, compare on czytał, ona czytała, and ono czytało.",
+              "examples": [
+                [
+                  "Wczoraj czytałam książkę.",
+                  "Yesterday I read a book."
+                ],
+                [
+                  "Wczoraj czytałem gazetę.",
+                  "Yesterday I read a newspaper."
+                ],
+                [
+                  "Ona pracowała w domu.",
+                  "She worked at home."
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which form goes with ona in “Ona ___ książkę”?",
+            "choices": [
+              "czytała",
+              "czytał",
+              "czytałem"
+            ],
+            "answer": 0,
+            "explanation": "Czytała is the feminine third-person singular past form."
+          },
+          "practice": "Give one sentence about what you did yesterday, and one about what another person did."
+        },
+        {
+          "id": "path-numbers-and-prices",
+          "name": "Ask about a price",
+          "summary": "Use ile kosztuje and recognize amounts in złoty.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Ask Ile to kosztuje? for one item and Ile kosztują …? for a plural subject. Learn common price phrases in groups: jeden złoty, dwa złote, and pięć złotych.",
+              "examples": [
+                [
+                  "Ile kosztuje bilet?",
+                  "How much is the ticket?"
+                ],
+                [
+                  "Bilet kosztuje dwa złote.",
+                  "The ticket costs two złoty."
+                ],
+                [
+                  "To kosztuje pięć złotych.",
+                  "This costs five złoty."
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which says “five złoty”?",
+            "choices": [
+              "pięć złoty",
+              "pięć złotych",
+              "pięć złote"
+            ],
+            "answer": 1,
+            "explanation": "Use złotych with pięć."
+          },
+          "practice": "Ask how much a ticket costs. Answer once with dwa złote and once with pięć złotych."
+        },
+        {
+          "id": "path-directions",
+          "name": "Ask for directions",
+          "summary": "Ask for the station and understand left, right, and straight ahead.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Use przepraszam to get someone’s attention. Gdzie jest …? asks where a place is. Prosto means straight ahead, w lewo means to the left, and w prawo means to the right.",
+              "examples": [
+                [
+                  "Przepraszam, gdzie jest dworzec?",
+                  "Excuse me, where is the train station?"
+                ],
+                [
+                  "Proszę iść prosto.",
+                  "Please go straight ahead."
+                ],
+                [
+                  "Proszę skręcić w prawo.",
+                  "Please turn right."
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which means “Please turn left”?",
+            "choices": [
+              "Proszę skręcić w lewo.",
+              "Proszę iść prosto.",
+              "Proszę skręcić w prawo."
+            ],
+            "answer": 0,
+            "explanation": "W lewo means to the left."
+          },
+          "practice": "Write two short directions that include one turn."
+        },
+        {
+          "id": "path-at-a-cafe",
+          "name": "Order a drink",
+          "summary": "Use poproszę and ask for the bill.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Use poproszę followed by the thing you want. Many feminine objects in -a change to -ę here, so kawa becomes kawę. Use rachunek to ask for the bill.",
+              "examples": [
+                [
+                  "Poproszę kawę.",
+                  "I’d like a coffee."
+                ],
+                [
+                  "Poproszę herbatę z cytryną.",
+                  "I’d like tea with lemon."
+                ],
+                [
+                  "Poproszę rachunek.",
+                  "The bill, please."
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which asks for tea with lemon?",
+            "choices": [
+              "Poproszę kawę.",
+              "Poproszę herbatę z cytryną.",
+              "Poproszę rachunek."
+            ],
+            "answer": 1,
+            "explanation": "Herbata means tea, and z cytryną means with lemon."
+          },
+          "practice": "Order a coffee and a tea, then ask for the bill."
+        }
+      ]
+    },
+    {
+      "title": "Elementary",
+      "level": "A2",
+      "lessons": [
+        {
+          "id": "path-read-a-collection-note",
+          "name": "Read a collection note",
+          "summary": "Find a pickup window and ask for another day.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Zamówienie można odebrać w czwartek od piętnastej do osiemnastej. Jeśli nie możesz przyjść, napisz do nas. Przechowamy paczkę do soboty.",
+                  "You can collect your order on Thursday from three to six p.m. If you cannot come, write to us. We will keep the package until Saturday."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Od … do gives the start and end of the window. Do soboty gives the retention deadline. Use można plus an infinitive to describe what is possible.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What should you do if Thursday does not work?",
+            "choices": [
+              "Write to the seller.",
+              "Come after six that day.",
+              "Place the order again."
+            ],
+            "answer": 0,
+            "explanation": "Napisz do nas asks you to get in touch."
+          },
+          "practice": "Ask if you can collect the package on Friday and confirm how late you can come."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "A2",
+      "lessons": [
+        {
+          "id": "path-practice-look-up-a-venue",
+          "name": "Find the right place on a notice",
+          "summary": "Tell public buildings apart and choose the right term for a destination.",
+          "sections": [
+            {
+              "title": "Vocabulary in this task",
+              "text": "Compare the meanings before you turn the nouns into destination phrases. If a form changes in a sentence, write that form next to the dictionary form.",
+              "examples": [
+                [
+                  "biblioteka",
+                  "library"
+                ],
+                [
+                  "szkoła",
+                  "school"
+                ],
+                [
+                  "targ",
+                  "market"
+                ],
+                [
+                  "dom",
+                  "house"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which entry is the right destination for borrowing a book?",
+            "choices": [
+              "szkoła",
+              "targ",
+              "dom",
+              "biblioteka"
+            ],
+            "answer": 3,
+            "explanation": "In this set, biblioteka corresponds to “library.”"
+          },
+          "practice": "Make two short notices for the same event in different places. Give a place and time in each. Then give a friend only one notice and ask them to identify the destination."
+        },
+        {
+          "id": "path-practice-read-a-changed-venue",
+          "name": "Find the time and the new venue",
+          "summary": "Read a short notice and locate its time, place, and the reason for a closure.",
+          "sections": [
+            {
+              "title": "Event notice",
+              "text": "",
+              "examples": [
+                [
+                  "Wymiana książek odbędzie się o jedenastej w bibliotece. Miejsce spotkania na zewnątrz jest zamknięte z powodu deszczu.",
+                  "The book exchange will take place at eleven at the library. The outdoor meeting place is closed because of the rain."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Copy the time and the destination from the first sentence. Use the second sentence to identify the place to avoid and the reason it is unavailable.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "O jedenastej gives the hour. W bibliotece uses the locative to give a place.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Where and when should a visitor arrive?",
+            "choices": [
+              "Outside at eleven",
+              "At the library at eleven",
+              "At the library in the evening"
+            ],
+            "answer": 1,
+            "explanation": "The first sentence gives eleven at the library. The second sentence rules out the outdoor meeting spot."
+          },
+          "practice": "Write a one-line reminder. Then move the event to the afternoon and change its location. Keep the two versions as separate messages."
+        },
+        {
+          "id": "path-practice-ask-about-a-late-arrival",
+          "name": "Ask a practical follow-up question",
+          "summary": "Pick out a yes/no request in a short message about plans.",
+          "sections": [
+            {
+              "title": "Visitor message",
+              "text": "",
+              "examples": [
+                [
+                  "Mogę przyjść o jedenastej, ale mój przyjaciel dotrze później. Czy po wymianie możemy zostawić nasze książki przy ladzie?",
+                  "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Find the two arrival times before you read the request. Read the question separately and find the action the writer wants permission to take.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What permission does the writer ask for?",
+            "choices": [
+              "To leave books at the desk after the exchange",
+              "To move the event outside",
+              "To delay the start until the friend arrives"
+            ],
+            "answer": 0,
+            "explanation": "The writer’s friend will arrive later, and the question asks what can happen to their books after the event."
+          },
+          "practice": "Keep the opening sentence. Ask whether your friend can pick up a book at the desk instead. Give one affirmative reply and one polite refusal."
+        }
+      ]
+    },
+    {
+      "title": "Intermediate",
+      "level": "B1",
+      "lessons": [
+        {
+          "id": "path-explain-a-late-arrival",
+          "name": "Explain a late arrival",
+          "summary": "Describe what was happening, what changed, and what you did.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Jechałam na spotkanie, kiedy tramwaj nagle się zatrzymał. Ponieważ do centrum było już blisko, postanowiłam pójść pieszo. Po drodze zadzwoniłam do Olgi i uprzedziłam ją, że się spóźnię.",
+                  "I was traveling to a meeting when the tram suddenly stopped. Since the center was already nearby, I decided to walk. On the way I called Olga and warned her that I would be late."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Jechałam describes an action in progress, and zatrzymał się marks the interruption. Ponieważ states the reason. Po drodze links the call to the walk.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Why did the speaker walk?",
+            "choices": [
+              "The center was already near.",
+              "Olga wanted to meet at the stop.",
+              "The tram had reached the final station."
+            ],
+            "answer": 0,
+            "explanation": "Do centrum było już blisko introduces the reason for the decision."
+          },
+          "practice": "Describe your own late arrival in a short paragraph with one event in progress, an interruption, and an action you took."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "B1",
+      "lessons": [
+        {
+          "id": "path-practice-retell-a-changed-plan",
+          "name": "Retell a change of plans",
+          "summary": "Connect a reason, a new arrangement, and a visitor’s next step.",
+          "sections": [
+            {
+              "title": "Event notice",
+              "text": "",
+              "examples": [
+                [
+                  "Wymiana książek odbędzie się o jedenastej w bibliotece. Miejsce spotkania na zewnątrz jest zamknięte z powodu deszczu.",
+                  "The book exchange will take place at eleven at the library. The outdoor meeting place is closed because of the rain."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Visitor message",
+              "text": "",
+              "examples": [
+                [
+                  "Mogę przyjść o jedenastej, ale mój przyjaciel dotrze później. Czy po wymianie możemy zostawić nasze książki przy ladzie?",
+                  "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Arrange the facts in order. Start with the outdoor spot becoming unavailable, move to the library arrangement, then add what the visitor needs to find out.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "O jedenastej gives the hour. W bibliotece uses the locative to give a place.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which sequence preserves the two sources?",
+            "choices": [
+              "Rain closes the outdoor spot, the exchange is at the library, and a visitor asks about a late drop-off.",
+              "The drop-off is rejected, causing the site to move outside.",
+              "The friend arrives first and decides to close the library."
+            ],
+            "answer": 0,
+            "explanation": "The notice explains the venue and the visitor adds a practical question. Neither announces an answer to that question."
+          },
+          "practice": "Retell the change in three sentences, keeping the reason and the unresolved question. Then add a fourth sentence describing what you would do next."
+        },
+        {
+          "id": "path-practice-answer-with-an-alternative",
+          "name": "Offer an alternative in a reply",
+          "summary": "Write a practical response that acknowledges a difficulty and gives a next step.",
+          "sections": [
+            {
+              "title": "Visitor message",
+              "text": "",
+              "examples": [
+                [
+                  "Mogę przyjść o jedenastej, ale mój przyjaciel dotrze później. Czy po wymianie możemy zostawić nasze książki przy ladzie?",
+                  "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Separate what you can confirm from what you need to propose. As a writing exercise, assume the desk closes after the exchange and a volunteer can meet the friend at the door.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Given the exercise assumptions, which reply is most helpful?",
+            "choices": [
+              "Yes, the desk is open all day.",
+              "Thanks for letting us know.",
+              "The desk will be closed, so ask the friend to meet a volunteer at the door."
+            ],
+            "answer": 2,
+            "explanation": "This reply answers the request, explains the limit, and offers the available alternative."
+          },
+          "practice": "Write the reply in the course language. Then make a second version in which the visitor is allowed to leave the books but needs to label them."
+        },
+        {
+          "id": "path-practice-recount-results-with-a-limit",
+          "name": "Report what happened and name the limit",
+          "summary": "Use a contrast to distinguish a recorded result from a missing observation.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Organizatorzy odnotowali tym razem więcej wymienionych książek. Nie policzyli osób, które przyszły tylko popatrzeć.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Underline the result in the first sentence and the exclusion in the second. Write two connected clauses that give both facts.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Tylko limits the uncounted group. Niektórzy identifies some visitors in the volunteer’s message.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which contrast is supported?",
+            "choices": [
+              "Fewer books were exchanged, but visits increased.",
+              "More books were exchanged, but people who only looked were omitted from the count.",
+              "More people arrived, so more books were counted."
+            ],
+            "answer": 1,
+            "explanation": "The unit of the recorded result is books. This source also names a group missing from the record."
+          },
+          "practice": "Tell a friend what the organizers found. Use “but” or another natural contrast marker to name the excluded group."
+        }
+      ]
+    },
+    {
+      "title": "Upper intermediate",
+      "level": "B2",
+      "lessons": [
+        {
+          "id": "path-defend-a-limited-pilot",
+          "name": "Defend a limited pilot",
+          "summary": "Use concession, conditions, and evidence to make a proposal.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Co prawda dodatkowy kurs autobusu podniesie koszty, ale ułatwi powrót osobom kończącym pracę po dwudziestej. Warto wprowadzić go na próbę, pod warunkiem że przewoźnik będzie zbierał dane o liczbie pasażerów na każdym przystanku.",
+                  "An added bus service will indeed raise costs, but it will help people who finish work after eight get home. It is worth introducing it on a trial basis, provided the operator collects passenger counts at each stop."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Co prawda concedes a cost before ale shifts to its benefit. Pod warunkiem że signals a requirement. A count per stop gives more useful evidence than a total alone.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What does the proposal require the operator to do?",
+            "choices": [
+              "Cut the last service.",
+              "Count passengers at each stop.",
+              "Report only the total cost."
+            ],
+            "answer": 1,
+            "explanation": "The final clause requires data for each stop."
+          },
+          "practice": "Write your position on the pilot. Acknowledge a cost, state a useful condition, and explain how the data could change your recommendation."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "B2",
+      "lessons": [
+        {
+          "id": "path-practice-compare-sign-and-location",
+          "name": "Balance a good location with clearer signs",
+          "summary": "Acknowledge what improved and recommend a proportionate change.",
+          "sections": [
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Wolontariuszka mówi, że nową salę łatwiej było znaleźć, ale niektórzy goście nie mogli przeczytać tabliczki. Proponuje wyraźniejszą tabliczkę następnym razem.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Separate convenience of the room from readability of the sign. State a recommendation that addresses the observed problem while preserving any benefit.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Tylko limits the uncounted group. Niektórzy identifies some visitors in the volunteer’s message.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which recommendation addresses both points?",
+            "choices": [
+              "Move the exchange outdoors immediately.",
+              "Keep the easier-to-find room and test a clearer sign.",
+              "Keep the sign exactly as it is."
+            ],
+            "answer": 1,
+            "explanation": "The room and the sign are separate parts of the visitor experience. Changing the sign can address the problem without giving up the room’s advantage."
+          },
+          "practice": "Make your recommendation in three sentences. Acknowledge the current sign’s purpose and explain what you would test."
+        },
+        {
+          "id": "path-practice-argue-for-a-better-count",
+          "name": "Argue for a better count",
+          "summary": "Propose a measurement that answers a different question from the original count.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Organizatorzy odnotowali tym razem więcej wymienionych książek. Nie policzyli osób, które przyszły tylko popatrzeć.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Wolontariuszka mówi, że nową salę łatwiej było znaleźć, ale niektórzy goście nie mogli przeczytać tabliczki. Proponuje wyraźniejszą tabliczkę następnym razem.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "List two outcomes that the organizers might care about. The record counts exchanges, while the feedback suggests a reason some visitors may have had trouble navigating.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Tylko limits the uncounted group. Niektórzy identifies some visitors in the volunteer’s message.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which measurement would add information about who visited?",
+            "choices": [
+              "Count arrivals separately from book exchanges.",
+              "Count each book twice.",
+              "Ask staff to estimate the number of signs."
+            ],
+            "answer": 0,
+            "explanation": "A separate arrival count would cover people who came without exchanging a book."
+          },
+          "practice": "Write a short proposal for separate arrival and exchange counts. Include an objection about effort and a way to keep the task manageable."
+        },
+        {
+          "id": "path-practice-anticipate-a-counterargument",
+          "name": "Anticipate a counterargument",
+          "summary": "Answer an objection without overstating the evidence.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Organizatorzy odnotowali tym razem więcej wymienionych książek. Nie policzyli osób, które przyszły tylko popatrzeć.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Wolontariuszka mówi, że nową salę łatwiej było znaleźć, ale niektórzy goście nie mogli przeczytać tabliczki. Proponuje wyraźniejszą tabliczkę następnym razem.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Imagine someone says a clearer sign is unnecessary because the exchange count rose. Test whether that evidence actually addresses readability.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Tylko limits the uncounted group. Niektórzy identifies some visitors in the volunteer’s message.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which reply deals with the objection?",
+            "choices": [
+              "The count proves fewer people could read the sign.",
+              "The count proves the room must be abandoned.",
+              "The exchange count increased, but it does not measure whether visitors could read the sign."
+            ],
+            "answer": 2,
+            "explanation": "Rising exchanges and difficulty reading the sign can coexist. The count measures a different outcome."
+          },
+          "practice": "Write a polite concession followed by a reason to run a small sign test. Say what result would make you change your mind."
+        }
+      ]
+    },
+    {
+      "title": "Advanced",
+      "level": "C1",
+      "lessons": [
+        {
+          "id": "path-trace-an-inference",
+          "name": "Trace an inference in a report",
+          "summary": "Qualify an interpretation while preserving its supporting observation.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Po uruchomieniu formularza liczba zgłoszeń wzrosła. Nie przesądza to jednak o skuteczności samego narzędzia, gdyż w tym samym czasie rozpoczęto kampanię informacyjną. Wynik uzasadnia dalszą obserwację, lecz nie daje podstaw do przypisania wzrostu jednemu czynnikowi.",
+                  "The number of reports increased after the form launched. This does not settle whether the tool itself was effective, since an information campaign started at the same time. The result justifies further observation, but gives no basis for attributing the increase to one factor."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Nie przesądza limits the inference. Gdyż introduces an alternative factor. Wzrost is measurable here; assigning it to a single intervention requires another kind of evidence.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What does the author recommend?",
+            "choices": [
+              "Further observation before assigning a cause",
+              "Ending the campaign",
+              "Giving the form sole credit"
+            ],
+            "answer": 0,
+            "explanation": "Uzasadnia dalszą obserwację names the measured next step."
+          },
+          "practice": "Rewrite this as a short recommendation for managers. State a reasonable next comparison and preserve the alternative explanation."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "C1",
+      "lessons": [
+        {
+          "id": "path-practice-preserve-attribution",
+          "name": "Keep claims attached to their sources",
+          "summary": "Distinguish information in a record from a person’s observation.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Organizatorzy odnotowali tym razem więcej wymienionych książek. Nie policzyli osób, które przyszły tylko popatrzeć.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Wolontariuszka mówi, że nową salę łatwiej było znaleźć, ale niektórzy goście nie mogli przeczytać tabliczki. Proponuje wyraźniejszą tabliczkę następnym razem.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Trace each claim to the organizers or the volunteer. Identify where the language formally introduces reported speech or uses a phrase equivalent to “according to.”",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Tylko limits the uncounted group. Niektórzy identifies some visitors in the volunteer’s message.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which claim is attributed to the volunteer?",
+            "choices": [
+              "More books were exchanged.",
+              "Visitors who only looked were omitted from the count.",
+              "Some visitors could not read the sign."
+            ],
+            "answer": 2,
+            "explanation": "The second source gives the volunteer’s observations. The organizers provide the count and its limit."
+          },
+          "practice": "Write a two-sentence briefing with a distinct attribution for each source. Then rewrite it as an email without changing who said what."
+        },
+        {
+          "id": "path-practice-detect-an-inference-gap",
+          "name": "Detect a gap between evidence and a claim",
+          "summary": "Identify the evidence required to say whether more people attended.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Organizatorzy odnotowali tym razem więcej wymienionych książek. Nie policzyli osób, które przyszły tylko popatrzeć.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Wolontariuszka mówi, że nową salę łatwiej było znaleźć, ale niektórzy goście nie mogli przeczytać tabliczki. Proponuje wyraźniejszą tabliczkę następnym razem.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Separate the unit being counted from the population being discussed. Decide whether both the count and the testimony answer the question of overall attendance.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Tylko limits the uncounted group. Niektórzy identifies some visitors in the volunteer’s message.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What can the sources establish about overall attendance?",
+            "choices": [
+              "They show that every visitor exchanged a book.",
+              "They give no complete attendance count.",
+              "They prove that fewer people came than before."
+            ],
+            "answer": 1,
+            "explanation": "The count covers exchanged books, and the volunteer reports a problem with the sign. Neither gives total attendance."
+          },
+          "practice": "Draft a brief note that gives a supported result, an uncertain finding, and the evidence you would need to resolve it."
+        }
+      ]
+    },
+    {
+      "title": "Proficiency",
+      "level": "C2",
+      "lessons": [
+        {
+          "id": "path-synthesize-public-space-tradeoffs",
+          "name": "Synthesize public-space trade-offs",
+          "summary": "Retain conditions and competing meanings of openness.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Organizatorzy uważają, że plac jest otwarty dla wszystkich, skoro każdy może przyjść na wydarzenie bez biletu. Przyznają jednak, że poza godzinami imprez teren bywa niedostępny z powodu prac technicznych.",
+                  "The organizers consider the square open to all since anyone can attend an event without a ticket. They acknowledge, however, that outside event hours the area is sometimes unavailable due to technical work."
+                ],
+                [
+                  "Mieszkańcy nie domagają się rezygnacji z wydarzeń. Chcą, by dostęp do placu wynikał z przewidywalnego harmonogramu, a zamknięcie stanowiło uzasadniony wyjątek. Bez tego, ich zdaniem, otwartość pozostaje deklaracją.",
+                  "Residents are not asking for events to be canceled. They want access to follow a predictable timetable, with closure as a justified exception. Without that, in their view, openness remains a declaration."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Skoro connects openness to a specific premise. Pozostaje deklaracją is a critique of the gap between claim and experience. A careful synthesis distinguishes ticket-free attendance from dependable access outside events.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which question captures the central disagreement?",
+            "choices": [
+              "Should events ever be held?",
+              "Does free admission suffice, or must access also be predictable outside events?",
+              "Should the technical work be done without staff?"
+            ],
+            "answer": 1,
+            "explanation": "The sources agree that events may continue and differ about what makes the square open."
+          },
+          "practice": "Write a public-facing explanation and a concise agreement clause. Preserve the organizers’ maintenance needs and define what residents can reasonably expect."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "C2",
+      "lessons": [
+        {
+          "id": "path-practice-synthesize-a-decision-note",
+          "name": "Synthesize evidence for a decision",
+          "summary": "Write a recommendation with sources, limits, and a follow-up measure.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Organizatorzy odnotowali tym razem więcej wymienionych książek. Nie policzyli osób, które przyszły tylko popatrzeć.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Wolontariuszka mówi, że nową salę łatwiej było znaleźć, ale niektórzy goście nie mogli przeczytać tabliczki. Proponuje wyraźniejszą tabliczkę następnym razem.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Start with what the count establishes, add the volunteer’s observations separately, then recommend a test. Make clear which decision can be taken before the next event and what would need later evidence.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Tylko limits the uncounted group. Niektórzy identifies some visitors in the volunteer’s message.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which brief supports a decision while respecting both sources?",
+            "choices": [
+              "More books were exchanged. Test clearer signs and count arrivals separately next time.",
+              "Attendance rose because the new room was universally easier to find.",
+              "The exchange failed because nobody could read the sign."
+            ],
+            "answer": 0,
+            "explanation": "A limited test can respond to the feedback. Counting arrivals separately would answer the attendance question."
+          },
+          "practice": "Write a decision note of 100–150 words for organizers. Include two pieces of evidence, one unresolved question, and one test with a success criterion."
+        },
+        {
+          "id": "path-practice-write-for-two-audiences",
+          "name": "Write for two audiences from the same record",
+          "summary": "Adapt register and detail while keeping the findings consistent.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Organizatorzy odnotowali tym razem więcej wymienionych książek. Nie policzyli osób, które przyszły tylko popatrzeć.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Wolontariuszka mówi, że nową salę łatwiej było znaleźć, ale niektórzy goście nie mogli przeczytać tabliczki. Proponuje wyraźniejszą tabliczkę następnym razem.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Write separately for the event committee and for future visitors. The committee needs the evidence and its limits. Visitors need an action they can take or an expectation they can rely on.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Tylko limits the uncounted group. Niektórzy identifies some visitors in the volunteer’s message.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which point can appear accurately in both versions?",
+            "choices": [
+              "The new sign has already been installed.",
+              "The report proves every visitor found the room.",
+              "The team received a suggestion for a clearer sign."
+            ],
+            "answer": 2,
+            "explanation": "A clearer sign is proposed. Neither passage says it has been installed or confirms every visitor’s experience."
+          },
+          "practice": "Draft a formal committee note and a public message. Compare them line by line to check that every statement about what has happened remains consistent."
+        }
+      ]
+    }
+  ],
+  "study": [
+    {
+      "id": "guide-practice-a-case-in-three-roles",
+      "title": "Learn Polish case endings in short sentences",
+      "summary": "Practice the same noun as a subject, an object, and part of a place phrase.",
+      "minutes": 5,
+      "lesson": "path-accusative",
+      "sections": [
+        [
+          "Pick one noun",
+          "Start with książka, “book.” Read To jest książka, then Czytam książkę, and then Mówię o książce, “I’m talking about the book.” Underline the changing part so you can see the family of forms."
+        ],
+        [
+          "Keep the verbs fixed",
+          "Make three columns for the three sentences. Pause before the noun and fill in the form that fits. Use your three models to check the endings before adding a second noun. Practicing one familiar frame at a time makes it easier to see what triggers each change."
+        ],
+        [
+          "Build a small contrast",
+          "Add gazeta, “newspaper,” and try gazeta, gazetę, and gazecie in the same frames. Then make one new sentence from a lesson where the noun is a direct object."
+        ]
+      ]
+    },
+    {
+      "id": "guide-polish-guide-to-giving-a-useful-reply",
+      "title": "Write a useful reply in Polish",
+      "summary": "Practice answering a request while preserving its timing and practical details.",
+      "minutes": 5,
+      "lesson": "path-practice-ask-about-a-late-arrival",
+      "sections": [
+        [
+          "Read the visitor’s message",
+          "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?",
+          "Mogę przyjść o jedenastej, ale mój przyjaciel dotrze później. Czy po wymianie możemy zostawić nasze książki przy ladzie?"
+        ],
+        [
+          "Split the message into two jobs",
+          "Circle what the visitor has already told you about the two arrivals. Underline the question about leaving books. Read it as a request for permission. Plan a reply that directly answers it."
+        ],
+        [
+          "Change how you address the reader",
+          "Write an affirmative response to a friend and a polite refusal from the front desk. Give a brief reason and an alternative in the refusal. Keep the timing consistent in both answers."
+        ],
+        [
+          "Check with a new reader",
+          "Remove the original message and give someone just your reply. Ask them what action they should take. If their answer is uncertain, revise the instruction or the time reference."
+        ]
+      ]
+    },
+    {
+      "id": "guide-polish-guide-to-verb-retrieval",
+      "title": "Retrieve verb forms in Polish",
+      "summary": "Learn a contrast from the trainer, then use both forms in short sentences.",
+      "minutes": 5,
+      "lesson": "path-explain-a-late-arrival",
+      "sections": [
+        [
+          "Start with a single verb",
+          "Filter the trainer to “czytać.” Begin with “Czas teraźniejszy,” then switch to “Czas przeszły.” Read the full prompt each time. Say who or what the form represents before answering."
+        ],
+        [
+          "Put the forms side by side",
+          "Use “czytam” for “ja + czytać” in the first prompt and “czytałem” for “ja + czytać” in the second. Underline the part that changes. If the main verb stays the same, identify the subject, marker, or auxiliary that supplies the difference."
+        ],
+        [
+          "Try the contrast in context",
+          "Write two short sentences that make the contrast useful. Ask someone to read one English gloss and try to say or write the course-language version from memory. Check it against the trainer before switching verbs."
+        ]
+      ]
+    },
+    {
+      "id": "guide-polish-guide-to-summarizing-evidence",
+      "title": "Summarize two sources in Polish",
+      "summary": "Write a short summary that keeps a count, an observation, and an open question distinct.",
+      "minutes": 5,
+      "lesson": "path-practice-synthesize-a-decision-note",
+      "sections": [
+        [
+          "What the organizers recorded",
+          "The organizers recorded more books exchanged this time. They did not count the people who came just to look.",
+          "Organizatorzy odnotowali tym razem więcej wymienionych książek. Nie policzyli osób, które przyszły tylko popatrzeć."
+        ],
+        [
+          "What the volunteer observed",
+          "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time.",
+          "Wolontariuszka mówi, że nową salę łatwiej było znaleźć, ale niektórzy goście nie mogli przeczytać tabliczki. Proponuje wyraźniejszą tabliczkę następnym razem."
+        ],
+        [
+          "Name the thing being counted",
+          "Write the unit of the first account and identify the group that was omitted. In a second column record the volunteer’s observations and suggestion. Mark which details can be attributed to one source only."
+        ],
+        [
+          "Write for someone deciding what to do",
+          "Draft two sentences that report the findings and one that recommends a reversible test. Keep the suggestion for a clearer sign distinct from what has already happened. Give one question for people who were left out of the records."
+        ]
+      ]
+    }
+  ],
+  "trainer": {
+    "language": "pl",
+    "subjectLabels": {
+      "1": "ja",
+      "2": "ty",
+      "3": "on / ona / ono",
+      "4": "my",
+      "5": "wy",
+      "6": "oni / one"
+    },
+    "formLabels": {
+      "present": "Czas teraźniejszy",
+      "past": "Czas przeszły"
+    },
+    "characters": [
+      "ą",
+      "ć",
+      "ę",
+      "ł",
+      "ń",
+      "ó",
+      "ś",
+      "ź",
+      "ż"
+    ],
+    "verbs": [
+      {
+        "infinitive": "czytać",
+        "conjugations": {
+          "present": {
+            "1": "czytam",
+            "2": "czytasz",
+            "3": "czyta",
+            "4": "czytamy",
+            "5": "czytacie",
+            "6": "czytają"
+          },
+          "past": {
+            "1": [
+              "czytałem",
+              "czytałam"
+            ],
+            "2": [
+              "czytałeś",
+              "czytałaś"
+            ],
+            "3": [
+              "czytał",
+              "czytała",
+              "czytało"
+            ],
+            "4": [
+              "czytaliśmy",
+              "czytałyśmy"
+            ],
+            "5": [
+              "czytaliście",
+              "czytałyście"
+            ],
+            "6": [
+              "czytali",
+              "czytały"
+            ]
+          }
+        }
+      },
+      {
+        "infinitive": "mieszkać",
+        "conjugations": {
+          "present": {
+            "1": "mieszkam",
+            "2": "mieszkasz",
+            "3": "mieszka",
+            "4": "mieszkamy",
+            "5": "mieszkacie",
+            "6": "mieszkają"
+          },
+          "past": {
+            "1": [
+              "mieszkałem",
+              "mieszkałam"
+            ],
+            "2": [
+              "mieszkałeś",
+              "mieszkałaś"
+            ],
+            "3": [
+              "mieszkał",
+              "mieszkała",
+              "mieszkało"
+            ],
+            "4": [
+              "mieszkaliśmy",
+              "mieszkałyśmy"
+            ],
+            "5": [
+              "mieszkaliście",
+              "mieszkałyście"
+            ],
+            "6": [
+              "mieszkali",
+              "mieszkały"
+            ]
+          }
+        }
+      },
+      {
+        "infinitive": "pracować",
+        "conjugations": {
+          "present": {
+            "1": "pracuję",
+            "2": "pracujesz",
+            "3": "pracuje",
+            "4": "pracujemy",
+            "5": "pracujecie",
+            "6": "pracują"
+          },
+          "past": {
+            "1": [
+              "pracowałem",
+              "pracowałam"
+            ],
+            "2": [
+              "pracowałeś",
+              "pracowałaś"
+            ],
+            "3": [
+              "pracował",
+              "pracowała",
+              "pracowało"
+            ],
+            "4": [
+              "pracowaliśmy",
+              "pracowałyśmy"
+            ],
+            "5": [
+              "pracowaliście",
+              "pracowałyście"
+            ],
+            "6": [
+              "pracowali",
+              "pracowały"
+            ]
+          }
+        }
+      },
+      {
+        "infinitive": "robić",
+        "conjugations": {
+          "present": {
+            "1": "robię",
+            "2": "robisz",
+            "3": "robi",
+            "4": "robimy",
+            "5": "robicie",
+            "6": "robią"
+          },
+          "past": {
+            "1": [
+              "robiłem",
+              "robiłam"
+            ],
+            "2": [
+              "robiłeś",
+              "robiłaś"
+            ],
+            "3": [
+              "robił",
+              "robiła",
+              "robiło"
+            ],
+            "4": [
+              "robiliśmy",
+              "robiłyśmy"
+            ],
+            "5": [
+              "robiliście",
+              "robiłyście"
+            ],
+            "6": [
+              "robili",
+              "robiły"
+            ]
+          }
+        }
+      },
+      {
+        "infinitive": "mówić",
+        "conjugations": {
+          "present": {
+            "1": "mówię",
+            "2": "mówisz",
+            "3": "mówi",
+            "4": "mówimy",
+            "5": "mówicie",
+            "6": "mówią"
+          },
+          "past": {
+            "1": [
+              "mówiłem",
+              "mówiłam"
+            ],
+            "2": [
+              "mówiłeś",
+              "mówiłaś"
+            ],
+            "3": [
+              "mówił",
+              "mówiła",
+              "mówiło"
+            ],
+            "4": [
+              "mówiliśmy",
+              "mówiłyśmy"
+            ],
+            "5": [
+              "mówiliście",
+              "mówiłyście"
+            ],
+            "6": [
+              "mówili",
+              "mówiły"
+            ]
+          }
+        }
+      },
+      {
+        "infinitive": "lubić",
+        "conjugations": {
+          "present": {
+            "1": "lubię",
+            "2": "lubisz",
+            "3": "lubi",
+            "4": "lubimy",
+            "5": "lubicie",
+            "6": "lubią"
+          },
+          "past": {
+            "1": [
+              "lubiłem",
+              "lubiłam"
+            ],
+            "2": [
+              "lubiłeś",
+              "lubiłaś"
+            ],
+            "3": [
+              "lubił",
+              "lubiła",
+              "lubiło"
+            ],
+            "4": [
+              "lubiliśmy",
+              "lubiłyśmy"
+            ],
+            "5": [
+              "lubiliście",
+              "lubiłyście"
+            ],
+            "6": [
+              "lubili",
+              "lubiły"
+            ]
+          }
+        }
+      },
+      {
+        "infinitive": "pisać",
+        "conjugations": {
+          "present": {
+            "1": "piszę",
+            "2": "piszesz",
+            "3": "pisze",
+            "4": "piszemy",
+            "5": "piszecie",
+            "6": "piszą"
+          },
+          "past": {
+            "1": [
+              "pisałem",
+              "pisałam"
+            ],
+            "2": [
+              "pisałeś",
+              "pisałaś"
+            ],
+            "3": [
+              "pisał",
+              "pisała",
+              "pisało"
+            ],
+            "4": [
+              "pisaliśmy",
+              "pisałyśmy"
+            ],
+            "5": [
+              "pisaliście",
+              "pisałyście"
+            ],
+            "6": [
+              "pisali",
+              "pisały"
+            ]
+          }
+        }
+      },
+      {
+        "infinitive": "być",
+        "conjugations": {
+          "present": {
+            "1": "jestem",
+            "2": "jesteś",
+            "3": "jest",
+            "4": "jesteśmy",
+            "5": "jesteście",
+            "6": "są"
+          },
+          "past": {
+            "1": [
+              "byłem",
+              "byłam"
+            ],
+            "2": [
+              "byłeś",
+              "byłaś"
+            ],
+            "3": [
+              "był",
+              "była",
+              "było"
+            ],
+            "4": [
+              "byliśmy",
+              "byłyśmy"
+            ],
+            "5": [
+              "byliście",
+              "byłyście"
+            ],
+            "6": [
+              "byli",
+              "były"
+            ]
+          }
+        }
+      },
+      {
+        "infinitive": "mieć",
+        "conjugations": {
+          "present": {
+            "1": "mam",
+            "2": "masz",
+            "3": "ma",
+            "4": "mamy",
+            "5": "macie",
+            "6": "mają"
+          },
+          "past": {
+            "1": [
+              "miałem",
+              "miałam"
+            ],
+            "2": [
+              "miałeś",
+              "miałaś"
+            ],
+            "3": [
+              "miał",
+              "miała",
+              "miało"
+            ],
+            "4": [
+              "mieliśmy",
+              "miałyśmy"
+            ],
+            "5": [
+              "mieliście",
+              "miałyście"
+            ],
+            "6": [
+              "mieli",
+              "miały"
+            ]
+          }
+        }
+      },
+      {
+        "infinitive": "jeść",
+        "conjugations": {
+          "present": {
+            "1": "jem",
+            "2": "jesz",
+            "3": "je",
+            "4": "jemy",
+            "5": "jecie",
+            "6": "jedzą"
+          },
+          "past": {
+            "1": [
+              "jadłem",
+              "jadłam"
+            ],
+            "2": [
+              "jadłeś",
+              "jadłaś"
+            ],
+            "3": [
+              "jadł",
+              "jadła",
+              "jadło"
+            ],
+            "4": [
+              "jedliśmy",
+              "jadłyśmy"
+            ],
+            "5": [
+              "jedliście",
+              "jadłyście"
+            ],
+            "6": [
+              "jedli",
+              "jadły"
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

@@ -16,12 +16,20 @@ Use the Node version in [`.node-version`](../.node-version) and install dependen
 | File | Responsibility |
 | --- | --- |
 | [`src/app.js`](../src/app.js) and [`src/styles.css`](../src/styles.css) | Navigation, lesson sessions, rendering, and responsive layout. |
-| [`src/courses.js`](../src/courses.js), [`src/stories.js`](../src/stories.js), and [`src/grammar.js`](../src/grammar.js) | Spanish and French content. The same modules run in the UI and validate progress. |
+| [`src/courses.js`](../src/courses.js), [`src/stories.js`](../src/stories.js), and [`src/grammar.js`](../src/grammar.js) | Original Spanish and French lessons, stories and grammar. The course registry and shared quiz builder also serve the expanded paths. |
 | [`src/progress-rules.js`](../src/progress-rules.js) | Shared validation, lesson prerequisites, scoring, XP, and streak calculations. |
 | [`src/platform.js`](../src/platform.js) and [`src/local-progress.js`](../src/local-progress.js) | Select a storage backend and handle local progress. Browsers use local storage. Native builds use Capacitor Preferences and the system text-to-speech engine. |
 | [`server.js`](../server.js) | HTTP API, cookie-based profiles, SQLite, and built-file serving for self-hosting. |
 
-### Editing courses
+### Expanded courses
+
+The app ships with all course data in the checkout. Normal builds have no dependency on another repo or external service. [The catalog](../src/catalog.json) stores language metadata and level labels. [The dictionary](../src/senses.json) maps meanings to course codes. Each file in [the library](../src/library/) contains one course’s units, study guides and verb trainer.
+
+Call `await loadCourse(code)` before reading course content or validating submissions. The shared [library adapter](../src/library.js) loads a course once, preserving the original units, and derives reading and guide entries. Vite emits separate chunks for each course. Native builds bundle those chunks locally. A path lesson includes bilingual examples, a multiple-choice check and optional writing practice. Selected answers use exact matching so distinct accents and scripts stay distinct. Japanese and Chinese word boundaries are stored at import time. Each level has an independent prerequisite chain. The public profile state includes `paths[course]` with the last attempted lesson ID and distinct passed lesson count.
+
+To refresh the adapted data from a trusted local checkout, run `node scripts/import-library.mjs /path/to/langcentral` using the pinned Node version. The current snapshot comes from [LangCentral c717d05](https://github.com/gabecodez/langcentral/tree/c717d05f6ea5034415f47a3e65f3f4ab995c17c6/content) under CC BY 4.0. The importer executes the checkout’s content modules and writes the catalog, dictionary, course files and flag assets. Inspect ID and ordering changes, update the source and license links in [credits](../public/credits.html) and README, then rerun the tests and both builds. Keep the imported data files under version control.
+
+### Editing the original courses
 
 - Keep existing course codes, lesson order, story IDs, and grammar IDs stable. Lesson IDs follow `unit-lesson`, so moving a lesson can change which lesson existing progress refers to.
 - Lesson phrases use `phrase|English meaning`. Each lesson supplies four phrases, and its final cloze question has a prompt with `___`, a correct answer, an English hint, and distractors.
@@ -35,7 +43,7 @@ The server identifies the profile with the `trail` cookie. Keep that cookie acro
 | Method and path | Input |
 | --- | --- |
 | `GET /api/state` | Return the active profile, current course, and progress. |
-| `POST /api/settings` | `name`, `course` (`es` or `fr`), and `goal` (`10`, `20`, `30`, or `50`). |
+| `POST /api/settings` | `name`, `course` (a key from `src/catalog.json`), and `goal` (`10`, `20`, `30`, or `50`). |
 | `POST /api/bookmark` | `word` in the active course and Boolean `saved`. |
 | `POST /api/attempt` | `course`, `lesson`, `mode` (`lesson` or `review`), `attemptId`, `answers` in question order, and `questionSet`. Current clients send `questionSet: 2`. Reuse an attempt ID if retrying the same submission. |
 | `POST /api/reading` | `course` and `story` ID. |

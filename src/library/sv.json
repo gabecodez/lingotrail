@@ -1,0 +1,1519 @@
+{
+  "units": [
+    {
+      "title": "Introductions and everyday words",
+      "level": "A1",
+      "lessons": [
+        {
+          "id": "path-introductions",
+          "name": "Say hello and introduce yourself",
+          "summary": "Use hej, jag heter, and jag kommer från.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Hej works as an everyday greeting. Use jag heter before a name, jag kommer från before a place of origin, and jag bor i before the name of the town or country where you live.",
+              "examples": [
+                [
+                  "Hej, jag heter Liv.",
+                  "Hi, my name is Liv."
+                ],
+                [
+                  "Jag kommer från Finland.",
+                  "I’m from Finland."
+                ],
+                [
+                  "Jag bor i Malmö.",
+                  "I live in Malmö."
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "How do you say “My name is Liv”?",
+            "choices": [
+              "Jag kommer från Liv.",
+              "Jag heter Liv.",
+              "Jag bor i Liv."
+            ],
+            "answer": 1,
+            "explanation": "Use jag heter before your name."
+          },
+          "practice": "Greet someone, give your name, and say where you live."
+        },
+        {
+          "id": "path-articles",
+          "name": "Use en and ett with nouns",
+          "summary": "Learn indefinite articles and basic definite endings.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Learn en or ett with each singular noun. For many nouns, the definite form attaches the article to the end. For example, en bok becomes boken and ett hus becomes huset.",
+              "examples": [
+                [
+                  "en bok / boken",
+                  "a book / the book"
+                ],
+                [
+                  "ett hus / huset",
+                  "a house / the house"
+                ],
+                [
+                  "en stol / stolen",
+                  "a chair / the chair"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which means “the house”?",
+            "choices": [
+              "ett hus",
+              "en hus",
+              "huset"
+            ],
+            "answer": 2,
+            "explanation": "Huset is the definite singular of ett hus."
+          },
+          "practice": "Name two objects with en or ett, then say their definite forms."
+        },
+        {
+          "id": "path-present-tense",
+          "name": "Talk about everyday actions",
+          "summary": "Use the same present-tense verb with each subject.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "A Swedish present-tense verb keeps the same form across subjects. Many verbs end in -ar or -er. Learn the present with the infinitive, as in prata → pratar and läsa → läser.",
+              "examples": [
+                [
+                  "Jag pratar svenska.",
+                  "I speak Swedish."
+                ],
+                [
+                  "Hon läser en bok.",
+                  "She reads a book."
+                ],
+                [
+                  "Vi pratar svenska hemma.",
+                  "We speak Swedish at home."
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Complete “Vi ___ en bok.”",
+            "choices": [
+              "läs",
+              "läsa",
+              "läser"
+            ],
+            "answer": 2,
+            "explanation": "Läser is the present form for all subjects."
+          },
+          "practice": "Say that you read at home, then change the subject to we."
+        },
+        {
+          "id": "path-plurals",
+          "name": "Talk about more than one thing",
+          "summary": "Learn common plural patterns as part of each noun.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Swedish nouns use several plural endings. Compare gata → gator, stol → stolar, and bok → böcker. Many short ett nouns have no ending in the indefinite plural, as in ett rum → två rum.",
+              "examples": [
+                [
+                  "en gata / två gator",
+                  "one street / two streets"
+                ],
+                [
+                  "en bok / två böcker",
+                  "one book / two books"
+                ],
+                [
+                  "ett rum / två rum",
+                  "one room / two rooms"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which means “two books”?",
+            "choices": [
+              "två bok",
+              "två böcker",
+              "två boken"
+            ],
+            "answer": 1,
+            "explanation": "Böcker is the indefinite plural of bok."
+          },
+          "practice": "Make a small noun list with its singular form, article, and plural form."
+        }
+      ]
+    },
+    {
+      "title": "Questions, plans, and sentence order",
+      "level": "A1",
+      "lessons": [
+        {
+          "id": "path-questions-negation",
+          "name": "Ask a question and make a negative",
+          "summary": "Start yes/no questions with the verb and place inte.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "A yes/no question usually puts the finite verb before the subject. In a simple declarative main clause with the subject first, put inte after the finite verb to say “not.”",
+              "examples": [
+                [
+                  "Bor du här?",
+                  "Do you live here?"
+                ],
+                [
+                  "Jag bor inte här.",
+                  "I don’t live here."
+                ],
+                [
+                  "Dricker ni kaffe?",
+                  "Do you all drink coffee?"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Make “Jag läser nu” negative.",
+            "choices": [
+              "Jag läser inte nu.",
+              "Jag inte läser nu.",
+              "Jag nu läser inte."
+            ],
+            "answer": 0,
+            "explanation": "Put inte after läser in this subject-first main clause."
+          },
+          "practice": "Ask whether someone reads Swedish, then give a negative answer in a full sentence."
+        },
+        {
+          "id": "path-word-order",
+          "name": "Move a time phrase to the front",
+          "summary": "Keep the finite verb in second position.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "A Swedish declarative main clause usually puts its finite verb second. A time phrase such as på måndag can fill the first slot as a group. When it does, the subject follows the finite verb.",
+              "examples": [
+                [
+                  "Jag jobbar i morgon.",
+                  "I work tomorrow."
+                ],
+                [
+                  "I morgon jobbar jag.",
+                  "Tomorrow I work."
+                ],
+                [
+                  "På måndag kommer vi hem.",
+                  "On Monday we come home."
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Start “Vi läser i kväll” with i kväll.",
+            "choices": [
+              "I kväll vi läser.",
+              "I kväll läser vi.",
+              "I kväll vi läsa."
+            ],
+            "answer": 1,
+            "explanation": "The time phrase fills the first slot. Läser takes the second."
+          },
+          "practice": "Move på fredag to the front of Jag jobbar på fredag."
+        },
+        {
+          "id": "path-adjectives",
+          "name": "Describe an object",
+          "summary": "Match a common adjective to an en noun, ett noun, or plural.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "In a simple indefinite phrase, many adjectives take their basic form with en nouns, add -t with ett nouns, and add -a in the plural. Learn common exceptions separately.",
+              "examples": [
+                [
+                  "en röd bil",
+                  "a red car"
+                ],
+                [
+                  "ett rött hus",
+                  "a red house"
+                ],
+                [
+                  "två röda bilar",
+                  "two red cars"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Choose “a red house.”",
+            "choices": [
+              "ett röd hus",
+              "en rött hus",
+              "ett rött hus"
+            ],
+            "answer": 2,
+            "explanation": "Use rött with the ett noun hus."
+          },
+          "practice": "Describe a car and a house using the adjective fin, then describe two cars."
+        },
+        {
+          "id": "path-modals",
+          "name": "Say what you can, want, or have to do",
+          "summary": "Use kan, vill, and måste before an infinitive.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "In a main clause, kan, vill, and måste carry the finite verb position. Use the infinitive without att after these modal verbs.",
+              "examples": [
+                [
+                  "Jag kan läsa svenska.",
+                  "I can read Swedish."
+                ],
+                [
+                  "Vi vill fika.",
+                  "We want to take a coffee break."
+                ],
+                [
+                  "Hon måste jobba i morgon.",
+                  "She has to work tomorrow."
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Complete “Jag vill ___ hemma.”",
+            "choices": [
+              "läser",
+              "läsa",
+              "att läsa"
+            ],
+            "answer": 1,
+            "explanation": "After vill, use the bare infinitive läsa."
+          },
+          "practice": "Use one sentence each with kan, vill, and måste to talk about your week."
+        }
+      ]
+    },
+    {
+      "title": "Past events and getting around",
+      "level": "A1",
+      "lessons": [
+        {
+          "id": "path-past-events",
+          "name": "Talk about what you did yesterday",
+          "summary": "Learn the preterite and recognize common endings.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Use the preterite to describe a finished event at a specified past time. Regular changes include jobbar → jobbade and läser → läste. Some common verbs change their vowel, as in går → gick.",
+              "examples": [
+                [
+                  "I går jobbade jag hemma.",
+                  "Yesterday I worked at home."
+                ],
+                [
+                  "Vi läste i går kväll.",
+                  "We read last night."
+                ],
+                [
+                  "Hon gick till stationen.",
+                  "She walked to the station."
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which says “Yesterday we read”?",
+            "choices": [
+              "I går läser vi.",
+              "I går vi läste.",
+              "I går läste vi."
+            ],
+            "answer": 2,
+            "explanation": "Use the past form läste immediately after the opening time phrase."
+          },
+          "practice": "Say what you did yesterday using two different past-tense verbs."
+        },
+        {
+          "id": "path-perfect-tense",
+          "name": "Talk about what you have done",
+          "summary": "Use har followed by the supine form.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Build the perfect with har and a verb’s supine form. Compare läste for a past event set yesterday with har läst when talking about experience or a result relevant now.",
+              "examples": [
+                [
+                  "Jag har läst boken.",
+                  "I’ve read the book."
+                ],
+                [
+                  "Vi har köpt biljetter.",
+                  "We’ve bought tickets."
+                ],
+                [
+                  "Har du ätit?",
+                  "Have you eaten?"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Complete “Jag har ___ boken.”",
+            "choices": [
+              "läst",
+              "läste",
+              "läser"
+            ],
+            "answer": 0,
+            "explanation": "Use the supine läst after har."
+          },
+          "practice": "Write one sentence about a book you have read and another about a place you have visited."
+        },
+        {
+          "id": "path-directions",
+          "name": "Ask where to go",
+          "summary": "Find the station and follow simple directions.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Var ligger …? asks about a place’s location. Use gå rakt fram for going straight and sväng till höger or sväng till vänster for a turn.",
+              "examples": [
+                [
+                  "Ursäkta, var ligger stationen?",
+                  "Excuse me, where is the station?"
+                ],
+                [
+                  "Gå rakt fram.",
+                  "Go straight ahead."
+                ],
+                [
+                  "Sväng till vänster vid apoteket.",
+                  "Turn left at the pharmacy."
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which means “Turn right”?",
+            "choices": [
+              "Sväng till vänster.",
+              "Gå rakt fram.",
+              "Sväng till höger."
+            ],
+            "answer": 2,
+            "explanation": "Till höger means to the right."
+          },
+          "practice": "Give two directions from your home to a familiar shop or stop."
+        },
+        {
+          "id": "path-at-a-cafe",
+          "name": "Order a coffee and a snack",
+          "summary": "Order politely and ask whether you can pay by card.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Use Jag skulle vilja ha … for a polite request or a short phrase followed by tack when you order. En kaffe is a common way to ask for one serving of coffee.",
+              "examples": [
+                [
+                  "En kaffe och en bulle, tack.",
+                  "A coffee and a bun, please."
+                ],
+                [
+                  "Jag skulle vilja ha ett glas vatten.",
+                  "I’d like a glass of water."
+                ],
+                [
+                  "Kan jag betala med kort?",
+                  "Can I pay by card?"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which asks for a glass of water?",
+            "choices": [
+              "Kan jag betala med kort?",
+              "Jag skulle vilja ha ett glas vatten.",
+              "En bulle, tack."
+            ],
+            "answer": 1,
+            "explanation": "Ett glas vatten is a glass of water."
+          },
+          "practice": "Order a drink and a snack, then ask to pay by card."
+        }
+      ]
+    },
+    {
+      "title": "Elementary",
+      "level": "A2",
+      "lessons": [
+        {
+          "id": "path-reply-to-an-opening-hours-notice",
+          "name": "Reply to an opening-hours notice",
+          "summary": "Find an alternative day when an office closes early.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "På torsdag stänger kontoret klockan tre. Om du inte hinner lämna blanketten då, kan du komma på fredag mellan nio och tolv. Ta med legitimation.",
+                  "On Thursday the office closes at three. If you cannot drop off the form then, you can come on Friday between nine and noon. Bring identification."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Hinner means having time to manage something. Mellan … och gives the new window. Ta med introduces an item to bring.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What alternative is offered?",
+            "choices": [
+              "Friday from nine to noon",
+              "Thursday after three",
+              "An online appointment"
+            ],
+            "answer": 0,
+            "explanation": "The second sentence gives Friday morning as the alternative."
+          },
+          "practice": "Write a reply saying you will come at ten on Friday and ask where to hand in the form."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "A2",
+      "lessons": [
+        {
+          "id": "path-practice-look-up-a-venue",
+          "name": "Find the right place on a notice",
+          "summary": "Tell public buildings apart and choose the right term for a destination.",
+          "sections": [
+            {
+              "title": "Vocabulary in this task",
+              "text": "Compare the meanings before you turn the nouns into destination phrases. If a form changes in a sentence, write that form next to the dictionary form.",
+              "examples": [
+                [
+                  "bibliotek",
+                  "library"
+                ],
+                [
+                  "skola",
+                  "school"
+                ],
+                [
+                  "marknad",
+                  "market"
+                ],
+                [
+                  "hus",
+                  "house"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which entry is the right destination for borrowing a book?",
+            "choices": [
+              "bibliotek",
+              "skola",
+              "marknad",
+              "hus"
+            ],
+            "answer": 0,
+            "explanation": "In this set, bibliotek corresponds to “library.”"
+          },
+          "practice": "Make two short notices for the same event in different places. Give a place and time in each. Then give a friend only one notice and ask them to identify the destination."
+        },
+        {
+          "id": "path-practice-read-a-changed-venue",
+          "name": "Find the time and the new venue",
+          "summary": "Read a short notice and locate its time, place, and the reason for a closure.",
+          "sections": [
+            {
+              "title": "Event notice",
+              "text": "",
+              "examples": [
+                [
+                  "Bokbytet äger rum klockan elva på biblioteket. Mötesplatsen utomhus är stängd på grund av regnet.",
+                  "The book exchange will take place at eleven at the library. The outdoor meeting place is closed because of the rain."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Copy the time and the destination from the first sentence. Use the second sentence to identify the place to avoid and the reason it is unavailable.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Klockan elva gives the time. På grund av introduces the reason for the closure.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Where and when should a visitor arrive?",
+            "choices": [
+              "Outside at eleven",
+              "At the library in the evening",
+              "At the library at eleven"
+            ],
+            "answer": 2,
+            "explanation": "The first sentence gives eleven at the library. The second sentence rules out the outdoor meeting spot."
+          },
+          "practice": "Write a one-line reminder. Then move the event to the afternoon and change its location. Keep the two versions as separate messages."
+        },
+        {
+          "id": "path-practice-ask-about-a-late-arrival",
+          "name": "Ask a practical follow-up question",
+          "summary": "Pick out a yes/no request in a short message about plans.",
+          "sections": [
+            {
+              "title": "Visitor message",
+              "text": "",
+              "examples": [
+                [
+                  "Jag kan komma klockan elva, men min vän kommer senare. Kan vi lämna våra böcker vid disken efter bokbytet?",
+                  "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Find the two arrival times before you read the request. Read the question separately and find the action the writer wants permission to take.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What permission does the writer ask for?",
+            "choices": [
+              "To move the event outside",
+              "To leave books at the desk after the exchange",
+              "To delay the start until the friend arrives"
+            ],
+            "answer": 1,
+            "explanation": "The writer’s friend will arrive later, and the question asks what can happen to their books after the event."
+          },
+          "practice": "Keep the opening sentence. Ask whether your friend can pick up a book at the desk instead. Give one affirmative reply and one polite refusal."
+        }
+      ]
+    },
+    {
+      "title": "Intermediate",
+      "level": "B1",
+      "lessons": [
+        {
+          "id": "path-recount-a-detour",
+          "name": "Recount a detour",
+          "summary": "Give reasons and distinguish a planned route from what happened.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Jag skulle cykla direkt till jobbet, men bron var avstängd. Eftersom jag inte kände till omvägen frågade jag en person vid hållplatsen. Hon visade mig en lugnare väg, så till slut kom jag fram i tid.",
+                  "I was going to cycle straight to work, but the bridge was closed. Since I did not know the detour, I asked someone at the stop. She showed me a quieter route, so in the end I arrived on time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Skulle introduces the original plan. Eftersom sets out a cause, and så introduces the result. Till slut is useful when several events led to the outcome.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Why did the speaker ask for help?",
+            "choices": [
+              "They did not know the detour.",
+              "They wanted to leave the bike behind.",
+              "They had already arrived."
+            ],
+            "answer": 0,
+            "explanation": "The eftersom clause gives the reason for the question."
+          },
+          "practice": "Write a short account about a change in your route. Include the original plan, the reason it changed, and how it worked out."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "B1",
+      "lessons": [
+        {
+          "id": "path-practice-retell-a-changed-plan",
+          "name": "Retell a change of plans",
+          "summary": "Connect a reason, a new arrangement, and a visitor’s next step.",
+          "sections": [
+            {
+              "title": "Event notice",
+              "text": "",
+              "examples": [
+                [
+                  "Bokbytet äger rum klockan elva på biblioteket. Mötesplatsen utomhus är stängd på grund av regnet.",
+                  "The book exchange will take place at eleven at the library. The outdoor meeting place is closed because of the rain."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Visitor message",
+              "text": "",
+              "examples": [
+                [
+                  "Jag kan komma klockan elva, men min vän kommer senare. Kan vi lämna våra böcker vid disken efter bokbytet?",
+                  "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Arrange the facts in order. Start with the outdoor spot becoming unavailable, move to the library arrangement, then add what the visitor needs to find out.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Klockan elva gives the time. På grund av introduces the reason for the closure.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which sequence preserves the two sources?",
+            "choices": [
+              "The drop-off is rejected, causing the site to move outside.",
+              "Rain closes the outdoor spot, the exchange is at the library, and a visitor asks about a late drop-off.",
+              "The friend arrives first and decides to close the library."
+            ],
+            "answer": 1,
+            "explanation": "The notice explains the venue and the visitor adds a practical question. Neither announces an answer to that question."
+          },
+          "practice": "Retell the change in three sentences, keeping the reason and the unresolved question. Then add a fourth sentence describing what you would do next."
+        },
+        {
+          "id": "path-practice-answer-with-an-alternative",
+          "name": "Offer an alternative in a reply",
+          "summary": "Write a practical response that acknowledges a difficulty and gives a next step.",
+          "sections": [
+            {
+              "title": "Visitor message",
+              "text": "",
+              "examples": [
+                [
+                  "Jag kan komma klockan elva, men min vän kommer senare. Kan vi lämna våra böcker vid disken efter bokbytet?",
+                  "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Separate what you can confirm from what you need to propose. As a writing exercise, assume the desk closes after the exchange and a volunteer can meet the friend at the door.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Given the exercise assumptions, which reply is most helpful?",
+            "choices": [
+              "The desk will be closed, so ask the friend to meet a volunteer at the door.",
+              "Yes, the desk is open all day.",
+              "Thanks for letting us know."
+            ],
+            "answer": 0,
+            "explanation": "This reply answers the request, explains the limit, and offers the available alternative."
+          },
+          "practice": "Write the reply in the course language. Then make a second version in which the visitor is allowed to leave the books but needs to label them."
+        },
+        {
+          "id": "path-practice-recount-results-with-a-limit",
+          "name": "Report what happened and name the limit",
+          "summary": "Use a contrast to distinguish a recorded result from a missing observation.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Arrangörerna registrerade fler bytta böcker den här gången. De räknade inte personerna som bara kom för att titta.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Underline the result in the first sentence and the exclusion in the second. Write two connected clauses that give both facts.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Bara restricts why those visitors came. The att clauses identify what the volunteer said.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which contrast is supported?",
+            "choices": [
+              "Fewer books were exchanged, but visits increased.",
+              "More people arrived, so more books were counted.",
+              "More books were exchanged, but people who only looked were omitted from the count."
+            ],
+            "answer": 2,
+            "explanation": "The unit of the recorded result is books. This source also names a group missing from the record."
+          },
+          "practice": "Tell a friend what the organizers found. Use “but” or another natural contrast marker to name the excluded group."
+        }
+      ]
+    },
+    {
+      "title": "Upper intermediate",
+      "level": "B2",
+      "lessons": [
+        {
+          "id": "path-weigh-a-service-change",
+          "name": "Weigh a public service change",
+          "summary": "Acknowledge a cost and propose a defensible test.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Visserligen skulle en extra kvällsöppen mottagning kosta mer, men den kan göra det lättare för personer som arbetar dagtid. Ett försök på en mottagning är rimligt, förutsatt att väntetiderna följs upp även under dagtid.",
+                  "An extra evening clinic would admittedly cost more, but it could help people who work during the day. A trial at one clinic is reasonable, provided daytime waits are tracked too."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Visserligen and men express concession and response. Förutsatt att introduces a condition. Även under dagtid ensures improvement in one slot is not measured in isolation.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What condition does the writer set?",
+            "choices": [
+              "Monitor daytime wait times too.",
+              "Cancel daytime appointments.",
+              "Expand the trial to all clinics immediately."
+            ],
+            "answer": 0,
+            "explanation": "The final clause makes daytime follow-up part of the trial."
+          },
+          "practice": "Write a short reply for a committee. Argue for or against the trial, then set one condition that would change your decision."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "B2",
+      "lessons": [
+        {
+          "id": "path-practice-compare-sign-and-location",
+          "name": "Balance a good location with clearer signs",
+          "summary": "Acknowledge what improved and recommend a proportionate change.",
+          "sections": [
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "En volontär säger att den nya lokalen var lättare att hitta, men att vissa besökare inte kunde läsa skylten. Hon föreslår en tydligare skylt nästa gång.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Separate convenience of the room from readability of the sign. State a recommendation that addresses the observed problem while preserving any benefit.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Bara restricts why those visitors came. The att clauses identify what the volunteer said.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which recommendation addresses both points?",
+            "choices": [
+              "Move the exchange outdoors immediately.",
+              "Keep the sign exactly as it is.",
+              "Keep the easier-to-find room and test a clearer sign."
+            ],
+            "answer": 2,
+            "explanation": "The room and the sign are separate parts of the visitor experience. Changing the sign can address the problem without giving up the room’s advantage."
+          },
+          "practice": "Make your recommendation in three sentences. Acknowledge the current sign’s purpose and explain what you would test."
+        },
+        {
+          "id": "path-practice-argue-for-a-better-count",
+          "name": "Argue for a better count",
+          "summary": "Propose a measurement that answers a different question from the original count.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Arrangörerna registrerade fler bytta böcker den här gången. De räknade inte personerna som bara kom för att titta.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "En volontär säger att den nya lokalen var lättare att hitta, men att vissa besökare inte kunde läsa skylten. Hon föreslår en tydligare skylt nästa gång.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "List two outcomes that the organizers might care about. The record counts exchanges, while the feedback suggests a reason some visitors may have had trouble navigating.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Bara restricts why those visitors came. The att clauses identify what the volunteer said.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which measurement would add information about who visited?",
+            "choices": [
+              "Count each book twice.",
+              "Count arrivals separately from book exchanges.",
+              "Ask staff to estimate the number of signs."
+            ],
+            "answer": 1,
+            "explanation": "A separate arrival count would cover people who came without exchanging a book."
+          },
+          "practice": "Write a short proposal for separate arrival and exchange counts. Include an objection about effort and a way to keep the task manageable."
+        },
+        {
+          "id": "path-practice-anticipate-a-counterargument",
+          "name": "Anticipate a counterargument",
+          "summary": "Answer an objection without overstating the evidence.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Arrangörerna registrerade fler bytta böcker den här gången. De räknade inte personerna som bara kom för att titta.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "En volontär säger att den nya lokalen var lättare att hitta, men att vissa besökare inte kunde läsa skylten. Hon föreslår en tydligare skylt nästa gång.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Imagine someone says a clearer sign is unnecessary because the exchange count rose. Test whether that evidence actually addresses readability.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Bara restricts why those visitors came. The att clauses identify what the volunteer said.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which reply deals with the objection?",
+            "choices": [
+              "The exchange count increased, but it does not measure whether visitors could read the sign.",
+              "The count proves fewer people could read the sign.",
+              "The count proves the room must be abandoned."
+            ],
+            "answer": 0,
+            "explanation": "Rising exchanges and difficulty reading the sign can coexist. The count measures a different outcome."
+          },
+          "practice": "Write a polite concession followed by a reason to run a small sign test. Say what result would make you change your mind."
+        }
+      ]
+    },
+    {
+      "title": "Advanced",
+      "level": "C1",
+      "lessons": [
+        {
+          "id": "path-summarize-a-tentative-finding",
+          "name": "Summarize a tentative finding",
+          "summary": "Preserve a cautious claim about who a service reaches.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Fler besökte mötesplatsen efter att entrén flyttats. Det tyder på att platsen blivit lättare att hitta, men resultatet bör tolkas med viss försiktighet. Samtidigt pågick en informationskampanj, och därför är det svårt att skilja effekterna åt.",
+                  "More people visited the meeting place after its entrance was moved. This suggests it became easier to find, but the result should be interpreted with some caution. An outreach campaign ran at the same time, making it hard to separate the effects."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Tyder på presents an interpretation, and bör tolkas med viss försiktighet limits it. Samtidigt is important evidence about a competing explanation.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What can a careful summary say?",
+            "choices": [
+              "The moved entrance certainly caused every additional visit.",
+              "Visits rose and two possible influences overlap.",
+              "There was no change in visits."
+            ],
+            "answer": 1,
+            "explanation": "The text reports a rise and leaves its cause unresolved."
+          },
+          "practice": "Write a report paragraph distinguishing the recorded result, an interpretation, and the follow-up evidence needed."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "C1",
+      "lessons": [
+        {
+          "id": "path-practice-preserve-attribution",
+          "name": "Keep claims attached to their sources",
+          "summary": "Distinguish information in a record from a person’s observation.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Arrangörerna registrerade fler bytta böcker den här gången. De räknade inte personerna som bara kom för att titta.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "En volontär säger att den nya lokalen var lättare att hitta, men att vissa besökare inte kunde läsa skylten. Hon föreslår en tydligare skylt nästa gång.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Trace each claim to the organizers or the volunteer. Identify where the language formally introduces reported speech or uses a phrase equivalent to “according to.”",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Bara restricts why those visitors came. The att clauses identify what the volunteer said.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which claim is attributed to the volunteer?",
+            "choices": [
+              "Some visitors could not read the sign.",
+              "More books were exchanged.",
+              "Visitors who only looked were omitted from the count."
+            ],
+            "answer": 0,
+            "explanation": "The second source gives the volunteer’s observations. The organizers provide the count and its limit."
+          },
+          "practice": "Write a two-sentence briefing with a distinct attribution for each source. Then rewrite it as an email without changing who said what."
+        },
+        {
+          "id": "path-practice-detect-an-inference-gap",
+          "name": "Detect a gap between evidence and a claim",
+          "summary": "Identify the evidence required to say whether more people attended.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Arrangörerna registrerade fler bytta böcker den här gången. De räknade inte personerna som bara kom för att titta.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "En volontär säger att den nya lokalen var lättare att hitta, men att vissa besökare inte kunde läsa skylten. Hon föreslår en tydligare skylt nästa gång.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Separate the unit being counted from the population being discussed. Decide whether both the count and the testimony answer the question of overall attendance.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Bara restricts why those visitors came. The att clauses identify what the volunteer said.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What can the sources establish about overall attendance?",
+            "choices": [
+              "They show that every visitor exchanged a book.",
+              "They prove that fewer people came than before.",
+              "They give no complete attendance count."
+            ],
+            "answer": 2,
+            "explanation": "The count covers exchanged books, and the volunteer reports a problem with the sign. Neither gives total attendance."
+          },
+          "practice": "Draft a brief note that gives a supported result, an uncertain finding, and the evidence you would need to resolve it."
+        }
+      ]
+    },
+    {
+      "title": "Proficiency",
+      "level": "C2",
+      "lessons": [
+        {
+          "id": "path-synthesize-a-transit-policy",
+          "name": "Synthesize a transit policy debate",
+          "summary": "Preserve a distinction between price, availability, and actual access.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Ungdomsrådet välkomnar gratis resor för elever, men invänder mot att tillgänglighet beskrivs enbart som en prisfråga. För den som saknar en kvällsförbindelse gör en kostnadsfri biljett liten skillnad.",
+                  "The youth council welcomes free travel for pupils but objects to describing access solely as a question of price. For someone with no evening connection, a free ticket changes little."
+                ],
+                [
+                  "Trafikförvaltningen delar bedömningen att fler avgångar behövs på vissa sträckor. Samtidigt framhåller den att biljettstödet kan genomföras tidigare, under förutsättning att behovet av kompletterande trafik följs upp separat.",
+                  "The transit administration agrees that more departures are needed on some routes. It also emphasizes that ticket support can be introduced sooner, provided the need for additional service is monitored separately."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Enbart narrows what the first source objects to. Delar bedömningen marks agreement, while samtidigt brings in a timing constraint. Synthesize the measures as potentially complementary while keeping a separate criterion for service availability.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which synthesis retains the nuance?",
+            "choices": [
+              "Both parties think price is the only barrier.",
+              "Free fares may come sooner, while missing routes still require separate review.",
+              "The administration rejects additional departures."
+            ],
+            "answer": 1,
+            "explanation": "The parties distinguish affordability from whether service exists when needed."
+          },
+          "practice": "Write a neutral briefing and then a statement for families. Explain what can happen now, what remains unresolved, and which condition prevents one measure from being mistaken for the other."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "C2",
+      "lessons": [
+        {
+          "id": "path-practice-synthesize-a-decision-note",
+          "name": "Synthesize evidence for a decision",
+          "summary": "Write a recommendation with sources, limits, and a follow-up measure.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Arrangörerna registrerade fler bytta böcker den här gången. De räknade inte personerna som bara kom för att titta.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "En volontär säger att den nya lokalen var lättare att hitta, men att vissa besökare inte kunde läsa skylten. Hon föreslår en tydligare skylt nästa gång.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Start with what the count establishes, add the volunteer’s observations separately, then recommend a test. Make clear which decision can be taken before the next event and what would need later evidence.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Bara restricts why those visitors came. The att clauses identify what the volunteer said.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which brief supports a decision while respecting both sources?",
+            "choices": [
+              "Attendance rose because the new room was universally easier to find.",
+              "More books were exchanged. Test clearer signs and count arrivals separately next time.",
+              "The exchange failed because nobody could read the sign."
+            ],
+            "answer": 1,
+            "explanation": "A limited test can respond to the feedback. Counting arrivals separately would answer the attendance question."
+          },
+          "practice": "Write a decision note of 100–150 words for organizers. Include two pieces of evidence, one unresolved question, and one test with a success criterion."
+        },
+        {
+          "id": "path-practice-write-for-two-audiences",
+          "name": "Write for two audiences from the same record",
+          "summary": "Adapt register and detail while keeping the findings consistent.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Arrangörerna registrerade fler bytta böcker den här gången. De räknade inte personerna som bara kom för att titta.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "En volontär säger att den nya lokalen var lättare att hitta, men att vissa besökare inte kunde läsa skylten. Hon föreslår en tydligare skylt nästa gång.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Write separately for the event committee and for future visitors. The committee needs the evidence and its limits. Visitors need an action they can take or an expectation they can rely on.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Bara restricts why those visitors came. The att clauses identify what the volunteer said.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which point can appear accurately in both versions?",
+            "choices": [
+              "The team received a suggestion for a clearer sign.",
+              "The new sign has already been installed.",
+              "The report proves every visitor found the room."
+            ],
+            "answer": 0,
+            "explanation": "A clearer sign is proposed. Neither passage says it has been installed or confirms every visitor’s experience."
+          },
+          "practice": "Draft a formal committee note and a public message. Compare them line by line to check that every statement about what has happened remains consistent."
+        }
+      ]
+    }
+  ],
+  "study": [
+    {
+      "id": "guide-move-the-time-phrase",
+      "title": "Hear Swedish verb order by moving one phrase",
+      "summary": "Use matched sentences to practice where the verb and subject go.",
+      "minutes": 4,
+      "lesson": "path-word-order",
+      "sections": [
+        [
+          "Find the finite verb",
+          "Begin with Vi läser i kväll. Say it aloud and mark läser. In I kväll läser vi, the opening phrase has two words but fills one slot. Say the pair again and listen for how läser keeps its place after the first unit."
+        ],
+        [
+          "Repeat with new time phrases",
+          "Swap i kväll for i morgon or på måndag. Say the subject-first version, then the time-first version. Check whether vi has moved behind the verb in the second example."
+        ],
+        [
+          "Use it for your own plan",
+          "Write something you will do tomorrow using a verb you know. Read it with the subject first, then with tomorrow first. Keep a favorite pair to use as a model when you get stuck."
+        ]
+      ]
+    },
+    {
+      "id": "guide-swedish-guide-to-giving-a-useful-reply",
+      "title": "Write a useful reply in Swedish",
+      "summary": "Practice answering a request while preserving its timing and practical details.",
+      "minutes": 5,
+      "lesson": "path-practice-ask-about-a-late-arrival",
+      "sections": [
+        [
+          "Read the visitor’s message",
+          "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?",
+          "Jag kan komma klockan elva, men min vän kommer senare. Kan vi lämna våra böcker vid disken efter bokbytet?"
+        ],
+        [
+          "Split the message into two jobs",
+          "Circle what the visitor has already told you about the two arrivals. Underline the question about leaving books. Read it as a request for permission. Plan a reply that directly answers it."
+        ],
+        [
+          "Change how you address the reader",
+          "Write an affirmative response to a friend and a polite refusal from the front desk. Give a brief reason and an alternative in the refusal. Keep the timing consistent in both answers."
+        ],
+        [
+          "Check with a new reader",
+          "Remove the original message and give someone just your reply. Ask them what action they should take. If their answer is uncertain, revise the instruction or the time reference."
+        ]
+      ]
+    },
+    {
+      "id": "guide-swedish-guide-to-verb-retrieval",
+      "title": "Retrieve verb forms in Swedish",
+      "summary": "Learn a contrast from the trainer, then use both forms in short sentences.",
+      "minutes": 5,
+      "lesson": "path-recount-a-detour",
+      "sections": [
+        [
+          "Start with a single verb",
+          "Filter the trainer to “prata.” Begin with “Presens,” then switch to “Preteritum.” Read the full prompt each time. Say who or what the form represents before answering."
+        ],
+        [
+          "Put the forms side by side",
+          "Use “pratar” for “prata” in the first prompt and “pratade” for “prata” in the second. Underline the part that changes. If the main verb stays the same, identify the subject, marker, or auxiliary that supplies the difference."
+        ],
+        [
+          "Try the contrast in context",
+          "Write two short sentences that make the contrast useful. Ask someone to read one English gloss and try to say or write the course-language version from memory. Check it against the trainer before switching verbs."
+        ]
+      ]
+    },
+    {
+      "id": "guide-swedish-guide-to-summarizing-evidence",
+      "title": "Summarize two sources in Swedish",
+      "summary": "Write a short summary that keeps a count, an observation, and an open question distinct.",
+      "minutes": 5,
+      "lesson": "path-practice-synthesize-a-decision-note",
+      "sections": [
+        [
+          "What the organizers recorded",
+          "The organizers recorded more books exchanged this time. They did not count the people who came just to look.",
+          "Arrangörerna registrerade fler bytta böcker den här gången. De räknade inte personerna som bara kom för att titta."
+        ],
+        [
+          "What the volunteer observed",
+          "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time.",
+          "En volontär säger att den nya lokalen var lättare att hitta, men att vissa besökare inte kunde läsa skylten. Hon föreslår en tydligare skylt nästa gång."
+        ],
+        [
+          "Name the thing being counted",
+          "Write the unit of the first account and identify the group that was omitted. In a second column record the volunteer’s observations and suggestion. Mark which details can be attributed to one source only."
+        ],
+        [
+          "Write for someone deciding what to do",
+          "Draft two sentences that report the findings and one that recommends a reversible test. Keep the suggestion for a clearer sign distinct from what has already happened. Give one question for people who were left out of the records."
+        ]
+      ]
+    }
+  ],
+  "trainer": {
+    "language": "sv",
+    "subjectLabels": {
+      "1": ""
+    },
+    "formLabels": {
+      "present": "Presens",
+      "past": "Preteritum",
+      "perfect": "Perfekt"
+    },
+    "characters": [
+      "å",
+      "ä",
+      "ö"
+    ],
+    "verbs": [
+      {
+        "infinitive": "prata",
+        "conjugations": {
+          "present": {
+            "1": "pratar"
+          },
+          "past": {
+            "1": "pratade"
+          },
+          "perfect": {
+            "1": "har pratat"
+          }
+        }
+      },
+      {
+        "infinitive": "läsa",
+        "conjugations": {
+          "present": {
+            "1": "läser"
+          },
+          "past": {
+            "1": "läste"
+          },
+          "perfect": {
+            "1": "har läst"
+          }
+        }
+      },
+      {
+        "infinitive": "skriva",
+        "conjugations": {
+          "present": {
+            "1": "skriver"
+          },
+          "past": {
+            "1": "skrev"
+          },
+          "perfect": {
+            "1": "har skrivit"
+          }
+        }
+      },
+      {
+        "infinitive": "vara",
+        "conjugations": {
+          "present": {
+            "1": "är"
+          },
+          "past": {
+            "1": "var"
+          },
+          "perfect": {
+            "1": "har varit"
+          }
+        }
+      },
+      {
+        "infinitive": "ha",
+        "conjugations": {
+          "present": {
+            "1": "har"
+          },
+          "past": {
+            "1": "hade"
+          },
+          "perfect": {
+            "1": "har haft"
+          }
+        }
+      },
+      {
+        "infinitive": "gå",
+        "conjugations": {
+          "present": {
+            "1": "går"
+          },
+          "past": {
+            "1": "gick"
+          },
+          "perfect": {
+            "1": "har gått"
+          }
+        }
+      },
+      {
+        "infinitive": "komma",
+        "conjugations": {
+          "present": {
+            "1": "kommer"
+          },
+          "past": {
+            "1": "kom"
+          },
+          "perfect": {
+            "1": "har kommit"
+          }
+        }
+      },
+      {
+        "infinitive": "köpa",
+        "conjugations": {
+          "present": {
+            "1": "köper"
+          },
+          "past": {
+            "1": "köpte"
+          },
+          "perfect": {
+            "1": "har köpt"
+          }
+        }
+      },
+      {
+        "infinitive": "jobba",
+        "conjugations": {
+          "present": {
+            "1": "jobbar"
+          },
+          "past": {
+            "1": "jobbade"
+          },
+          "perfect": {
+            "1": "har jobbat"
+          }
+        }
+      },
+      {
+        "infinitive": "äta",
+        "conjugations": {
+          "present": {
+            "1": "äter"
+          },
+          "past": {
+            "1": "åt"
+          },
+          "perfect": {
+            "1": "har ätit"
+          }
+        }
+      }
+    ]
+  }
+}

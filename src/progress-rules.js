@@ -1,4 +1,5 @@
-import { courses, getLessons, makeQuestions, normalize } from './courses.js';
+import { dictionaryEntries } from './library.js';
+import { courses, getLessons, makeQuestions, isCorrect } from './courses.js';
 import { grammar } from './grammar.js';
 import { stories } from './stories.js';
 
@@ -49,18 +50,18 @@ export function activity(totals, today) {
 }
 
 export function validateAttempt({ course, lesson: lessonId, mode, answers, attemptId, questionSet = 1 }) {
-  const lessons = Object.hasOwn(courses, course) ? getLessons(courses[course]) : [];
+  const lessons = typeof course === 'string' && Object.hasOwn(courses, course) ? getLessons(courses[course]) : [];
   const index = lessons.findIndex((lesson) => lesson.id === lessonId);
   if (index < 0 || !['lesson', 'review'].includes(mode) || typeof attemptId !== 'string' || !/^[a-f0-9-]{36}$/.test(attemptId)) {
     throw new ProgressError(400, 'Choose a valid lesson.');
   }
   if (![1, 2].includes(questionSet)) throw new ProgressError(400, 'Unknown exercise format.');
   const questions = makeQuestions(lessons[index], mode === 'review', questionSet);
-  if (!Array.isArray(answers) || answers.length !== questions.length || answers.some((answer) => typeof answer !== 'string' || answer.length > 200)) {
+  if (!Array.isArray(answers) || answers.length !== questions.length || answers.some((answer) => typeof answer !== 'string' || answer.length > 512)) {
     throw new ProgressError(400, 'Submit an answer for every question.');
   }
-  const score = questions.filter((question, position) => normalize(question.answer) === normalize(answers[position])).length;
-  return { score, prerequisite: lessons[index - 1]?.id };
+  const score = questions.filter((question, position) => isCorrect(question, answers[position])).length;
+  return { score, prerequisite: lessons[index - 1]?.level === lessons[index].level ? lessons[index - 1].id : undefined };
 }
 
 export function awardAttempt(completed, { lesson, mode }, { score, prerequisite }) {
@@ -74,7 +75,7 @@ export function awardAttempt(completed, { lesson, mode }, { score, prerequisite 
 }
 
 export function readSettings({ name, course, goal }) {
-  if (typeof name !== 'string' || !name.trim() || name.trim().length > 28 || !Object.hasOwn(courses, course) || ![10, 20, 30, 50].includes(goal)) {
+  if (typeof name !== 'string' || !name.trim() || name.trim().length > 28 || typeof course !== 'string' || !Object.hasOwn(courses, course) || ![10, 20, 30, 50].includes(goal)) {
     throw new ProgressError(400, 'Check your name, course and daily goal.');
   }
   return { name: name.trim(), course, goal };
@@ -83,19 +84,20 @@ export function readSettings({ name, course, goal }) {
 export function validateBookmark(courseId, { word, saved }) {
   const course = courses[courseId];
   const words = getLessons(course).flatMap((lesson) => lesson.phrases.map(([phrase]) => phrase));
+  words.push(...dictionaryEntries(courseId).map(([term]) => term));
   if (![...words, course.word[0]].includes(word) || typeof saved !== 'boolean') {
     throw new ProgressError(400, 'Choose a word from the active course.');
   }
 }
 
 export function validateReading({ course, story }) {
-  if (!Object.hasOwn(stories, course) || !stories[course].some(({ id }) => id === story)) {
+  if (typeof course !== 'string' || !Object.hasOwn(stories, course) || !stories[course].some(({ id }) => id === story)) {
     throw new ProgressError(400, 'Choose a story from a course.');
   }
 }
 
 export function validateGrammar({ course, lesson: lessonId, answers }) {
-  const lesson = Object.hasOwn(grammar, course) && grammar[course].find(({ id }) => id === lessonId);
+  const lesson = typeof course === 'string' && Object.hasOwn(grammar, course) && grammar[course].find(({ id }) => id === lessonId);
   if (!lesson || !Array.isArray(answers) || answers.length !== lesson.checks.length) {
     throw new ProgressError(400, 'Choose a grammar lesson and answer every question.');
   }

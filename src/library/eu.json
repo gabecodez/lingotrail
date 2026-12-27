@@ -1,0 +1,1517 @@
+{
+  "units": [
+    {
+      "title": "Foundations",
+      "level": "A1",
+      "lessons": [
+        {
+          "id": "path-introductions",
+          "name": "Introduce yourself in Basque",
+          "summary": "Use two common ways to give your name.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Kaixo is a general greeting. Naiz is a first-person singular form of izan, so Ane naiz can stand by itself. Nire izena means “my name.”",
+              "examples": [
+                [
+                  "Kaixo, Ane naiz.",
+                  "Hello, I’m Ane."
+                ],
+                [
+                  "Nire izena Iker da.",
+                  "My name is Iker."
+                ],
+                [
+                  "Zein da zure izena?",
+                  "What is your name?"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which sentence asks for a name?",
+            "choices": [
+              "Kaixo, Ane naiz.",
+              "Nire izena Iker da.",
+              "Zein da zure izena?"
+            ],
+            "answer": 2,
+            "explanation": "Zein asks “which” in the name question."
+          },
+          "practice": "Give your name both ways and ask for another person’s name."
+        },
+        {
+          "id": "path-use-izan-and-egon",
+          "name": "Use naiz and nago",
+          "summary": "Distinguish identification from current whereabouts in model sentences.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Izan supplies naiz in Ane naiz. Egon supplies nago when giving your current location. Learn the pairs as whole phrases, since their uses depend on construction and meaning.",
+              "examples": [
+                [
+                  "Ikaslea naiz.",
+                  "I am a student."
+                ],
+                [
+                  "Etxean nago.",
+                  "I am at home."
+                ],
+                [
+                  "Non zaude?",
+                  "Where are you?"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which phrase places the speaker at home?",
+            "choices": [
+              "Ikaslea naiz.",
+              "Etxean nago.",
+              "Non zaude?"
+            ],
+            "answer": 1,
+            "explanation": "Etxean is “at home” and nago gives current whereabouts."
+          },
+          "practice": "Identify yourself and give your current location."
+        },
+        {
+          "id": "path-recognize-transitive-auxiliaries",
+          "name": "Choose a present auxiliary",
+          "summary": "Compare a direct-object clause with a movement clause.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "With the singular object liburua, dut marks first-person singular and duzu addresses zu. In etxera noa, noa itself expresses movement and first person.",
+              "examples": [
+                [
+                  "Liburua irakurtzen dut.",
+                  "I read the book."
+                ],
+                [
+                  "Liburua irakurtzen duzu.",
+                  "You read the book."
+                ],
+                [
+                  "Etxera noa.",
+                  "I am going home."
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which auxiliary goes with “you read the book”?",
+            "choices": [
+              "noa",
+              "duzu",
+              "dut"
+            ],
+            "answer": 1,
+            "explanation": "Duzu matches zu and the singular object."
+          },
+          "practice": "Swap I and you in two short sentences with jaten."
+        },
+        {
+          "id": "path-read-a-plural-subject",
+          "name": "Compare ikasleak and ikasleek",
+          "summary": "Use the auxiliary to help track the doer in a sentence.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Ikasleak can be a singular transitive subject in this pattern. Ikasleek is a plural transitive subject. The auxiliary also distinguishes the singular doer du from the plural doer dute here.",
+              "examples": [
+                [
+                  "Ikasleak liburua irakurtzen du.",
+                  "The student reads the book."
+                ],
+                [
+                  "Ikasleek liburua irakurtzen dute.",
+                  "The students read the book."
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which pair gives a plural doer?",
+            "choices": [
+              "ikasleak … du",
+              "ikasleek … dute",
+              "liburua … du"
+            ],
+            "answer": 1,
+            "explanation": "The noun and auxiliary both mark the plural doer."
+          },
+          "practice": "Change the singular subject to plural in a sentence about eating bread."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "A1",
+      "lessons": [
+        {
+          "id": "path-practice-pack-three-everyday-items",
+          "name": "Recognize everyday items",
+          "summary": "Match common words to objects you could carry or use today.",
+          "sections": [
+            {
+              "title": "Vocabulary in this task",
+              "text": "Say each word while picturing its object. Look for accent marks or script features that let you recognize the word again. When there are alternatives, pick one for speaking practice.",
+              "examples": [
+                [
+                  "liburu",
+                  "book"
+                ],
+                [
+                  "ogi",
+                  "bread"
+                ],
+                [
+                  "ur",
+                  "water"
+                ],
+                [
+                  "janari",
+                  "food"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which entry names bread?",
+            "choices": [
+              "ogi",
+              "liburu",
+              "ur",
+              "janari"
+            ],
+            "answer": 0,
+            "explanation": "In this set, ogi corresponds to “bread.”"
+          },
+          "practice": "List three items for a study break, then recall each word from the English name. Use the dictionary to check its spelling."
+        }
+      ]
+    },
+    {
+      "title": "Elementary",
+      "level": "A2",
+      "lessons": [
+        {
+          "id": "path-follow-three-place-endings",
+          "name": "Follow a route using case endings",
+          "summary": "Separate location, origin, and destination.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Etxean nago orain. Etxetik geltokira joango naiz. Geltokian elkartuko gara.",
+                  "I’m at home now. I’ll go from home to the station. We’ll meet at the station."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Etxean gives the current location. Etxetik gives the origin. Geltokira names the destination, and geltokian locates the meeting.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Where will the people meet?",
+            "choices": [
+              "At the station",
+              "At home",
+              "On the bus"
+            ],
+            "answer": 0,
+            "explanation": "Geltokian names the place where they will meet."
+          },
+          "practice": "Give a starting place, destination, and meet-up location."
+        },
+        {
+          "id": "path-read-a-library-card-notice",
+          "name": "Find the right desk in a library",
+          "summary": "Follow a request and check when the desk is open.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Liburutegiko txartela nahi baduzu, joan sarrerako mahaira. Txartelak astelehenetik ostiralera egiten dituzte.",
+                  "If you want a library card, go to the desk by the entrance. They make cards from Monday to Friday."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Nahi baduzu reads “if you want.” Sarrerako identifies the entrance desk. The -tik and -ra endings mark the range of days.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Where should you ask for the card?",
+            "choices": [
+              "At the entrance desk",
+              "On an upper floor",
+              "At the station"
+            ],
+            "answer": 0,
+            "explanation": "Sarrerako mahaira gives the desk as a destination."
+          },
+          "practice": "Write a reply for someone who can only visit on a Saturday."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "A2",
+      "lessons": [
+        {
+          "id": "path-practice-look-up-a-venue",
+          "name": "Find the right place on a notice",
+          "summary": "Tell public buildings apart and choose the right term for a destination.",
+          "sections": [
+            {
+              "title": "Vocabulary in this task",
+              "text": "Compare the meanings before you turn the nouns into destination phrases. If a form changes in a sentence, write that form next to the dictionary form.",
+              "examples": [
+                [
+                  "liburutegi",
+                  "library"
+                ],
+                [
+                  "eskola",
+                  "school"
+                ],
+                [
+                  "merkatu, azoka",
+                  "market"
+                ],
+                [
+                  "etxe",
+                  "house"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which entry is the right destination for borrowing a book?",
+            "choices": [
+              "eskola",
+              "merkatu, azoka",
+              "liburutegi",
+              "etxe"
+            ],
+            "answer": 2,
+            "explanation": "In this set, liburutegi corresponds to “library.”"
+          },
+          "practice": "Make two short notices for the same event in different places. Give a place and time in each. Then give a friend only one notice and ask them to identify the destination."
+        },
+        {
+          "id": "path-practice-read-a-changed-venue",
+          "name": "Find the time and the new venue",
+          "summary": "Read a short notice and locate its time, place, and the reason for a closure.",
+          "sections": [
+            {
+              "title": "Event notice",
+              "text": "",
+              "examples": [
+                [
+                  "Liburu-trukea hamaiketan egingo da liburutegian. Aire zabaleko topagunea itxita dago euriagatik.",
+                  "The book exchange will take place at eleven at the library. The outdoor meeting place is closed because of the rain."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Copy the time and the destination from the first sentence. Use the second sentence to identify the place to avoid and the reason it is unavailable.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Hamaiketan gives the time and liburutegian gives the location. The ending in euriagatik gives the reason.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Where and when should a visitor arrive?",
+            "choices": [
+              "At the library at eleven",
+              "Outside at eleven",
+              "At the library in the evening"
+            ],
+            "answer": 0,
+            "explanation": "The first sentence gives eleven at the library. The second sentence rules out the outdoor meeting spot."
+          },
+          "practice": "Write a one-line reminder. Then move the event to the afternoon and change its location. Keep the two versions as separate messages."
+        },
+        {
+          "id": "path-practice-ask-about-a-late-arrival",
+          "name": "Ask a practical follow-up question",
+          "summary": "Pick out a yes/no request in a short message about plans.",
+          "sections": [
+            {
+              "title": "Visitor message",
+              "text": "",
+              "examples": [
+                [
+                  "Hamaiketan joan naiteke, baina nire laguna geroago iritsiko da. Utz ditzakegu gure liburuak mahaian trukearen ondoren?",
+                  "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Find the two arrival times before you read the request. Read the question separately and find the action the writer wants permission to take.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What permission does the writer ask for?",
+            "choices": [
+              "To leave books at the desk after the exchange",
+              "To move the event outside",
+              "To delay the start until the friend arrives"
+            ],
+            "answer": 0,
+            "explanation": "The writer’s friend will arrive later, and the question asks what can happen to their books after the event."
+          },
+          "practice": "Keep the opening sentence. Ask whether your friend can pick up a book at the desk instead. Give one affirmative reply and one polite refusal."
+        }
+      ]
+    },
+    {
+      "title": "Intermediate",
+      "level": "B1",
+      "lessons": [
+        {
+          "id": "path-describe-how-a-plan-changed",
+          "name": "Explain why you changed your plans",
+          "summary": "Read a past decision and its reason.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Mendira joan nahi genuen, baina euria hasi zen. Horregatik, museora joan ginen eta erakusketa ikusi genuen.",
+                  "We wanted to go to the mountains, but it started to rain. So we went to the museum and saw the exhibition."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Nahi genuen gives the past intention. Joan ginen and ikusi genuen use different auxiliaries for movement and an action with an object.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Why did they choose the museum?",
+            "choices": [
+              "It started raining.",
+              "The exhibition opened at midnight.",
+              "The bus broke down."
+            ],
+            "answer": 0,
+            "explanation": "Euria hasi zen gives the reason for the change."
+          },
+          "practice": "Change the destination and tell what the group did there."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "B1",
+      "lessons": [
+        {
+          "id": "path-practice-retell-a-changed-plan",
+          "name": "Retell a change of plans",
+          "summary": "Connect a reason, a new arrangement, and a visitor’s next step.",
+          "sections": [
+            {
+              "title": "Event notice",
+              "text": "",
+              "examples": [
+                [
+                  "Liburu-trukea hamaiketan egingo da liburutegian. Aire zabaleko topagunea itxita dago euriagatik.",
+                  "The book exchange will take place at eleven at the library. The outdoor meeting place is closed because of the rain."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Visitor message",
+              "text": "",
+              "examples": [
+                [
+                  "Hamaiketan joan naiteke, baina nire laguna geroago iritsiko da. Utz ditzakegu gure liburuak mahaian trukearen ondoren?",
+                  "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Arrange the facts in order. Start with the outdoor spot becoming unavailable, move to the library arrangement, then add what the visitor needs to find out.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Hamaiketan gives the time and liburutegian gives the location. The ending in euriagatik gives the reason.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which sequence preserves the two sources?",
+            "choices": [
+              "Rain closes the outdoor spot, the exchange is at the library, and a visitor asks about a late drop-off.",
+              "The drop-off is rejected, causing the site to move outside.",
+              "The friend arrives first and decides to close the library."
+            ],
+            "answer": 0,
+            "explanation": "The notice explains the venue and the visitor adds a practical question. Neither announces an answer to that question."
+          },
+          "practice": "Retell the change in three sentences, keeping the reason and the unresolved question. Then add a fourth sentence describing what you would do next."
+        },
+        {
+          "id": "path-practice-answer-with-an-alternative",
+          "name": "Offer an alternative in a reply",
+          "summary": "Write a practical response that acknowledges a difficulty and gives a next step.",
+          "sections": [
+            {
+              "title": "Visitor message",
+              "text": "",
+              "examples": [
+                [
+                  "Hamaiketan joan naiteke, baina nire laguna geroago iritsiko da. Utz ditzakegu gure liburuak mahaian trukearen ondoren?",
+                  "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Separate what you can confirm from what you need to propose. As a writing exercise, assume the desk closes after the exchange and a volunteer can meet the friend at the door.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Given the exercise assumptions, which reply is most helpful?",
+            "choices": [
+              "Yes, the desk is open all day.",
+              "Thanks for letting us know.",
+              "The desk will be closed, so ask the friend to meet a volunteer at the door."
+            ],
+            "answer": 2,
+            "explanation": "This reply answers the request, explains the limit, and offers the available alternative."
+          },
+          "practice": "Write the reply in the course language. Then make a second version in which the visitor is allowed to leave the books but needs to label them."
+        },
+        {
+          "id": "path-practice-recount-results-with-a-limit",
+          "name": "Report what happened and name the limit",
+          "summary": "Use a contrast to distinguish a recorded result from a missing observation.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Antolatzaileek liburu gehiago trukatu direla erregistratu dute oraingoan. Ez dituzte zenbatu ikustera bakarrik etorri direnak.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Underline the result in the first sentence and the exclusion in the second. Write two connected clauses that give both facts.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Bakarrik restricts the group. The volunteer’s attribution uses batek dio, followed by clauses ending in forms with -ela.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which contrast is supported?",
+            "choices": [
+              "Fewer books were exchanged, but visits increased.",
+              "More books were exchanged, but people who only looked were omitted from the count.",
+              "More people arrived, so more books were counted."
+            ],
+            "answer": 1,
+            "explanation": "The unit of the recorded result is books. This source also names a group missing from the record."
+          },
+          "practice": "Tell a friend what the organizers found. Use “but” or another natural contrast marker to name the excluded group."
+        },
+        {
+          "id": "path-practice-contrast-two-verb-forms",
+          "name": "Compare two verb prompts",
+          "summary": "Choose a form or sentence pattern from the speaker and situation in the prompt.",
+          "sections": [
+            {
+              "title": "Compare the prompt and the answer",
+              "text": "Read each prompt with its label. Say what changed between the first two answers. It may be a person, time, aspect, or the kind of sentence the prompt asks for.",
+              "examples": [
+                [
+                  "naiz",
+                  "izan (be) — Ni (present)"
+                ],
+                [
+                  "zara",
+                  "izan (be) — Zu (present)"
+                ],
+                [
+                  "nago",
+                  "egon (be somewhere) — Ni (present)"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which answer matches “izan (be) — Zu (present)”?",
+            "choices": [
+              "naiz",
+              "zara",
+              "nago"
+            ],
+            "answer": 1,
+            "explanation": "“izan (be) — Zu (present)” calls for zara."
+          },
+          "practice": "Use the verb trainer to repeat both prompts. Then pick a new verb and write two sentences that make the reason for the change clear."
+        }
+      ]
+    },
+    {
+      "title": "Upper intermediate",
+      "level": "B2",
+      "lessons": [
+        {
+          "id": "path-weigh-an-audio-archive-choice",
+          "name": "Weigh options for an audio archive",
+          "summary": "Balance searchability and regional speech in a public collection.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Grabazioak euskara batuan transkribatzea lagungarria izan daiteke bilaketak egiteko. Hala ere, herriko formak ere gorde behar ditugu. Aukera bat da jatorrizko grabazioa eta bi testu-bertsio eskaintzea.",
+                  "Transcribing the recordings in standard Basque could help with searches. Still, we also need to preserve local forms. One option is to offer the original recording and two text versions."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Hala ere introduces a competing need. Aukera bat da offers one option while leaving room for others.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What option does the writer propose?",
+            "choices": [
+              "Offer the original and two versions of the text.",
+              "Replace the audio with a translation.",
+              "Hide all locally used forms."
+            ],
+            "answer": 0,
+            "explanation": "The proposed combination preserves local forms and search access."
+          },
+          "practice": "Suggest how to label the two versions for learners."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "B2",
+      "lessons": [
+        {
+          "id": "path-practice-compare-sign-and-location",
+          "name": "Balance a good location with clearer signs",
+          "summary": "Acknowledge what improved and recommend a proportionate change.",
+          "sections": [
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Boluntario batek dio gela berria aurkitzea errazagoa izan dela, baina bisitari batzuek ezin izan dutela kartela irakurri. Hurrengoan kartel argiagoa erabiltzea proposatu du.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Separate convenience of the room from readability of the sign. State a recommendation that addresses the observed problem while preserving any benefit.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Bakarrik restricts the group. The volunteer’s attribution uses batek dio, followed by clauses ending in forms with -ela.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which recommendation addresses both points?",
+            "choices": [
+              "Move the exchange outdoors immediately.",
+              "Keep the easier-to-find room and test a clearer sign.",
+              "Keep the sign exactly as it is."
+            ],
+            "answer": 1,
+            "explanation": "The room and the sign are separate parts of the visitor experience. Changing the sign can address the problem without giving up the room’s advantage."
+          },
+          "practice": "Make your recommendation in three sentences. Acknowledge the current sign’s purpose and explain what you would test."
+        },
+        {
+          "id": "path-practice-argue-for-a-better-count",
+          "name": "Argue for a better count",
+          "summary": "Propose a measurement that answers a different question from the original count.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Antolatzaileek liburu gehiago trukatu direla erregistratu dute oraingoan. Ez dituzte zenbatu ikustera bakarrik etorri direnak.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Boluntario batek dio gela berria aurkitzea errazagoa izan dela, baina bisitari batzuek ezin izan dutela kartela irakurri. Hurrengoan kartel argiagoa erabiltzea proposatu du.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "List two outcomes that the organizers might care about. The record counts exchanges, while the feedback suggests a reason some visitors may have had trouble navigating.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Bakarrik restricts the group. The volunteer’s attribution uses batek dio, followed by clauses ending in forms with -ela.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which measurement would add information about who visited?",
+            "choices": [
+              "Count arrivals separately from book exchanges.",
+              "Count each book twice.",
+              "Ask staff to estimate the number of signs."
+            ],
+            "answer": 0,
+            "explanation": "A separate arrival count would cover people who came without exchanging a book."
+          },
+          "practice": "Write a short proposal for separate arrival and exchange counts. Include an objection about effort and a way to keep the task manageable."
+        },
+        {
+          "id": "path-practice-anticipate-a-counterargument",
+          "name": "Anticipate a counterargument",
+          "summary": "Answer an objection without overstating the evidence.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Antolatzaileek liburu gehiago trukatu direla erregistratu dute oraingoan. Ez dituzte zenbatu ikustera bakarrik etorri direnak.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Boluntario batek dio gela berria aurkitzea errazagoa izan dela, baina bisitari batzuek ezin izan dutela kartela irakurri. Hurrengoan kartel argiagoa erabiltzea proposatu du.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Imagine someone says a clearer sign is unnecessary because the exchange count rose. Test whether that evidence actually addresses readability.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Bakarrik restricts the group. The volunteer’s attribution uses batek dio, followed by clauses ending in forms with -ela.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which reply deals with the objection?",
+            "choices": [
+              "The count proves fewer people could read the sign.",
+              "The count proves the room must be abandoned.",
+              "The exchange count increased, but it does not measure whether visitors could read the sign."
+            ],
+            "answer": 2,
+            "explanation": "Rising exchanges and difficulty reading the sign can coexist. The count measures a different outcome."
+          },
+          "practice": "Write a polite concession followed by a reason to run a small sign test. Say what result would make you change your mind."
+        },
+        {
+          "id": "path-practice-draft-an-accessible-notice",
+          "name": "Draft a notice readers can act on",
+          "summary": "Revise a public message in response to a report of confusion.",
+          "sections": [
+            {
+              "title": "Event notice",
+              "text": "",
+              "examples": [
+                [
+                  "Liburu-trukea hamaiketan egingo da liburutegian. Aire zabaleko topagunea itxita dago euriagatik.",
+                  "The book exchange will take place at eleven at the library. The outdoor meeting place is closed because of the rain."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Boluntario batek dio gela berria aurkitzea errazagoa izan dela, baina bisitari batzuek ezin izan dutela kartela irakurri. Hurrengoan kartel argiagoa erabiltzea proposatu du.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Identify the details a newcomer must see first. Use the volunteer’s feedback to decide how to display those details, without inventing directions.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Hamaiketan gives the time and liburutegian gives the location. The ending in euriagatik gives the reason.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which information belongs at the start of the revised notice?",
+            "choices": [
+              "A comparison of event totals",
+              "An explanation of the volunteer’s role",
+              "The event, eleven o’clock, and the library"
+            ],
+            "answer": 2,
+            "explanation": "A newcomer first needs to know what is happening and where and when to go."
+          },
+          "practice": "Write a sign with a short heading and two lines. Then read it aloud as an announcement for someone who cannot see the sign."
+        }
+      ]
+    },
+    {
+      "title": "Advanced",
+      "level": "C1",
+      "lessons": [
+        {
+          "id": "path-report-what-an-interview-supports",
+          "name": "Attribute information from an interview",
+          "summary": "Limit a historical claim to what the sources can establish.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Elkarrizketatuaren arabera, familia neguan joaten zen errotara. Agiriek, ordea, lekuaren izena eta kokapena baino ez dituzte baieztatzen.",
+                  "According to the person interviewed, the family went to the mill in winter. The documents, however, confirm only the name and location of the place."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Arabera attributes the winter claim. Baino ez restricts what the documents establish.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which claim is confirmed by the documents?",
+            "choices": [
+              "The name and location",
+              "The family’s winter routine",
+              "The precise date of the interview"
+            ],
+            "answer": 0,
+            "explanation": "Izena eta kokapena are the name and location."
+          },
+          "practice": "Write a catalog annotation with both accounts and clear attribution."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "C1",
+      "lessons": [
+        {
+          "id": "path-practice-preserve-attribution",
+          "name": "Keep claims attached to their sources",
+          "summary": "Distinguish information in a record from a person’s observation.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Antolatzaileek liburu gehiago trukatu direla erregistratu dute oraingoan. Ez dituzte zenbatu ikustera bakarrik etorri direnak.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Boluntario batek dio gela berria aurkitzea errazagoa izan dela, baina bisitari batzuek ezin izan dutela kartela irakurri. Hurrengoan kartel argiagoa erabiltzea proposatu du.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Trace each claim to the organizers or the volunteer. Identify where the language formally introduces reported speech or uses a phrase equivalent to “according to.”",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Bakarrik restricts the group. The volunteer’s attribution uses batek dio, followed by clauses ending in forms with -ela.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which claim is attributed to the volunteer?",
+            "choices": [
+              "More books were exchanged.",
+              "Visitors who only looked were omitted from the count.",
+              "Some visitors could not read the sign."
+            ],
+            "answer": 2,
+            "explanation": "The second source gives the volunteer’s observations. The organizers provide the count and its limit."
+          },
+          "practice": "Write a two-sentence briefing with a distinct attribution for each source. Then rewrite it as an email without changing who said what."
+        },
+        {
+          "id": "path-practice-detect-an-inference-gap",
+          "name": "Detect a gap between evidence and a claim",
+          "summary": "Identify the evidence required to say whether more people attended.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Antolatzaileek liburu gehiago trukatu direla erregistratu dute oraingoan. Ez dituzte zenbatu ikustera bakarrik etorri direnak.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Boluntario batek dio gela berria aurkitzea errazagoa izan dela, baina bisitari batzuek ezin izan dutela kartela irakurri. Hurrengoan kartel argiagoa erabiltzea proposatu du.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Separate the unit being counted from the population being discussed. Decide whether both the count and the testimony answer the question of overall attendance.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Bakarrik restricts the group. The volunteer’s attribution uses batek dio, followed by clauses ending in forms with -ela.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What can the sources establish about overall attendance?",
+            "choices": [
+              "They show that every visitor exchanged a book.",
+              "They give no complete attendance count.",
+              "They prove that fewer people came than before."
+            ],
+            "answer": 1,
+            "explanation": "The count covers exchanged books, and the volunteer reports a problem with the sign. Neither gives total attendance."
+          },
+          "practice": "Draft a brief note that gives a supported result, an uncertain finding, and the evidence you would need to resolve it."
+        },
+        {
+          "id": "path-practice-edit-an-overstated-headline",
+          "name": "Edit an overstated headline",
+          "summary": "Make a headline accurate without burying the main result.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Antolatzaileek liburu gehiago trukatu direla erregistratu dute oraingoan. Ez dituzte zenbatu ikustera bakarrik etorri direnak.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Test the headline “Record visitor turnout at the library” against the report. Look for the comparative phrase and the category it describes.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Bakarrik restricts the group. The volunteer’s attribution uses batek dio, followed by clauses ending in forms with -ela.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which rewrite keeps the reported comparison?",
+            "choices": [
+              "More books exchanged at the library event",
+              "All library visitors took part",
+              "No attendance changes this time"
+            ],
+            "answer": 0,
+            "explanation": "The original comparison is between numbers of exchanged books. The headline can state that clearly without claiming a turnout record."
+          },
+          "practice": "Write an accurate headline and a one-sentence caption that identifies the count’s limitation. Then make a version suitable for the organizers’ newsletter."
+        },
+        {
+          "id": "path-practice-translate-scope-with-care",
+          "name": "Translate who is included and excluded",
+          "summary": "Preserve a quantifier and a restriction in a careful paraphrase.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Antolatzaileek liburu gehiago trukatu direla erregistratu dute oraingoan. Ez dituzte zenbatu ikustera bakarrik etorri direnak.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Boluntario batek dio gela berria aurkitzea errazagoa izan dela, baina bisitari batzuek ezin izan dutela kartela irakurri. Hurrengoan kartel argiagoa erabiltzea proposatu du.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Find the parts corresponding to “some visitors” and “only came to look.” Compare their effects before and after you change phrasing.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Bakarrik restricts the group. The volunteer’s attribution uses batek dio, followed by clauses ending in forms with -ela.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which change would materially alter the first account?",
+            "choices": [
+              "Replacing “people who only came to look” with “everyone who looked.”",
+              "Using a close synonym for “recorded.”",
+              "Naming the organizers in the first sentence."
+            ],
+            "answer": 0,
+            "explanation": "People may both look and exchange books. The word “only” limits the excluded group to people who came just to look."
+          },
+          "practice": "Write two paraphrases, one in the course language and one in English. Mark which words preserve the quantifier and the excluded group in each."
+        }
+      ]
+    },
+    {
+      "title": "Proficiency",
+      "level": "C2",
+      "lessons": [
+        {
+          "id": "path-compare-standard-and-local-records",
+          "name": "Explain standard and local versions",
+          "summary": "Write guidance that serves both readers of a transcript and listeners to the recording.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Batuaz idatzitako laburpenak grabazioak aurkitzen laguntzen du. Herriko aldaerak, berriz, hiztunaren ahotsa eta kontakizunaren ñabardurak gordetzen ditu.",
+                  "A summary written in standard Basque helps people find recordings. The local variety, in turn, preserves the speaker’s voice and the nuances of the account."
+                ],
+                [
+                  "Artxiboko taldeak ez du bi bertsioen arteko lotura galdu nahi. Izenburu bateratua eta pasarte bakoitzerako denbora-marka erabiltzea proposatu du.",
+                  "The archive team wants to preserve the connection between the versions. It has proposed a shared title and a time marker for each excerpt."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "The passages assign functions to the summary and recording. Shared labels and time markers let learners follow both.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What would make the relationship easy to follow?",
+            "choices": [
+              "A shared title and matching time markers",
+              "Separate titles with no references",
+              "Keeping only the summary"
+            ],
+            "answer": 0,
+            "explanation": "Those are the linking methods proposed in the second passage."
+          },
+          "practice": "Write short catalog instructions for two audiences with different language experience."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "C2",
+      "lessons": [
+        {
+          "id": "path-practice-synthesize-a-decision-note",
+          "name": "Synthesize evidence for a decision",
+          "summary": "Write a recommendation with sources, limits, and a follow-up measure.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Antolatzaileek liburu gehiago trukatu direla erregistratu dute oraingoan. Ez dituzte zenbatu ikustera bakarrik etorri direnak.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Boluntario batek dio gela berria aurkitzea errazagoa izan dela, baina bisitari batzuek ezin izan dutela kartela irakurri. Hurrengoan kartel argiagoa erabiltzea proposatu du.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Start with what the count establishes, add the volunteer’s observations separately, then recommend a test. Make clear which decision can be taken before the next event and what would need later evidence.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Bakarrik restricts the group. The volunteer’s attribution uses batek dio, followed by clauses ending in forms with -ela.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which brief supports a decision while respecting both sources?",
+            "choices": [
+              "More books were exchanged. Test clearer signs and count arrivals separately next time.",
+              "Attendance rose because the new room was universally easier to find.",
+              "The exchange failed because nobody could read the sign."
+            ],
+            "answer": 0,
+            "explanation": "A limited test can respond to the feedback. Counting arrivals separately would answer the attendance question."
+          },
+          "practice": "Write a decision note of 100–150 words for organizers. Include two pieces of evidence, one unresolved question, and one test with a success criterion."
+        },
+        {
+          "id": "path-practice-write-for-two-audiences",
+          "name": "Write for two audiences from the same record",
+          "summary": "Adapt register and detail while keeping the findings consistent.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Antolatzaileek liburu gehiago trukatu direla erregistratu dute oraingoan. Ez dituzte zenbatu ikustera bakarrik etorri direnak.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Boluntario batek dio gela berria aurkitzea errazagoa izan dela, baina bisitari batzuek ezin izan dutela kartela irakurri. Hurrengoan kartel argiagoa erabiltzea proposatu du.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Write separately for the event committee and for future visitors. The committee needs the evidence and its limits. Visitors need an action they can take or an expectation they can rely on.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Bakarrik restricts the group. The volunteer’s attribution uses batek dio, followed by clauses ending in forms with -ela.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which point can appear accurately in both versions?",
+            "choices": [
+              "The new sign has already been installed.",
+              "The report proves every visitor found the room.",
+              "The team received a suggestion for a clearer sign."
+            ],
+            "answer": 2,
+            "explanation": "A clearer sign is proposed. Neither passage says it has been installed or confirms every visitor’s experience."
+          },
+          "practice": "Draft a formal committee note and a public message. Compare them line by line to check that every statement about what has happened remains consistent."
+        },
+        {
+          "id": "path-practice-revise-a-misleading-summary",
+          "name": "Revise a misleading summary",
+          "summary": "Edit a short summary that overstates both the numbers and the feedback.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Antolatzaileek liburu gehiago trukatu direla erregistratu dute oraingoan. Ez dituzte zenbatu ikustera bakarrik etorri direnak.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Boluntario batek dio gela berria aurkitzea errazagoa izan dela, baina bisitari batzuek ezin izan dutela kartela irakurri. Hurrengoan kartel argiagoa erabiltzea proposatu du.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Review this draft: “More people came, and everyone found the room easily.” Identify the two changes of scope, then determine which details can be retained in a translation.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Bakarrik restricts the group. The volunteer’s attribution uses batek dio, followed by clauses ending in forms with -ela.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What are the two overstatements?",
+            "choices": [
+              "It gives too much detail about the weather and the start time.",
+              "The draft converts books into people and a volunteer’s observation into a claim about everyone.",
+              "It repeats the exact units and attribution of both sources."
+            ],
+            "answer": 1,
+            "explanation": "Neither passage supplies those broad visitor claims. The counts and the feedback should remain distinct."
+          },
+          "practice": "Rewrite the two claims as an accurate brief. Add a translator’s note explaining exactly which words in your draft make the scope clear."
+        },
+        {
+          "id": "path-practice-mediate-a-review-meeting",
+          "name": "Mediate a review meeting",
+          "summary": "Design questions that let different participants test the same proposal.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Antolatzaileek liburu gehiago trukatu direla erregistratu dute oraingoan. Ez dituzte zenbatu ikustera bakarrik etorri direnak.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Boluntario batek dio gela berria aurkitzea errazagoa izan dela, baina bisitari batzuek ezin izan dutela kartela irakurri. Hurrengoan kartel argiagoa erabiltzea proposatu du.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Give the organizers and the volunteer each one question tied to what they observed. Then add an open question for visitors whose experiences may be missing from both accounts.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Bakarrik restricts the group. The volunteer’s attribution uses batek dio, followed by clauses ending in forms with -ela.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which question would fill an important gap?",
+            "choices": [
+              "Why did everyone prefer the room?",
+              "What made it difficult to find or use the room, even if you did not exchange a book?",
+              "How many signs did all visitors read correctly?"
+            ],
+            "answer": 1,
+            "explanation": "The open question can capture barriers without assuming respondents liked the room or successfully read the sign."
+          },
+          "practice": "Write a meeting agenda with three questions, a neutral opening summary, and one condition for recommending a permanent change."
+        }
+      ]
+    }
+  ],
+  "study": [
+    {
+      "id": "guide-basque-role-first-auxiliaries",
+      "title": "Choose a Basque auxiliary by tracking who did what",
+      "summary": "Use a stable object to see how the subject and auxiliary change together.",
+      "minutes": 6,
+      "lesson": "path-recognize-transitive-auxiliaries",
+      "sections": [
+        [
+          "Underline the object",
+          "Write Liburua irakurtzen dut and Liburua irakurtzen duzu. In both sentences liburua is the book being read. Leave it unchanged while you compare dut for ni and duzu for zu."
+        ],
+        [
+          "Compare an action with a location",
+          "Put Etxean nago beside Liburua irakurtzen dut. Mark who is present in each sentence and which one has something being acted on. Store the whole phrase along with its auxiliary so you remember the construction."
+        ],
+        [
+          "Practice changing the doer",
+          "Say the book sentence with a student as the subject and then with several students. Use the course’s ikasleak … du and ikasleek … dute models. Check both the noun ending and the verb."
+        ]
+      ]
+    },
+    {
+      "id": "guide-basque-guide-to-giving-a-useful-reply",
+      "title": "Write a useful reply in Basque (Euskara Batua)",
+      "summary": "Practice answering a request while preserving its timing and practical details.",
+      "minutes": 5,
+      "lesson": "path-practice-ask-about-a-late-arrival",
+      "sections": [
+        [
+          "Read the visitor’s message",
+          "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?",
+          "Hamaiketan joan naiteke, baina nire laguna geroago iritsiko da. Utz ditzakegu gure liburuak mahaian trukearen ondoren?"
+        ],
+        [
+          "Split the message into two jobs",
+          "Circle what the visitor has already told you about the two arrivals. Underline the question about leaving books. Read it as a request for permission. Plan a reply that directly answers it."
+        ],
+        [
+          "Change how you address the reader",
+          "Write an affirmative response to a friend and a polite refusal from the front desk. Give a brief reason and an alternative in the refusal. Keep the timing consistent in both answers."
+        ],
+        [
+          "Check with a new reader",
+          "Remove the original message and give someone just your reply. Ask them what action they should take. If their answer is uncertain, revise the instruction or the time reference."
+        ]
+      ]
+    },
+    {
+      "id": "guide-basque-guide-to-verb-retrieval",
+      "title": "Retrieve verb forms in Basque (Euskara Batua)",
+      "summary": "Learn a contrast from the trainer, then use both forms in short sentences.",
+      "minutes": 5,
+      "lesson": "path-practice-contrast-two-verb-forms",
+      "sections": [
+        [
+          "Start with a single verb",
+          "Filter the trainer to “izan (be).” Begin with “Ni (present),” then switch to “Zu (present).” Read the full prompt each time. Say who or what the form represents before answering."
+        ],
+        [
+          "Put the forms side by side",
+          "Use “naiz” for “izan (be)” in the first prompt and “zara” for “izan (be)” in the second. Underline the part that changes. If the main verb stays the same, identify the subject, marker, or auxiliary that supplies the difference."
+        ],
+        [
+          "Try the contrast in context",
+          "Write two short sentences that make the contrast useful. Ask someone to read one English gloss and try to say or write the course-language version from memory. Check it against the trainer before switching verbs."
+        ]
+      ]
+    },
+    {
+      "id": "guide-basque-guide-to-summarizing-evidence",
+      "title": "Summarize two sources in Basque (Euskara Batua)",
+      "summary": "Write a short summary that keeps a count, an observation, and an open question distinct.",
+      "minutes": 5,
+      "lesson": "path-practice-synthesize-a-decision-note",
+      "sections": [
+        [
+          "What the organizers recorded",
+          "The organizers recorded more books exchanged this time. They did not count the people who came just to look.",
+          "Antolatzaileek liburu gehiago trukatu direla erregistratu dute oraingoan. Ez dituzte zenbatu ikustera bakarrik etorri direnak."
+        ],
+        [
+          "What the volunteer observed",
+          "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time.",
+          "Boluntario batek dio gela berria aurkitzea errazagoa izan dela, baina bisitari batzuek ezin izan dutela kartela irakurri. Hurrengoan kartel argiagoa erabiltzea proposatu du."
+        ],
+        [
+          "Name the thing being counted",
+          "Write the unit of the first account and identify the group that was omitted. In a second column record the volunteer’s observations and suggestion. Mark which details can be attributed to one source only."
+        ],
+        [
+          "Write for someone deciding what to do",
+          "Draft two sentences that report the findings and one that recommends a reversible test. Keep the suggestion for a clearer sign distinct from what has already happened. Give one question for people who were left out of the records."
+        ]
+      ]
+    }
+  ],
+  "trainer": {
+    "language": "eu",
+    "subjectLabels": {
+      "1": ""
+    },
+    "formLabels": {
+      "first": "Ni (present)",
+      "second": "Zu (present)"
+    },
+    "characters": [
+      "ñ"
+    ],
+    "verbs": [
+      {
+        "infinitive": "izan (be)",
+        "conjugations": {
+          "first": {
+            "1": "naiz"
+          },
+          "second": {
+            "1": "zara"
+          }
+        }
+      },
+      {
+        "infinitive": "egon (be somewhere)",
+        "conjugations": {
+          "first": {
+            "1": "nago"
+          },
+          "second": {
+            "1": "zaude"
+          }
+        }
+      },
+      {
+        "infinitive": "joan (go)",
+        "conjugations": {
+          "first": {
+            "1": "noa"
+          },
+          "second": {
+            "1": "zoaz"
+          }
+        }
+      },
+      {
+        "infinitive": "etorri (come)",
+        "conjugations": {
+          "first": {
+            "1": "nator"
+          },
+          "second": {
+            "1": "zatoz"
+          }
+        }
+      },
+      {
+        "infinitive": "ibili (move about)",
+        "conjugations": {
+          "first": {
+            "1": "nabil"
+          },
+          "second": {
+            "1": "zabiltza"
+          }
+        }
+      },
+      {
+        "infinitive": "irakurri (read)",
+        "conjugations": {
+          "first": {
+            "1": "irakurtzen dut"
+          },
+          "second": {
+            "1": "irakurtzen duzu"
+          }
+        }
+      },
+      {
+        "infinitive": "idatzi (write)",
+        "conjugations": {
+          "first": {
+            "1": "idazten dut"
+          },
+          "second": {
+            "1": "idazten duzu"
+          }
+        }
+      },
+      {
+        "infinitive": "jan (eat)",
+        "conjugations": {
+          "first": {
+            "1": "jaten dut"
+          },
+          "second": {
+            "1": "jaten duzu"
+          }
+        }
+      }
+    ],
+    "description": "Practice standard ni (I) and zu (you singular) forms. Include the auxiliary on the phrases with a singular direct object."
+  }
+}

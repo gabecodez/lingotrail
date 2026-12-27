@@ -1,0 +1,1522 @@
+{
+  "units": [
+    {
+      "title": "Foundations",
+      "level": "A1",
+      "lessons": [
+        {
+          "id": "path-introductions",
+          "name": "Greet someone and give your name",
+          "summary": "Read a short exchange with familiar and polite alternatives.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Ola is a general greeting. Chámome introduces a name. Como te chamas? is the familiar form of the same question.",
+              "examples": [
+                [
+                  "Ola, chámome Xoana.",
+                  "Hi, my name is Xoana."
+                ],
+                [
+                  "Como te chamas?",
+                  "What’s your name?"
+                ],
+                [
+                  "Moito gusto.",
+                  "Pleased to meet you."
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which phrase asks for a name?",
+            "choices": [
+              "Moito gusto.",
+              "Como te chamas?",
+              "Chámome Xoana."
+            ],
+            "answer": 1,
+            "explanation": "Como te chamas? asks what the listener is called."
+          },
+          "practice": "Greet a classmate, introduce yourself, and ask their name."
+        },
+        {
+          "id": "path-articles-and-contracting",
+          "name": "Read ao, no, and da",
+          "summary": "Recognize a preposition and article in one word.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Common combinations include a + o → ao, en + o → no, and de + a → da. Read the whole phrase to tell movement, location, and origin apart.",
+              "examples": [
+                [
+                  "Vou ao mercado.",
+                  "I’m going to the market."
+                ],
+                [
+                  "Estou no mercado.",
+                  "I’m at the market."
+                ],
+                [
+                  "Veño da casa.",
+                  "I’m coming from home."
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which sentence gives a present location?",
+            "choices": [
+              "Vou ao mercado.",
+              "Estou no mercado.",
+              "Veño da casa."
+            ],
+            "answer": 1,
+            "explanation": "No combines en and o. The whole phrase gives the location."
+          },
+          "practice": "Describe your destination, current location, and starting point."
+        },
+        {
+          "id": "path-falar-e-falamos",
+          "name": "Use present forms of falar",
+          "summary": "Change the ending to switch from I to we.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Falo and falamos are two present forms of falar. The -o and -amos endings often let speakers omit the subject pronoun when it is clear.",
+              "examples": [
+                [
+                  "Falo galego.",
+                  "I speak Galician."
+                ],
+                [
+                  "Falamos todos os días.",
+                  "We speak every day."
+                ],
+                [
+                  "Tamén escribimos en galego.",
+                  "We also write in Galician."
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which line means “we speak every day”?",
+            "choices": [
+              "Falo galego.",
+              "Falamos todos os días.",
+              "Tamén escribimos en galego."
+            ],
+            "answer": 1,
+            "explanation": "Falamos is the we form of falar."
+          },
+          "practice": "Make an I and a we sentence with ler."
+        },
+        {
+          "id": "path-past-and-future-time",
+          "name": "Contrast onte and mañá",
+          "summary": "Put a finished event and a later plan in separate sentences.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Onte means yesterday and mañá means tomorrow. Use a past form for a completed event, and vou plus an infinitive for an upcoming plan.",
+              "examples": [
+                [
+                  "Onte fun á feira.",
+                  "Yesterday I went to the fair."
+                ],
+                [
+                  "Mañá vou comprar pan.",
+                  "Tomorrow I’m going to buy bread."
+                ],
+                [
+                  "Hoxe estou na casa.",
+                  "Today I’m at home."
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which line describes a later plan?",
+            "choices": [
+              "Onte fun á feira.",
+              "Hoxe estou na casa.",
+              "Mañá vou comprar pan."
+            ],
+            "answer": 2,
+            "explanation": "Mañá and vou comprar place it in the future."
+          },
+          "practice": "Write your own yesterday and tomorrow sentences."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "A1",
+      "lessons": [
+        {
+          "id": "path-practice-pack-three-everyday-items",
+          "name": "Recognize everyday items",
+          "summary": "Match common words to objects you could carry or use today.",
+          "sections": [
+            {
+              "title": "Vocabulary in this task",
+              "text": "Say each word while picturing its object. Look for accent marks or script features that let you recognize the word again. When there are alternatives, pick one for speaking practice.",
+              "examples": [
+                [
+                  "libro",
+                  "book"
+                ],
+                [
+                  "pan",
+                  "bread"
+                ],
+                [
+                  "auga",
+                  "water"
+                ],
+                [
+                  "comida",
+                  "food"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which entry names bread?",
+            "choices": [
+              "libro",
+              "auga",
+              "comida",
+              "pan"
+            ],
+            "answer": 3,
+            "explanation": "In this set, pan corresponds to “bread.”"
+          },
+          "practice": "List three items for a study break, then recall each word from the English name. Use the dictionary to check its spelling."
+        }
+      ]
+    },
+    {
+      "title": "Elementary",
+      "level": "A2",
+      "lessons": [
+        {
+          "id": "path-read-a-feira-notice",
+          "name": "Read a market notice",
+          "summary": "Find the date and a change of venue.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "A feira celébrase o sábado pola mañá. Esta semana os postos estarán na praza cuberta por mor da chuvia.",
+                  "The market takes place on Saturday morning. This week the stalls will be in the covered square because of the rain."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Pola mañá specifies the time of day. Por mor de gives the reason for a change.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What is changing this week?",
+            "choices": [
+              "The stalls’ location",
+              "The day of the week",
+              "The price of everything"
+            ],
+            "answer": 0,
+            "explanation": "Na praza cuberta gives the new location."
+          },
+          "practice": "Text a friend the day, time, and new location."
+        },
+        {
+          "id": "path-order-at-a-cafe",
+          "name": "Order something in a café",
+          "summary": "Recognize a polite order and a question about the bill.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Quería un café con leite e unha torrada. Pode traer tamén un vaso de auga? Ao rematar pediremos a conta.",
+                  "I’d like a coffee with milk and some toast. Can you also bring a glass of water? When we finish, we’ll ask for the bill."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Quería softens the order. Ao rematar tells when the speaker will ask for the bill.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which extra item does the customer request?",
+            "choices": [
+              "A glass of water",
+              "A second toast order",
+              "A cup of tea"
+            ],
+            "answer": 0,
+            "explanation": "Un vaso de auga means a glass of water."
+          },
+          "practice": "Replace all three items and write the server’s reply."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "A2",
+      "lessons": [
+        {
+          "id": "path-practice-look-up-a-venue",
+          "name": "Find the right place on a notice",
+          "summary": "Tell public buildings apart and choose the right term for a destination.",
+          "sections": [
+            {
+              "title": "Vocabulary in this task",
+              "text": "Compare the meanings before you turn the nouns into destination phrases. If a form changes in a sentence, write that form next to the dictionary form.",
+              "examples": [
+                [
+                  "biblioteca",
+                  "library"
+                ],
+                [
+                  "escola",
+                  "school"
+                ],
+                [
+                  "mercado",
+                  "market"
+                ],
+                [
+                  "casa",
+                  "house"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which entry is the right destination for borrowing a book?",
+            "choices": [
+              "escola",
+              "biblioteca",
+              "mercado",
+              "casa"
+            ],
+            "answer": 1,
+            "explanation": "In this set, biblioteca corresponds to “library.”"
+          },
+          "practice": "Make two short notices for the same event in different places. Give a place and time in each. Then give a friend only one notice and ask them to identify the destination."
+        },
+        {
+          "id": "path-practice-read-a-changed-venue",
+          "name": "Find the time and the new venue",
+          "summary": "Read a short notice and locate its time, place, and the reason for a closure.",
+          "sections": [
+            {
+              "title": "Event notice",
+              "text": "",
+              "examples": [
+                [
+                  "O intercambio de libros terá lugar ás once na biblioteca. O punto de encontro ao aire libre está pechado por mor da chuvia.",
+                  "The book exchange will take place at eleven at the library. The outdoor meeting place is closed because of the rain."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Copy the time and the destination from the first sentence. Use the second sentence to identify the place to avoid and the reason it is unavailable.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Ás and na each combine a preposition and an article. Por mor da chuvia gives the reason for the closure.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Where and when should a visitor arrive?",
+            "choices": [
+              "Outside at eleven",
+              "At the library in the evening",
+              "At the library at eleven"
+            ],
+            "answer": 2,
+            "explanation": "The first sentence gives eleven at the library. The second sentence rules out the outdoor meeting spot."
+          },
+          "practice": "Write a one-line reminder. Then move the event to the afternoon and change its location. Keep the two versions as separate messages."
+        },
+        {
+          "id": "path-practice-ask-about-a-late-arrival",
+          "name": "Ask a practical follow-up question",
+          "summary": "Pick out a yes/no request in a short message about plans.",
+          "sections": [
+            {
+              "title": "Visitor message",
+              "text": "",
+              "examples": [
+                [
+                  "Podo chegar ás once, pero o meu amigo chegará máis tarde. Podemos deixar os nosos libros no mostrador despois do intercambio?",
+                  "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Find the two arrival times before you read the request. Read the question separately and find the action the writer wants permission to take.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What permission does the writer ask for?",
+            "choices": [
+              "To move the event outside",
+              "To delay the start until the friend arrives",
+              "To leave books at the desk after the exchange"
+            ],
+            "answer": 2,
+            "explanation": "The writer’s friend will arrive later, and the question asks what can happen to their books after the event."
+          },
+          "practice": "Keep the opening sentence. Ask whether your friend can pick up a book at the desk instead. Give one affirmative reply and one polite refusal."
+        }
+      ]
+    },
+    {
+      "title": "Intermediate",
+      "level": "B1",
+      "lessons": [
+        {
+          "id": "path-retell-a-change-at-the-port",
+          "name": "Retell a changed trip",
+          "summary": "Describe a plan, its interruption, and the decision that follows.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Iamos coller o barco, mais avisáronnos de que a saída se atrasaba. Mentres agardabamos no porto, decidimos visitar o mercado.",
+                  "We were going to catch the boat, but we were told that the departure was delayed. While we waited at the port, we decided to visit the market."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Iamos sets the original plan. Mentres gives a background action. Decidimos states the decision made during that time.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Where did the travelers decide to go?",
+            "choices": [
+              "The market",
+              "An airport",
+              "A different boat immediately"
+            ],
+            "answer": 0,
+            "explanation": "Visitar o mercado is the decision."
+          },
+          "practice": "Retell the story using a different interruption and destination."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "B1",
+      "lessons": [
+        {
+          "id": "path-practice-retell-a-changed-plan",
+          "name": "Retell a change of plans",
+          "summary": "Connect a reason, a new arrangement, and a visitor’s next step.",
+          "sections": [
+            {
+              "title": "Event notice",
+              "text": "",
+              "examples": [
+                [
+                  "O intercambio de libros terá lugar ás once na biblioteca. O punto de encontro ao aire libre está pechado por mor da chuvia.",
+                  "The book exchange will take place at eleven at the library. The outdoor meeting place is closed because of the rain."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Visitor message",
+              "text": "",
+              "examples": [
+                [
+                  "Podo chegar ás once, pero o meu amigo chegará máis tarde. Podemos deixar os nosos libros no mostrador despois do intercambio?",
+                  "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Arrange the facts in order. Start with the outdoor spot becoming unavailable, move to the library arrangement, then add what the visitor needs to find out.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Ás and na each combine a preposition and an article. Por mor da chuvia gives the reason for the closure.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which sequence preserves the two sources?",
+            "choices": [
+              "The drop-off is rejected, causing the site to move outside.",
+              "The friend arrives first and decides to close the library.",
+              "Rain closes the outdoor spot, the exchange is at the library, and a visitor asks about a late drop-off."
+            ],
+            "answer": 2,
+            "explanation": "The notice explains the venue and the visitor adds a practical question. Neither announces an answer to that question."
+          },
+          "practice": "Retell the change in three sentences, keeping the reason and the unresolved question. Then add a fourth sentence describing what you would do next."
+        },
+        {
+          "id": "path-practice-answer-with-an-alternative",
+          "name": "Offer an alternative in a reply",
+          "summary": "Write a practical response that acknowledges a difficulty and gives a next step.",
+          "sections": [
+            {
+              "title": "Visitor message",
+              "text": "",
+              "examples": [
+                [
+                  "Podo chegar ás once, pero o meu amigo chegará máis tarde. Podemos deixar os nosos libros no mostrador despois do intercambio?",
+                  "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Separate what you can confirm from what you need to propose. As a writing exercise, assume the desk closes after the exchange and a volunteer can meet the friend at the door.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Given the exercise assumptions, which reply is most helpful?",
+            "choices": [
+              "Yes, the desk is open all day.",
+              "The desk will be closed, so ask the friend to meet a volunteer at the door.",
+              "Thanks for letting us know."
+            ],
+            "answer": 1,
+            "explanation": "This reply answers the request, explains the limit, and offers the available alternative."
+          },
+          "practice": "Write the reply in the course language. Then make a second version in which the visitor is allowed to leave the books but needs to label them."
+        },
+        {
+          "id": "path-practice-recount-results-with-a-limit",
+          "name": "Report what happened and name the limit",
+          "summary": "Use a contrast to distinguish a recorded result from a missing observation.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Os organizadores rexistraron máis libros intercambiados desta vez. Non contaron as persoas que só viñeron mirar.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Underline the result in the first sentence and the exclusion in the second. Write two connected clauses that give both facts.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Só before viñeron mirar narrows the group. The negative non contaron explicitly excludes the group from the count.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which contrast is supported?",
+            "choices": [
+              "More books were exchanged, but people who only looked were omitted from the count.",
+              "Fewer books were exchanged, but visits increased.",
+              "More people arrived, so more books were counted."
+            ],
+            "answer": 0,
+            "explanation": "The unit of the recorded result is books. This source also names a group missing from the record."
+          },
+          "practice": "Tell a friend what the organizers found. Use “but” or another natural contrast marker to name the excluded group."
+        },
+        {
+          "id": "path-practice-contrast-two-verb-forms",
+          "name": "Compare two verb prompts",
+          "summary": "Choose a form or sentence pattern from the speaker and situation in the prompt.",
+          "sections": [
+            {
+              "title": "Compare the prompt and the answer",
+              "text": "Read each prompt with its label. Say what changed between the first two answers. It may be a person, time, aspect, or the kind of sentence the prompt asks for.",
+              "examples": [
+                [
+                  "falo",
+                  "falar — Eu (present)"
+                ],
+                [
+                  "falei",
+                  "falar — Eu (preterite)"
+                ],
+                [
+                  "como",
+                  "comer — Eu (present)"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which answer matches “falar — Eu (preterite)”?",
+            "choices": [
+              "falei",
+              "falo",
+              "como"
+            ],
+            "answer": 0,
+            "explanation": "“falar — Eu (preterite)” calls for falei."
+          },
+          "practice": "Use the verb trainer to repeat both prompts. Then pick a new verb and write two sentences that make the reason for the change clear."
+        }
+      ]
+    },
+    {
+      "title": "Upper intermediate",
+      "level": "B2",
+      "lessons": [
+        {
+          "id": "path-weigh-a-local-path-proposal",
+          "name": "Weigh proposals for a walking path",
+          "summary": "Compare a shorter route with accessibility and upkeep.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "A ruta pola beira do río é máis curta. Porén, se non se arranxa o chan, seguirá sendo difícil para quen usa unha cadeira de rodas. Poderiamos mellorar primeiro o tramo máis transitado.",
+                  "The route along the river is shorter. However, if the surface is not fixed, it will remain difficult for wheelchair users. We could first improve the busiest stretch."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Porén introduces a counterpoint. Se makes the problem conditional. Primeiro offers a way to prioritize the work.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What proposal does the text make?",
+            "choices": [
+              "Repair the busiest stretch first.",
+              "Close every route.",
+              "Build a route without checking access."
+            ],
+            "answer": 0,
+            "explanation": "O tramo máis transitado names the priority."
+          },
+          "practice": "Add a criterion for deciding whether to expand the work after the first repairs."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "B2",
+      "lessons": [
+        {
+          "id": "path-practice-compare-sign-and-location",
+          "name": "Balance a good location with clearer signs",
+          "summary": "Acknowledge what improved and recommend a proportionate change.",
+          "sections": [
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Unha voluntaria di que a sala nova era máis fácil de atopar, pero que algunhas persoas non puideron ler o cartel. Propón un cartel máis claro para a próxima vez.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Separate convenience of the room from readability of the sign. State a recommendation that addresses the observed problem while preserving any benefit.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Só before viñeron mirar narrows the group. The negative non contaron explicitly excludes the group from the count.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which recommendation addresses both points?",
+            "choices": [
+              "Keep the easier-to-find room and test a clearer sign.",
+              "Move the exchange outdoors immediately.",
+              "Keep the sign exactly as it is."
+            ],
+            "answer": 0,
+            "explanation": "The room and the sign are separate parts of the visitor experience. Changing the sign can address the problem without giving up the room’s advantage."
+          },
+          "practice": "Make your recommendation in three sentences. Acknowledge the current sign’s purpose and explain what you would test."
+        },
+        {
+          "id": "path-practice-argue-for-a-better-count",
+          "name": "Argue for a better count",
+          "summary": "Propose a measurement that answers a different question from the original count.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Os organizadores rexistraron máis libros intercambiados desta vez. Non contaron as persoas que só viñeron mirar.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Unha voluntaria di que a sala nova era máis fácil de atopar, pero que algunhas persoas non puideron ler o cartel. Propón un cartel máis claro para a próxima vez.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "List two outcomes that the organizers might care about. The record counts exchanges, while the feedback suggests a reason some visitors may have had trouble navigating.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Só before viñeron mirar narrows the group. The negative non contaron explicitly excludes the group from the count.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which measurement would add information about who visited?",
+            "choices": [
+              "Count each book twice.",
+              "Ask staff to estimate the number of signs.",
+              "Count arrivals separately from book exchanges."
+            ],
+            "answer": 2,
+            "explanation": "A separate arrival count would cover people who came without exchanging a book."
+          },
+          "practice": "Write a short proposal for separate arrival and exchange counts. Include an objection about effort and a way to keep the task manageable."
+        },
+        {
+          "id": "path-practice-anticipate-a-counterargument",
+          "name": "Anticipate a counterargument",
+          "summary": "Answer an objection without overstating the evidence.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Os organizadores rexistraron máis libros intercambiados desta vez. Non contaron as persoas que só viñeron mirar.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Unha voluntaria di que a sala nova era máis fácil de atopar, pero que algunhas persoas non puideron ler o cartel. Propón un cartel máis claro para a próxima vez.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Imagine someone says a clearer sign is unnecessary because the exchange count rose. Test whether that evidence actually addresses readability.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Só before viñeron mirar narrows the group. The negative non contaron explicitly excludes the group from the count.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which reply deals with the objection?",
+            "choices": [
+              "The count proves fewer people could read the sign.",
+              "The exchange count increased, but it does not measure whether visitors could read the sign.",
+              "The count proves the room must be abandoned."
+            ],
+            "answer": 1,
+            "explanation": "Rising exchanges and difficulty reading the sign can coexist. The count measures a different outcome."
+          },
+          "practice": "Write a polite concession followed by a reason to run a small sign test. Say what result would make you change your mind."
+        },
+        {
+          "id": "path-practice-draft-an-accessible-notice",
+          "name": "Draft a notice readers can act on",
+          "summary": "Revise a public message in response to a report of confusion.",
+          "sections": [
+            {
+              "title": "Event notice",
+              "text": "",
+              "examples": [
+                [
+                  "O intercambio de libros terá lugar ás once na biblioteca. O punto de encontro ao aire libre está pechado por mor da chuvia.",
+                  "The book exchange will take place at eleven at the library. The outdoor meeting place is closed because of the rain."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Unha voluntaria di que a sala nova era máis fácil de atopar, pero que algunhas persoas non puideron ler o cartel. Propón un cartel máis claro para a próxima vez.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Identify the details a newcomer must see first. Use the volunteer’s feedback to decide how to display those details, without inventing directions.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Ás and na each combine a preposition and an article. Por mor da chuvia gives the reason for the closure.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which information belongs at the start of the revised notice?",
+            "choices": [
+              "A comparison of event totals",
+              "The event, eleven o’clock, and the library",
+              "An explanation of the volunteer’s role"
+            ],
+            "answer": 1,
+            "explanation": "A newcomer first needs to know what is happening and where and when to go."
+          },
+          "practice": "Write a sign with a short heading and two lines. Then read it aloud as an announcement for someone who cannot see the sign."
+        }
+      ]
+    },
+    {
+      "title": "Advanced",
+      "level": "C1",
+      "lessons": [
+        {
+          "id": "path-separate-a-name-from-its-origin",
+          "name": "Check evidence for a place-name story",
+          "summary": "Separate a documented spelling from a proposed origin.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "O nome aparece nun documento do século XIX. Con todo, esa mención non abonda para afirmar que proceda do antigo forno comunal, aínda que esa explicación se repita na vila.",
+                  "The name appears in a nineteenth-century document. However, that mention is insufficient to claim that it comes from the former communal oven, even though the explanation is repeated in the town."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Con todo limits the interpretation. Aínda que acknowledges the existence of an oral explanation without certifying it.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What does the document establish?",
+            "choices": [
+              "The name was recorded in the nineteenth century.",
+              "The name definitely came from an oven.",
+              "The oven’s exact date of construction."
+            ],
+            "answer": 0,
+            "explanation": "The document attests the name, while its origin remains open."
+          },
+          "practice": "Write a catalog entry with a separate sentence for the possible origin."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "C1",
+      "lessons": [
+        {
+          "id": "path-practice-preserve-attribution",
+          "name": "Keep claims attached to their sources",
+          "summary": "Distinguish information in a record from a person’s observation.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Os organizadores rexistraron máis libros intercambiados desta vez. Non contaron as persoas que só viñeron mirar.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Unha voluntaria di que a sala nova era máis fácil de atopar, pero que algunhas persoas non puideron ler o cartel. Propón un cartel máis claro para a próxima vez.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Trace each claim to the organizers or the volunteer. Identify where the language formally introduces reported speech or uses a phrase equivalent to “according to.”",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Só before viñeron mirar narrows the group. The negative non contaron explicitly excludes the group from the count.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which claim is attributed to the volunteer?",
+            "choices": [
+              "More books were exchanged.",
+              "Some visitors could not read the sign.",
+              "Visitors who only looked were omitted from the count."
+            ],
+            "answer": 1,
+            "explanation": "The second source gives the volunteer’s observations. The organizers provide the count and its limit."
+          },
+          "practice": "Write a two-sentence briefing with a distinct attribution for each source. Then rewrite it as an email without changing who said what."
+        },
+        {
+          "id": "path-practice-detect-an-inference-gap",
+          "name": "Detect a gap between evidence and a claim",
+          "summary": "Identify the evidence required to say whether more people attended.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Os organizadores rexistraron máis libros intercambiados desta vez. Non contaron as persoas que só viñeron mirar.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Unha voluntaria di que a sala nova era máis fácil de atopar, pero que algunhas persoas non puideron ler o cartel. Propón un cartel máis claro para a próxima vez.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Separate the unit being counted from the population being discussed. Decide whether both the count and the testimony answer the question of overall attendance.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Só before viñeron mirar narrows the group. The negative non contaron explicitly excludes the group from the count.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What can the sources establish about overall attendance?",
+            "choices": [
+              "They give no complete attendance count.",
+              "They show that every visitor exchanged a book.",
+              "They prove that fewer people came than before."
+            ],
+            "answer": 0,
+            "explanation": "The count covers exchanged books, and the volunteer reports a problem with the sign. Neither gives total attendance."
+          },
+          "practice": "Draft a brief note that gives a supported result, an uncertain finding, and the evidence you would need to resolve it."
+        },
+        {
+          "id": "path-practice-edit-an-overstated-headline",
+          "name": "Edit an overstated headline",
+          "summary": "Make a headline accurate without burying the main result.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Os organizadores rexistraron máis libros intercambiados desta vez. Non contaron as persoas que só viñeron mirar.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Test the headline “Record visitor turnout at the library” against the report. Look for the comparative phrase and the category it describes.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Só before viñeron mirar narrows the group. The negative non contaron explicitly excludes the group from the count.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which rewrite keeps the reported comparison?",
+            "choices": [
+              "All library visitors took part",
+              "No attendance changes this time",
+              "More books exchanged at the library event"
+            ],
+            "answer": 2,
+            "explanation": "The original comparison is between numbers of exchanged books. The headline can state that clearly without claiming a turnout record."
+          },
+          "practice": "Write an accurate headline and a one-sentence caption that identifies the count’s limitation. Then make a version suitable for the organizers’ newsletter."
+        },
+        {
+          "id": "path-practice-translate-scope-with-care",
+          "name": "Translate who is included and excluded",
+          "summary": "Preserve a quantifier and a restriction in a careful paraphrase.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Os organizadores rexistraron máis libros intercambiados desta vez. Non contaron as persoas que só viñeron mirar.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Unha voluntaria di que a sala nova era máis fácil de atopar, pero que algunhas persoas non puideron ler o cartel. Propón un cartel máis claro para a próxima vez.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Find the parts corresponding to “some visitors” and “only came to look.” Compare their effects before and after you change phrasing.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Só before viñeron mirar narrows the group. The negative non contaron explicitly excludes the group from the count.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which change would materially alter the first account?",
+            "choices": [
+              "Using a close synonym for “recorded.”",
+              "Naming the organizers in the first sentence.",
+              "Replacing “people who only came to look” with “everyone who looked.”"
+            ],
+            "answer": 2,
+            "explanation": "People may both look and exchange books. The word “only” limits the excluded group to people who came just to look."
+          },
+          "practice": "Write two paraphrases, one in the course language and one in English. Mark which words preserve the quantifier and the excluded group in each."
+        }
+      ]
+    },
+    {
+      "title": "Proficiency",
+      "level": "C2",
+      "lessons": [
+        {
+          "id": "path-synthesize-a-community-map",
+          "name": "Edit a community map from two accounts",
+          "summary": "Give residents a usable map and preserve historical evidence.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Nos rexistros municipais, as dúas fontes da aldea aparecen co mesmo nome. As entrevistas, pola contra, recollen dúas denominacións distintas usadas polas persoas que viven preto delas.",
+                  "In municipal records, the village’s two fountains appear under the same name. The interviews, by contrast, record two different names used by people who live near them."
+                ],
+                [
+                  "A asociación propón incluír as variantes locais no mapa, sempre que se poidan relacionar cos rexistros e cos puntos exactos. Un nome sen localización comprobada quedaría como dato por verificar.",
+                  "The association proposes putting the local variants on the map, provided they can be linked to the records and exact locations. A name without a verified location would remain an item to check."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "The municipal record has one label, while residents distinguish two places. Preserve that information without claiming an unverified mapping.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which approach preserves the evidence?",
+            "choices": [
+              "Link confirmed variants to their locations and flag the uncertain ones.",
+              "Assign every variant to a fountain by guesswork.",
+              "Remove the interview names entirely."
+            ],
+            "answer": 0,
+            "explanation": "The proposal allows locally meaningful detail when its location is verified."
+          },
+          "practice": "Draft one map label and one archival note for a name whose site is still uncertain."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "C2",
+      "lessons": [
+        {
+          "id": "path-practice-synthesize-a-decision-note",
+          "name": "Synthesize evidence for a decision",
+          "summary": "Write a recommendation with sources, limits, and a follow-up measure.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Os organizadores rexistraron máis libros intercambiados desta vez. Non contaron as persoas que só viñeron mirar.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Unha voluntaria di que a sala nova era máis fácil de atopar, pero que algunhas persoas non puideron ler o cartel. Propón un cartel máis claro para a próxima vez.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Start with what the count establishes, add the volunteer’s observations separately, then recommend a test. Make clear which decision can be taken before the next event and what would need later evidence.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Só before viñeron mirar narrows the group. The negative non contaron explicitly excludes the group from the count.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which brief supports a decision while respecting both sources?",
+            "choices": [
+              "Attendance rose because the new room was universally easier to find.",
+              "The exchange failed because nobody could read the sign.",
+              "More books were exchanged. Test clearer signs and count arrivals separately next time."
+            ],
+            "answer": 2,
+            "explanation": "A limited test can respond to the feedback. Counting arrivals separately would answer the attendance question."
+          },
+          "practice": "Write a decision note of 100–150 words for organizers. Include two pieces of evidence, one unresolved question, and one test with a success criterion."
+        },
+        {
+          "id": "path-practice-write-for-two-audiences",
+          "name": "Write for two audiences from the same record",
+          "summary": "Adapt register and detail while keeping the findings consistent.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Os organizadores rexistraron máis libros intercambiados desta vez. Non contaron as persoas que só viñeron mirar.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Unha voluntaria di que a sala nova era máis fácil de atopar, pero que algunhas persoas non puideron ler o cartel. Propón un cartel máis claro para a próxima vez.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Write separately for the event committee and for future visitors. The committee needs the evidence and its limits. Visitors need an action they can take or an expectation they can rely on.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Só before viñeron mirar narrows the group. The negative non contaron explicitly excludes the group from the count.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which point can appear accurately in both versions?",
+            "choices": [
+              "The new sign has already been installed.",
+              "The team received a suggestion for a clearer sign.",
+              "The report proves every visitor found the room."
+            ],
+            "answer": 1,
+            "explanation": "A clearer sign is proposed. Neither passage says it has been installed or confirms every visitor’s experience."
+          },
+          "practice": "Draft a formal committee note and a public message. Compare them line by line to check that every statement about what has happened remains consistent."
+        },
+        {
+          "id": "path-practice-revise-a-misleading-summary",
+          "name": "Revise a misleading summary",
+          "summary": "Edit a short summary that overstates both the numbers and the feedback.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Os organizadores rexistraron máis libros intercambiados desta vez. Non contaron as persoas que só viñeron mirar.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Unha voluntaria di que a sala nova era máis fácil de atopar, pero que algunhas persoas non puideron ler o cartel. Propón un cartel máis claro para a próxima vez.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Review this draft: “More people came, and everyone found the room easily.” Identify the two changes of scope, then determine which details can be retained in a translation.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Só before viñeron mirar narrows the group. The negative non contaron explicitly excludes the group from the count.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What are the two overstatements?",
+            "choices": [
+              "The draft converts books into people and a volunteer’s observation into a claim about everyone.",
+              "It gives too much detail about the weather and the start time.",
+              "It repeats the exact units and attribution of both sources."
+            ],
+            "answer": 0,
+            "explanation": "Neither passage supplies those broad visitor claims. The counts and the feedback should remain distinct."
+          },
+          "practice": "Rewrite the two claims as an accurate brief. Add a translator’s note explaining exactly which words in your draft make the scope clear."
+        },
+        {
+          "id": "path-practice-mediate-a-review-meeting",
+          "name": "Mediate a review meeting",
+          "summary": "Design questions that let different participants test the same proposal.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Os organizadores rexistraron máis libros intercambiados desta vez. Non contaron as persoas que só viñeron mirar.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Unha voluntaria di que a sala nova era máis fácil de atopar, pero que algunhas persoas non puideron ler o cartel. Propón un cartel máis claro para a próxima vez.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Give the organizers and the volunteer each one question tied to what they observed. Then add an open question for visitors whose experiences may be missing from both accounts.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Só before viñeron mirar narrows the group. The negative non contaron explicitly excludes the group from the count.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which question would fill an important gap?",
+            "choices": [
+              "What made it difficult to find or use the room, even if you did not exchange a book?",
+              "Why did everyone prefer the room?",
+              "How many signs did all visitors read correctly?"
+            ],
+            "answer": 0,
+            "explanation": "The open question can capture barriers without assuming respondents liked the room or successfully read the sign."
+          },
+          "practice": "Write a meeting agenda with three questions, a neutral opening summary, and one condition for recommending a permanent change."
+        }
+      ]
+    }
+  ],
+  "study": [
+    {
+      "id": "guide-galician-contract-prepositions",
+      "title": "Practice Galician prepositions as whole phrases",
+      "summary": "Make a three-stop route using contractions for destination, location, and origin.",
+      "minutes": 5,
+      "lesson": "path-articles-and-contracting",
+      "sections": [
+        [
+          "Record a phrase for each job",
+          "Write ao mercado for a destination, no mercado for a current location, and do mercado for an origin. On the other side of the card, write a + o, en + o, and de + o as the pieces that combine."
+        ],
+        [
+          "Change the noun",
+          "Use a feira instead of o mercado and try á feira, na feira, and da feira. Say a complete sentence using each form. Make sure the verb and the preposition agree with whether you are going, staying, or returning."
+        ],
+        [
+          "Trace the route from memory",
+          "Draw three places and ask where someone is, where they came from, and where they are headed. Give a different answer for each question. Then read a lesson notice and circle the contractions you find."
+        ]
+      ]
+    },
+    {
+      "id": "guide-regional-market-words-in-context",
+      "title": "Compare market words without flattening local meanings",
+      "summary": "Use context to tell a market, a fair, and a recurring street market apart.",
+      "minutes": 6,
+      "lesson": "path-read-a-feira-notice",
+      "sections": [
+        [
+          "Anchor a broad meaning",
+          "Look up market and compare mercado, mercat, and merkatu. Read the course examples for the setting and purpose. These terms can refer to more than one kind of market outside the examples."
+        ],
+        [
+          "Give the specific words their own line",
+          "Read the Galician feira notice alongside a Mexican example with tianguis. Record when the event takes place and what vendors sell. Those details help you decide where the English words market and fair fit."
+        ],
+        [
+          "Write a visitor’s message",
+          "Explain where to go, at what time, and what kind of event to expect. Leave the local word in the message where it helps someone recognize a sign."
+        ]
+      ]
+    },
+    {
+      "id": "guide-galician-guide-to-verb-retrieval",
+      "title": "Retrieve verb forms in Galician",
+      "summary": "Learn a contrast from the trainer, then use both forms in short sentences.",
+      "minutes": 5,
+      "lesson": "path-practice-contrast-two-verb-forms",
+      "sections": [
+        [
+          "Start with a single verb",
+          "Filter the trainer to “falar.” Begin with “Eu (present),” then switch to “Eu (preterite).” Read the full prompt each time. Say who or what the form represents before answering."
+        ],
+        [
+          "Put the forms side by side",
+          "Use “falo” for “falar” in the first prompt and “falei” for “falar” in the second. Underline the part that changes. If the main verb stays the same, identify the subject, marker, or auxiliary that supplies the difference."
+        ],
+        [
+          "Try the contrast in context",
+          "Write two short sentences that make the contrast useful. Ask someone to read one English gloss and try to say or write the course-language version from memory. Check it against the trainer before switching verbs."
+        ]
+      ]
+    },
+    {
+      "id": "guide-galician-guide-to-summarizing-evidence",
+      "title": "Summarize two sources in Galician",
+      "summary": "Write a short summary that keeps a count, an observation, and an open question distinct.",
+      "minutes": 5,
+      "lesson": "path-practice-synthesize-a-decision-note",
+      "sections": [
+        [
+          "What the organizers recorded",
+          "The organizers recorded more books exchanged this time. They did not count the people who came just to look.",
+          "Os organizadores rexistraron máis libros intercambiados desta vez. Non contaron as persoas que só viñeron mirar."
+        ],
+        [
+          "What the volunteer observed",
+          "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time.",
+          "Unha voluntaria di que a sala nova era máis fácil de atopar, pero que algunhas persoas non puideron ler o cartel. Propón un cartel máis claro para a próxima vez."
+        ],
+        [
+          "Name the thing being counted",
+          "Write the unit of the first account and identify the group that was omitted. In a second column record the volunteer’s observations and suggestion. Mark which details can be attributed to one source only."
+        ],
+        [
+          "Write for someone deciding what to do",
+          "Draft two sentences that report the findings and one that recommends a reversible test. Keep the suggestion for a clearer sign distinct from what has already happened. Give one question for people who were left out of the records."
+        ]
+      ]
+    }
+  ],
+  "trainer": {
+    "language": "gl",
+    "subjectLabels": {
+      "1": ""
+    },
+    "formLabels": {
+      "present": "Eu (present)",
+      "past": "Eu (preterite)"
+    },
+    "characters": [
+      "á",
+      "é",
+      "í",
+      "ó",
+      "ú",
+      "ü",
+      "ñ"
+    ],
+    "verbs": [
+      {
+        "infinitive": "falar",
+        "conjugations": {
+          "present": {
+            "1": "falo"
+          },
+          "past": {
+            "1": "falei"
+          }
+        }
+      },
+      {
+        "infinitive": "comer",
+        "conjugations": {
+          "present": {
+            "1": "como"
+          },
+          "past": {
+            "1": "comín"
+          }
+        }
+      },
+      {
+        "infinitive": "vivir",
+        "conjugations": {
+          "present": {
+            "1": "vivo"
+          },
+          "past": {
+            "1": "vivín"
+          }
+        }
+      },
+      {
+        "infinitive": "ler",
+        "conjugations": {
+          "present": {
+            "1": "leo"
+          },
+          "past": {
+            "1": "lin"
+          }
+        }
+      },
+      {
+        "infinitive": "escribir",
+        "conjugations": {
+          "present": {
+            "1": "escribo"
+          },
+          "past": {
+            "1": "escribín"
+          }
+        }
+      },
+      {
+        "infinitive": "ir",
+        "conjugations": {
+          "present": {
+            "1": "vou"
+          },
+          "past": {
+            "1": "fun"
+          }
+        }
+      },
+      {
+        "infinitive": "vir",
+        "conjugations": {
+          "present": {
+            "1": "veño"
+          },
+          "past": {
+            "1": "vin"
+          }
+        }
+      },
+      {
+        "infinitive": "facer",
+        "conjugations": {
+          "present": {
+            "1": "fago"
+          },
+          "past": {
+            "1": "fixen"
+          }
+        }
+      }
+    ],
+    "description": "Practice first-person singular present and simple completed past. Write the verb without eu."
+  }
+}

@@ -1,20 +1,21 @@
 # Using LingoTrail
 
-Open [LingoTrail](https://lingotrail.net/) and choose Spanish or French from the language menu. In **Settings**, you can change your display name, set a daily XP goal, and mute the answer and completion sounds.
+Open [LingoTrail](https://lingotrail.net/) and use the language button to search 48 courses by English or native name. Courses you have started appear first. In **Settings**, change your display name, daily XP goal or sound preference.
 
 ## Lessons and practice
 
-1. Open **Learn** and select **Start lesson**. New lessons usually start with a phrase preview. Tap a speaker to hear the pronunciation.
-2. Answer four questions. Select **Check** to see feedback, then **Continue** to advance. On listening questions, **Show phrase** reveals the text.
-3. Get at least three answers right to pass and unlock the next lesson. Finish each unit’s checkpoint to open the next unit.
-4. Open **Practice** to revisit lessons. Suggested review prioritizes lessons with more missed answers.
+1. Choose **Learn** and select a level from A1 to C2. Each level starts unlocked. The level labels organize practice by difficulty. Completing a level does not certify proficiency.
+2. Open the first lesson and read its notes and examples. Tap a speaker to listen. You can also preview later lessons in the expanded path.
+3. Select **Start exercises** and answer four questions. Press **Check** for feedback and **Continue** to move on. On listening exercises, **Show phrase** reveals the text.
+4. Get at least three answers right to unlock the next lesson in the same level. First passes earn 15 XP. Successful repeats and reviews earn 10 XP. Some lessons end with a writing prompt. Copy any work you want to keep before leaving the page.
+5. Use **Practice** for a quick review or a specific topic. **Train verbs** lets you choose a verb and form for up to ten prompts. Type the answer or use the character buttons. **Show answer** puts the prompt in the retry pile. Verb rounds and flashcards are unscored practice and do not change XP.
 
-## Stories, grammar, and vocabulary
+## Reading, guides and dictionary
 
-- Open **Stories** to read short passages. Tap a highlighted word or phrase for its meaning and usage note. Use the speaker button for sentence audio and reveal the English translation as needed. Select **Mark as read** when you finish.
-- Open **Grammar** for worked examples. Answer the questions at the end of a guide to mark it complete.
-- Open **Vocabulary** to search the current course and save words using the bookmark buttons. Switch to **Saved** to review your bookmarks.
-- Open **Progress** for daily XP, streaks, and recent activity. Lesson completion, stories, grammar, and saved words are tracked separately for each course.
+- **Read** offers audio and English translations for short texts. Tap words for contextual notes in the original illustrated Spanish and French stories. Choose **Mark as read** to save completion.
+- **Guides** includes worked examples, study suggestions and quizzes. Open the related lesson notes when offered. Answer all questions correctly to finish the guide.
+- **Dictionary** searches English, your course language and the optional comparison language. Shared terms show translations when available. **Examples** narrows the results to lesson material. Bookmark words or phrases and review them in **Practice → Saved words**. Flip each card and retry the ones you missed.
+- **Progress** shows daily XP and streaks across courses. **My courses** returns you to the last level you attempted in each course. Lessons, readings, guides and bookmarks are separate for each course.
 
 ## Where progress is saved
 
@@ -26,4 +27,4 @@ Open [LingoTrail](https://lingotrail.net/) and choose Spanish or French from the
 
 Each browser and installation has its own progress. Sign-in and cross-device syncing are unavailable. Use the same browser profile or installation to pick up where you left off.
 
-If pronunciation is silent, check the device volume and install a Spanish or French voice in your operating system’s speech settings. Voice availability varies by device. Listening exercises remain playable with **Show phrase**.
+If pronunciation is silent, check the device volume and install a voice for your course language in your operating system’s speech settings. Voice availability varies by device. Listening exercises remain playable with **Show phrase**.

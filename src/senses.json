@@ -1,0 +1,9304 @@
+[
+  {
+    "id": "hello",
+    "gloss": "hello",
+    "type": "greeting",
+    "definition": "A greeting used when meeting someone or beginning an exchange.",
+    "terms": {
+      "en": [
+        "hello"
+      ],
+      "de": [
+        "hallo"
+      ],
+      "fr": [
+        "bonjour",
+        "salut"
+      ],
+      "es": [
+        "hola"
+      ],
+      "it": [
+        "ciao",
+        "buongiorno"
+      ],
+      "pt-BR": [
+        "olá",
+        "oi"
+      ],
+      "nl": [
+        "hallo"
+      ],
+      "pl": [
+        "dzień dobry",
+        "cześć"
+      ],
+      "sv": [
+        "hej"
+      ],
+      "ja": [
+        "こんにちは"
+      ],
+      "ko": [
+        "안녕하세요"
+      ],
+      "bar": [
+        "servus",
+        "griass di"
+      ],
+      "swg": [
+        "Grüß Gott",
+        "Griaß di"
+      ],
+      "gsw": [
+        "grüezi",
+        "hallo"
+      ],
+      "fr-x-africa": [
+        "bonjour",
+        "salut"
+      ],
+      "zh-Hans": [
+        "你好"
+      ],
+      "vi": [
+        "xin chào"
+      ],
+      "eo": [
+        "saluton"
+      ],
+      "tok": [
+        "toki"
+      ],
+      "ru": [
+        "здравствуйте",
+        "привет"
+      ],
+      "uk": [
+        "вітаю",
+        "привіт"
+      ],
+      "cs": [
+        "dobrý den",
+        "ahoj"
+      ],
+      "es-MX": [
+        "hola"
+      ],
+      "la": [
+        "salvē",
+        "salvēte"
+      ],
+      "pt-PT": [
+        "olá"
+      ],
+      "hi": [
+        "नमस्ते"
+      ],
+      "ur": [
+        "السلام علیکم"
+      ],
+      "ne": [
+        "नमस्ते"
+      ],
+      "hu": [
+        "szia",
+        "jó napot"
+      ],
+      "nb": [
+        "hei"
+      ],
+      "nl-BE": [
+        "hallo",
+        "goeiedag"
+      ],
+      "es-ES": [
+        "hola"
+      ],
+      "da": [
+        "hej"
+      ],
+      "rm": [
+        "allegra"
+      ],
+      "ro": [
+        "bună",
+        "bună ziua"
+      ],
+      "el": [
+        "γεια σου",
+        "γεια σας"
+      ],
+      "sh": [
+        "zdravo",
+        "добар дан",
+        "dobar dan"
+      ],
+      "ar": [
+        "مرحبا",
+        "السلام عليكم"
+      ],
+      "fa": [
+        "سلام"
+      ],
+      "tr": [
+        "merhaba"
+      ],
+      "id": [
+        "halo"
+      ],
+      "fi": [
+        "hei",
+        "moi"
+      ],
+      "is": [
+        "halló",
+        "góðan dag"
+      ],
+      "ca": [
+        "hola"
+      ],
+      "gl": [
+        "ola"
+      ],
+      "eu": [
+        "kaixo"
+      ],
+      "ga": [
+        "dia duit"
+      ],
+      "cy": [
+        "helo",
+        "shwmae",
+        "s’mae"
+      ],
+      "ka": [
+        "გამარჯობა"
+      ]
+    }
+  },
+  {
+    "id": "thank-you",
+    "gloss": "thank you",
+    "type": "expression",
+    "definition": "An expression of gratitude in response to a favor, gift, or kindness.",
+    "terms": {
+      "en": [
+        "thank you"
+      ],
+      "de": [
+        "danke"
+      ],
+      "fr": [
+        "merci"
+      ],
+      "es": [
+        "gracias"
+      ],
+      "it": [
+        "grazie"
+      ],
+      "pt-BR": [
+        "obrigado",
+        "obrigada"
+      ],
+      "nl": [
+        "bedankt",
+        "dank je"
+      ],
+      "pl": [
+        "dziękuję"
+      ],
+      "sv": [
+        "tack"
+      ],
+      "ja": [
+        "ありがとう"
+      ],
+      "ko": [
+        "감사합니다",
+        "고맙습니다"
+      ],
+      "bar": [
+        "dankschee"
+      ],
+      "swg": [
+        "danke"
+      ],
+      "gsw": [
+        "danke",
+        "merci"
+      ],
+      "fr-x-africa": [
+        "merci"
+      ],
+      "zh-Hans": [
+        "谢谢"
+      ],
+      "vi": [
+        "cảm ơn"
+      ],
+      "eo": [
+        "dankon"
+      ],
+      "tok": [
+        "pona tawa sina"
+      ],
+      "ru": [
+        "спасибо"
+      ],
+      "uk": [
+        "дякую"
+      ],
+      "cs": [
+        "děkuji",
+        "děkuju"
+      ],
+      "es-MX": [
+        "gracias"
+      ],
+      "la": [
+        "grātiās agō"
+      ],
+      "pt-PT": [
+        "obrigado",
+        "obrigada"
+      ],
+      "hi": [
+        "धन्यवाद",
+        "शुक्रिया"
+      ],
+      "ur": [
+        "شکریہ"
+      ],
+      "ne": [
+        "धन्यवाद"
+      ],
+      "hu": [
+        "köszönöm"
+      ],
+      "nb": [
+        "takk"
+      ],
+      "nl-BE": [
+        "bedankt",
+        "dank u"
+      ],
+      "es-ES": [
+        "gracias"
+      ],
+      "da": [
+        "tak"
+      ],
+      "rm": [
+        "grazia"
+      ],
+      "ro": [
+        "mulțumesc"
+      ],
+      "el": [
+        "ευχαριστώ"
+      ],
+      "sh": [
+        "hvala",
+        "хвала"
+      ],
+      "ar": [
+        "شكرا"
+      ],
+      "fa": [
+        "ممنون",
+        "متشکرم"
+      ],
+      "tr": [
+        "teşekkür ederim"
+      ],
+      "id": [
+        "terima kasih"
+      ],
+      "fi": [
+        "kiitos"
+      ],
+      "is": [
+        "takk"
+      ],
+      "ca": [
+        "gràcies"
+      ],
+      "gl": [
+        "grazas"
+      ],
+      "eu": [
+        "eskerrik asko"
+      ],
+      "ga": [
+        "go raibh maith agat"
+      ],
+      "cy": [
+        "diolch"
+      ],
+      "ka": [
+        "მადლობა"
+      ]
+    }
+  },
+  {
+    "id": "yes",
+    "gloss": "yes",
+    "type": "response",
+    "definition": "An affirmative response to a question or offer.",
+    "terms": {
+      "en": [
+        "yes"
+      ],
+      "de": [
+        "ja"
+      ],
+      "fr": [
+        "oui"
+      ],
+      "es": [
+        "sí"
+      ],
+      "it": [
+        "sì"
+      ],
+      "pt-BR": [
+        "sim"
+      ],
+      "nl": [
+        "ja"
+      ],
+      "pl": [
+        "tak"
+      ],
+      "sv": [
+        "ja"
+      ],
+      "ja": [
+        "はい"
+      ],
+      "ko": [
+        "네",
+        "예"
+      ],
+      "bar": [
+        "ja"
+      ],
+      "swg": [
+        "ja"
+      ],
+      "gsw": [
+        "ja"
+      ],
+      "fr-x-africa": [
+        "oui"
+      ],
+      "zh-Hans": [
+        "是的",
+        "对"
+      ],
+      "vi": [
+        "vâng",
+        "dạ"
+      ],
+      "eo": [
+        "jes"
+      ],
+      "ru": [
+        "да"
+      ],
+      "uk": [
+        "так"
+      ],
+      "cs": [
+        "ano"
+      ],
+      "es-MX": [
+        "sí"
+      ],
+      "pt-PT": [
+        "sim"
+      ],
+      "hi": [
+        "हाँ"
+      ],
+      "ur": [
+        "ہاں"
+      ],
+      "ne": [
+        "हो"
+      ],
+      "hu": [
+        "igen"
+      ],
+      "nb": [
+        "ja"
+      ],
+      "nl-BE": [
+        "ja"
+      ],
+      "es-ES": [
+        "sí"
+      ],
+      "da": [
+        "ja"
+      ],
+      "rm": [
+        "gea"
+      ],
+      "ro": [
+        "da"
+      ],
+      "el": [
+        "ναι"
+      ],
+      "sh": [
+        "da",
+        "да"
+      ],
+      "ar": [
+        "نعم"
+      ],
+      "fa": [
+        "بله"
+      ],
+      "tr": [
+        "evet"
+      ],
+      "id": [
+        "ya"
+      ],
+      "fi": [
+        "kyllä"
+      ],
+      "is": [
+        "já"
+      ],
+      "ca": [
+        "sí"
+      ],
+      "gl": [
+        "si"
+      ],
+      "eu": [
+        "bai"
+      ],
+      "cy": [
+        "ie"
+      ],
+      "ka": [
+        "დიახ",
+        "კი"
+      ]
+    }
+  },
+  {
+    "id": "no",
+    "gloss": "no",
+    "type": "response",
+    "definition": "A negative response to a question or offer.",
+    "terms": {
+      "en": [
+        "no"
+      ],
+      "de": [
+        "nein"
+      ],
+      "fr": [
+        "non"
+      ],
+      "es": [
+        "no"
+      ],
+      "it": [
+        "no"
+      ],
+      "pt-BR": [
+        "não"
+      ],
+      "nl": [
+        "nee"
+      ],
+      "pl": [
+        "nie"
+      ],
+      "sv": [
+        "nej"
+      ],
+      "ja": [
+        "いいえ"
+      ],
+      "ko": [
+        "아니요"
+      ],
+      "bar": [
+        "naa"
+      ],
+      "swg": [
+        "noi"
+      ],
+      "gsw": [
+        "nei"
+      ],
+      "fr-x-africa": [
+        "non"
+      ],
+      "zh-Hans": [
+        "不",
+        "不是"
+      ],
+      "vi": [
+        "không"
+      ],
+      "eo": [
+        "ne"
+      ],
+      "tok": [
+        "ala"
+      ],
+      "ru": [
+        "нет"
+      ],
+      "uk": [
+        "ні"
+      ],
+      "cs": [
+        "ne"
+      ],
+      "es-MX": [
+        "no"
+      ],
+      "pt-PT": [
+        "não"
+      ],
+      "hi": [
+        "नहीं"
+      ],
+      "ur": [
+        "نہیں"
+      ],
+      "ne": [
+        "होइन"
+      ],
+      "hu": [
+        "nem"
+      ],
+      "nb": [
+        "nei"
+      ],
+      "nl-BE": [
+        "nee"
+      ],
+      "es-ES": [
+        "no"
+      ],
+      "da": [
+        "nej"
+      ],
+      "rm": [
+        "na"
+      ],
+      "ro": [
+        "nu"
+      ],
+      "el": [
+        "όχι"
+      ],
+      "sh": [
+        "ne",
+        "не"
+      ],
+      "ar": [
+        "لا"
+      ],
+      "fa": [
+        "نه"
+      ],
+      "tr": [
+        "hayır"
+      ],
+      "id": [
+        "tidak"
+      ],
+      "fi": [
+        "ei"
+      ],
+      "is": [
+        "nei"
+      ],
+      "ca": [
+        "no"
+      ],
+      "gl": [
+        "non"
+      ],
+      "eu": [
+        "ez"
+      ],
+      "cy": [
+        "nage"
+      ],
+      "ka": [
+        "არა"
+      ]
+    }
+  },
+  {
+    "id": "today",
+    "gloss": "today",
+    "type": "time",
+    "definition": "On the day when the speaker is speaking.",
+    "terms": {
+      "en": [
+        "today"
+      ],
+      "de": [
+        "heute"
+      ],
+      "fr": [
+        "aujourd’hui"
+      ],
+      "es": [
+        "hoy"
+      ],
+      "it": [
+        "oggi"
+      ],
+      "pt-BR": [
+        "hoje"
+      ],
+      "nl": [
+        "vandaag"
+      ],
+      "pl": [
+        "dzisiaj",
+        "dziś"
+      ],
+      "sv": [
+        "i dag",
+        "idag"
+      ],
+      "ja": [
+        "今日",
+        "きょう"
+      ],
+      "ko": [
+        "오늘"
+      ],
+      "bar": [
+        "heid"
+      ],
+      "swg": [
+        "heit"
+      ],
+      "gsw": [
+        "hüt"
+      ],
+      "fr-x-africa": [
+        "aujourd’hui"
+      ],
+      "zh-Hans": [
+        "今天"
+      ],
+      "vi": [
+        "hôm nay"
+      ],
+      "eo": [
+        "hodiaŭ"
+      ],
+      "tok": [
+        "tenpo suno ni"
+      ],
+      "ru": [
+        "сегодня"
+      ],
+      "uk": [
+        "сьогодні"
+      ],
+      "cs": [
+        "dnes"
+      ],
+      "es-MX": [
+        "hoy"
+      ],
+      "la": [
+        "hodiē"
+      ],
+      "pt-PT": [
+        "hoje"
+      ],
+      "hi": [
+        "आज"
+      ],
+      "ur": [
+        "آج"
+      ],
+      "ne": [
+        "आज"
+      ],
+      "hu": [
+        "ma"
+      ],
+      "nb": [
+        "i dag"
+      ],
+      "nl-BE": [
+        "vandaag"
+      ],
+      "es-ES": [
+        "hoy"
+      ],
+      "da": [
+        "i dag"
+      ],
+      "rm": [
+        "oz"
+      ],
+      "ro": [
+        "astăzi",
+        "azi"
+      ],
+      "el": [
+        "σήμερα"
+      ],
+      "sh": [
+        "danas",
+        "данас"
+      ],
+      "ar": [
+        "اليوم"
+      ],
+      "fa": [
+        "امروز"
+      ],
+      "tr": [
+        "bugün"
+      ],
+      "id": [
+        "hari ini"
+      ],
+      "fi": [
+        "tänään"
+      ],
+      "is": [
+        "í dag"
+      ],
+      "ca": [
+        "avui"
+      ],
+      "gl": [
+        "hoxe"
+      ],
+      "eu": [
+        "gaur"
+      ],
+      "ga": [
+        "inniu"
+      ],
+      "cy": [
+        "heddiw"
+      ],
+      "ka": [
+        "დღეს"
+      ]
+    }
+  },
+  {
+    "id": "tomorrow",
+    "gloss": "tomorrow",
+    "type": "time",
+    "definition": "On the day after today.",
+    "terms": {
+      "en": [
+        "tomorrow"
+      ],
+      "de": [
+        "morgen"
+      ],
+      "fr": [
+        "demain"
+      ],
+      "es": [
+        "mañana"
+      ],
+      "it": [
+        "domani"
+      ],
+      "pt-BR": [
+        "amanhã"
+      ],
+      "nl": [
+        "morgen"
+      ],
+      "pl": [
+        "jutro"
+      ],
+      "sv": [
+        "i morgon",
+        "imorgon"
+      ],
+      "ja": [
+        "明日",
+        "あした"
+      ],
+      "ko": [
+        "내일"
+      ],
+      "bar": [
+        "moing"
+      ],
+      "swg": [
+        "morga"
+      ],
+      "gsw": [
+        "morn"
+      ],
+      "fr-x-africa": [
+        "demain"
+      ],
+      "zh-Hans": [
+        "明天"
+      ],
+      "vi": [
+        "ngày mai"
+      ],
+      "eo": [
+        "morgaŭ"
+      ],
+      "tok": [
+        "tenpo suno kama"
+      ],
+      "ru": [
+        "завтра"
+      ],
+      "uk": [
+        "завтра"
+      ],
+      "cs": [
+        "zítra"
+      ],
+      "es-MX": [
+        "mañana"
+      ],
+      "la": [
+        "crās"
+      ],
+      "pt-PT": [
+        "amanhã"
+      ],
+      "hi": [
+        "कल"
+      ],
+      "ur": [
+        "کل"
+      ],
+      "ne": [
+        "भोलि"
+      ],
+      "hu": [
+        "holnap"
+      ],
+      "nb": [
+        "i morgen"
+      ],
+      "nl-BE": [
+        "morgen"
+      ],
+      "es-ES": [
+        "mañana"
+      ],
+      "da": [
+        "i morgen"
+      ],
+      "rm": [
+        "damaun"
+      ],
+      "ro": [
+        "mâine"
+      ],
+      "el": [
+        "αύριο"
+      ],
+      "sh": [
+        "sutra",
+        "сутра"
+      ],
+      "ar": [
+        "غدا"
+      ],
+      "fa": [
+        "فردا"
+      ],
+      "tr": [
+        "yarın"
+      ],
+      "id": [
+        "besok"
+      ],
+      "fi": [
+        "huomenna"
+      ],
+      "is": [
+        "á morgun"
+      ],
+      "ca": [
+        "demà"
+      ],
+      "gl": [
+        "mañá"
+      ],
+      "eu": [
+        "bihar"
+      ],
+      "ga": [
+        "amárach"
+      ],
+      "cy": [
+        "yfory"
+      ],
+      "ka": [
+        "ხვალ"
+      ]
+    }
+  },
+  {
+    "id": "yesterday",
+    "gloss": "yesterday",
+    "type": "time",
+    "definition": "On the day before today.",
+    "terms": {
+      "en": [
+        "yesterday"
+      ],
+      "de": [
+        "gestern"
+      ],
+      "fr": [
+        "hier"
+      ],
+      "es": [
+        "ayer"
+      ],
+      "it": [
+        "ieri"
+      ],
+      "pt-BR": [
+        "ontem"
+      ],
+      "nl": [
+        "gisteren"
+      ],
+      "pl": [
+        "wczoraj"
+      ],
+      "sv": [
+        "i går",
+        "igår"
+      ],
+      "ja": [
+        "昨日",
+        "きのう"
+      ],
+      "ko": [
+        "어제"
+      ],
+      "bar": [
+        "gestan"
+      ],
+      "swg": [
+        "geschtern"
+      ],
+      "gsw": [
+        "geschter"
+      ],
+      "fr-x-africa": [
+        "hier"
+      ],
+      "zh-Hans": [
+        "昨天"
+      ],
+      "vi": [
+        "hôm qua"
+      ],
+      "eo": [
+        "hieraŭ"
+      ],
+      "tok": [
+        "tenpo suno pini"
+      ],
+      "ru": [
+        "вчера"
+      ],
+      "uk": [
+        "вчора",
+        "учора"
+      ],
+      "cs": [
+        "včera"
+      ],
+      "es-MX": [
+        "ayer"
+      ],
+      "la": [
+        "herī"
+      ],
+      "pt-PT": [
+        "ontem"
+      ],
+      "hi": [
+        "कल"
+      ],
+      "ur": [
+        "کل"
+      ],
+      "ne": [
+        "हिजो"
+      ],
+      "hu": [
+        "tegnap"
+      ],
+      "nb": [
+        "i går"
+      ],
+      "nl-BE": [
+        "gisteren"
+      ],
+      "es-ES": [
+        "ayer"
+      ],
+      "da": [
+        "i går"
+      ],
+      "rm": [
+        "ier"
+      ],
+      "ro": [
+        "ieri"
+      ],
+      "el": [
+        "χθες",
+        "χτες"
+      ],
+      "sh": [
+        "jučer",
+        "juče",
+        "јуче"
+      ],
+      "ar": [
+        "أمس"
+      ],
+      "fa": [
+        "دیروز"
+      ],
+      "tr": [
+        "dün"
+      ],
+      "id": [
+        "kemarin"
+      ],
+      "fi": [
+        "eilen"
+      ],
+      "is": [
+        "í gær"
+      ],
+      "ca": [
+        "ahir"
+      ],
+      "gl": [
+        "onte"
+      ],
+      "eu": [
+        "atzo"
+      ],
+      "ga": [
+        "inné"
+      ],
+      "cy": [
+        "ddoe"
+      ],
+      "ka": [
+        "გუშინ"
+      ]
+    }
+  },
+  {
+    "id": "now",
+    "gloss": "now",
+    "type": "time",
+    "definition": "At the present moment or around the time of speaking.",
+    "terms": {
+      "en": [
+        "now"
+      ],
+      "de": [
+        "jetzt"
+      ],
+      "fr": [
+        "maintenant"
+      ],
+      "es": [
+        "ahora"
+      ],
+      "it": [
+        "adesso",
+        "ora"
+      ],
+      "pt-BR": [
+        "agora"
+      ],
+      "nl": [
+        "nu"
+      ],
+      "pl": [
+        "teraz"
+      ],
+      "sv": [
+        "nu"
+      ],
+      "ja": [
+        "今",
+        "いま"
+      ],
+      "ko": [
+        "지금"
+      ],
+      "bar": [
+        "etz"
+      ],
+      "swg": [
+        "jetzt"
+      ],
+      "gsw": [
+        "jetzt"
+      ],
+      "fr-x-africa": [
+        "maintenant"
+      ],
+      "zh-Hans": [
+        "现在"
+      ],
+      "vi": [
+        "bây giờ"
+      ],
+      "eo": [
+        "nun"
+      ],
+      "tok": [
+        "tenpo ni"
+      ],
+      "ru": [
+        "сейчас"
+      ],
+      "uk": [
+        "зараз"
+      ],
+      "cs": [
+        "teď"
+      ],
+      "es-MX": [
+        "ahora"
+      ],
+      "la": [
+        "nunc"
+      ],
+      "pt-PT": [
+        "agora"
+      ],
+      "hi": [
+        "अभी"
+      ],
+      "ur": [
+        "ابھی"
+      ],
+      "ne": [
+        "अहिले"
+      ],
+      "hu": [
+        "most"
+      ],
+      "nb": [
+        "nå"
+      ],
+      "nl-BE": [
+        "nu"
+      ],
+      "es-ES": [
+        "ahora"
+      ],
+      "da": [
+        "nu"
+      ],
+      "rm": [
+        "ussa"
+      ],
+      "ro": [
+        "acum"
+      ],
+      "el": [
+        "τώρα"
+      ],
+      "sh": [
+        "sada",
+        "сада"
+      ],
+      "ar": [
+        "الآن"
+      ],
+      "fa": [
+        "الان",
+        "اکنون"
+      ],
+      "tr": [
+        "şimdi"
+      ],
+      "id": [
+        "sekarang"
+      ],
+      "fi": [
+        "nyt"
+      ],
+      "is": [
+        "núna"
+      ],
+      "ca": [
+        "ara"
+      ],
+      "gl": [
+        "agora"
+      ],
+      "eu": [
+        "orain"
+      ],
+      "ga": [
+        "anois"
+      ],
+      "cy": [
+        "nawr",
+        "rŵan"
+      ],
+      "ka": [
+        "ახლა"
+      ]
+    }
+  },
+  {
+    "id": "where",
+    "gloss": "where",
+    "type": "question word",
+    "definition": "Used to ask about the place or position of someone or something.",
+    "terms": {
+      "en": [
+        "where"
+      ],
+      "de": [
+        "wo"
+      ],
+      "fr": [
+        "où"
+      ],
+      "es": [
+        "dónde"
+      ],
+      "it": [
+        "dove"
+      ],
+      "pt-BR": [
+        "onde"
+      ],
+      "nl": [
+        "waar"
+      ],
+      "pl": [
+        "gdzie"
+      ],
+      "sv": [
+        "var"
+      ],
+      "ja": [
+        "どこ"
+      ],
+      "ko": [
+        "어디"
+      ],
+      "bar": [
+        "wo"
+      ],
+      "swg": [
+        "wo"
+      ],
+      "gsw": [
+        "wo"
+      ],
+      "fr-x-africa": [
+        "où"
+      ],
+      "zh-Hans": [
+        "哪里",
+        "哪儿"
+      ],
+      "vi": [
+        "ở đâu"
+      ],
+      "eo": [
+        "kie"
+      ],
+      "tok": [
+        "lon seme"
+      ],
+      "ru": [
+        "где"
+      ],
+      "uk": [
+        "де"
+      ],
+      "cs": [
+        "kde"
+      ],
+      "es-MX": [
+        "dónde"
+      ],
+      "la": [
+        "ubi"
+      ],
+      "pt-PT": [
+        "onde"
+      ],
+      "hi": [
+        "कहाँ"
+      ],
+      "ur": [
+        "کہاں"
+      ],
+      "ne": [
+        "कहाँ"
+      ],
+      "hu": [
+        "hol"
+      ],
+      "nb": [
+        "hvor"
+      ],
+      "nl-BE": [
+        "waar"
+      ],
+      "es-ES": [
+        "dónde"
+      ],
+      "da": [
+        "hvor"
+      ],
+      "rm": [
+        "nua"
+      ],
+      "ro": [
+        "unde"
+      ],
+      "el": [
+        "πού"
+      ],
+      "sh": [
+        "gdje",
+        "gde",
+        "где"
+      ],
+      "ar": [
+        "أين"
+      ],
+      "fa": [
+        "کجا"
+      ],
+      "tr": [
+        "nerede"
+      ],
+      "id": [
+        "di mana"
+      ],
+      "fi": [
+        "missä"
+      ],
+      "is": [
+        "hvar"
+      ],
+      "ca": [
+        "on"
+      ],
+      "gl": [
+        "onde"
+      ],
+      "eu": [
+        "non"
+      ],
+      "ga": [
+        "cá",
+        "cén áit"
+      ],
+      "cy": [
+        "ble",
+        "lle"
+      ],
+      "ka": [
+        "სად"
+      ]
+    }
+  },
+  {
+    "id": "water",
+    "gloss": "water",
+    "type": "noun",
+    "definition": "The liquid that people drink and that falls as rain.",
+    "terms": {
+      "en": [
+        "water"
+      ],
+      "de": [
+        "Wasser"
+      ],
+      "fr": [
+        "eau"
+      ],
+      "es": [
+        "agua"
+      ],
+      "it": [
+        "acqua"
+      ],
+      "pt-BR": [
+        "água"
+      ],
+      "nl": [
+        "water"
+      ],
+      "pl": [
+        "woda"
+      ],
+      "sv": [
+        "vatten"
+      ],
+      "ja": [
+        "水",
+        "みず"
+      ],
+      "ko": [
+        "물"
+      ],
+      "bar": [
+        "Wassa"
+      ],
+      "swg": [
+        "Wasser"
+      ],
+      "gsw": [
+        "Wasser"
+      ],
+      "fr-x-africa": [
+        "eau"
+      ],
+      "zh-Hans": [
+        "水"
+      ],
+      "vi": [
+        "nước"
+      ],
+      "eo": [
+        "akvo"
+      ],
+      "tok": [
+        "telo"
+      ],
+      "ru": [
+        "вода"
+      ],
+      "uk": [
+        "вода"
+      ],
+      "cs": [
+        "voda"
+      ],
+      "es-MX": [
+        "agua"
+      ],
+      "la": [
+        "aqua"
+      ],
+      "pt-PT": [
+        "água"
+      ],
+      "hi": [
+        "पानी"
+      ],
+      "ur": [
+        "پانی"
+      ],
+      "ne": [
+        "पानी"
+      ],
+      "hu": [
+        "víz"
+      ],
+      "nb": [
+        "vann"
+      ],
+      "nl-BE": [
+        "water"
+      ],
+      "es-ES": [
+        "agua"
+      ],
+      "da": [
+        "vand"
+      ],
+      "rm": [
+        "aua"
+      ],
+      "ro": [
+        "apă"
+      ],
+      "el": [
+        "νερό"
+      ],
+      "sh": [
+        "voda",
+        "вода"
+      ],
+      "ar": [
+        "ماء"
+      ],
+      "fa": [
+        "آب"
+      ],
+      "tr": [
+        "su"
+      ],
+      "id": [
+        "air"
+      ],
+      "fi": [
+        "vesi"
+      ],
+      "is": [
+        "vatn"
+      ],
+      "ca": [
+        "aigua"
+      ],
+      "gl": [
+        "auga"
+      ],
+      "eu": [
+        "ur"
+      ],
+      "ga": [
+        "uisce"
+      ],
+      "cy": [
+        "dŵr"
+      ],
+      "ka": [
+        "წყალი"
+      ]
+    }
+  },
+  {
+    "id": "bread",
+    "gloss": "bread",
+    "type": "noun",
+    "definition": "A food normally made by baking dough prepared from flour and water.",
+    "terms": {
+      "en": [
+        "bread"
+      ],
+      "de": [
+        "Brot"
+      ],
+      "fr": [
+        "pain"
+      ],
+      "es": [
+        "pan"
+      ],
+      "it": [
+        "pane"
+      ],
+      "pt-BR": [
+        "pão"
+      ],
+      "nl": [
+        "brood"
+      ],
+      "pl": [
+        "chleb"
+      ],
+      "sv": [
+        "bröd"
+      ],
+      "ja": [
+        "パン"
+      ],
+      "ko": [
+        "빵"
+      ],
+      "bar": [
+        "Brot"
+      ],
+      "swg": [
+        "Brot"
+      ],
+      "gsw": [
+        "Brot"
+      ],
+      "fr-x-africa": [
+        "pain"
+      ],
+      "zh-Hans": [
+        "面包"
+      ],
+      "vi": [
+        "bánh mì"
+      ],
+      "eo": [
+        "pano"
+      ],
+      "tok": [
+        "pan"
+      ],
+      "ru": [
+        "хлеб"
+      ],
+      "uk": [
+        "хліб"
+      ],
+      "cs": [
+        "chléb",
+        "chleba"
+      ],
+      "es-MX": [
+        "pan"
+      ],
+      "la": [
+        "pānis"
+      ],
+      "pt-PT": [
+        "pão"
+      ],
+      "hi": [
+        "रोटी"
+      ],
+      "ur": [
+        "روٹی"
+      ],
+      "ne": [
+        "रोटी"
+      ],
+      "hu": [
+        "kenyér"
+      ],
+      "nb": [
+        "brød"
+      ],
+      "nl-BE": [
+        "brood"
+      ],
+      "es-ES": [
+        "pan"
+      ],
+      "da": [
+        "brød"
+      ],
+      "rm": [
+        "paun"
+      ],
+      "ro": [
+        "pâine"
+      ],
+      "el": [
+        "ψωμί"
+      ],
+      "sh": [
+        "hljeb",
+        "kruh",
+        "hleb",
+        "хлеб"
+      ],
+      "ar": [
+        "خبز"
+      ],
+      "fa": [
+        "نان"
+      ],
+      "tr": [
+        "ekmek"
+      ],
+      "id": [
+        "roti"
+      ],
+      "fi": [
+        "leipä"
+      ],
+      "is": [
+        "brauð"
+      ],
+      "ca": [
+        "pa"
+      ],
+      "gl": [
+        "pan"
+      ],
+      "eu": [
+        "ogi"
+      ],
+      "ga": [
+        "arán"
+      ],
+      "cy": [
+        "bara"
+      ],
+      "ka": [
+        "პური"
+      ]
+    }
+  },
+  {
+    "id": "tea",
+    "gloss": "tea",
+    "type": "noun",
+    "definition": "A drink made by steeping tea leaves or other plant material in hot water.",
+    "terms": {
+      "en": [
+        "tea"
+      ],
+      "de": [
+        "Tee"
+      ],
+      "fr": [
+        "thé"
+      ],
+      "es": [
+        "té"
+      ],
+      "it": [
+        "tè"
+      ],
+      "pt-BR": [
+        "chá"
+      ],
+      "nl": [
+        "thee"
+      ],
+      "pl": [
+        "herbata"
+      ],
+      "sv": [
+        "te"
+      ],
+      "ja": [
+        "お茶",
+        "おちゃ"
+      ],
+      "ko": [
+        "차"
+      ],
+      "bar": [
+        "Tee"
+      ],
+      "swg": [
+        "Tee"
+      ],
+      "gsw": [
+        "Tee"
+      ],
+      "fr-x-africa": [
+        "thé"
+      ],
+      "zh-Hans": [
+        "茶"
+      ],
+      "vi": [
+        "trà",
+        "chè"
+      ],
+      "eo": [
+        "teo"
+      ],
+      "ru": [
+        "чай"
+      ],
+      "uk": [
+        "чай"
+      ],
+      "cs": [
+        "čaj"
+      ],
+      "es-MX": [
+        "té"
+      ],
+      "pt-PT": [
+        "chá"
+      ],
+      "hi": [
+        "चाय"
+      ],
+      "ur": [
+        "چائے"
+      ],
+      "ne": [
+        "चिया"
+      ],
+      "hu": [
+        "tea"
+      ],
+      "nb": [
+        "te"
+      ],
+      "nl-BE": [
+        "thee"
+      ],
+      "es-ES": [
+        "té"
+      ],
+      "da": [
+        "te"
+      ],
+      "rm": [
+        "té"
+      ],
+      "ro": [
+        "ceai"
+      ],
+      "el": [
+        "τσάι"
+      ],
+      "sh": [
+        "čaj",
+        "чај"
+      ],
+      "ar": [
+        "شاي"
+      ],
+      "fa": [
+        "چای"
+      ],
+      "tr": [
+        "çay"
+      ],
+      "id": [
+        "teh"
+      ],
+      "fi": [
+        "tee"
+      ],
+      "is": [
+        "te"
+      ],
+      "ca": [
+        "te"
+      ],
+      "gl": [
+        "té"
+      ],
+      "eu": [
+        "te"
+      ],
+      "ga": [
+        "tae"
+      ],
+      "cy": [
+        "te"
+      ],
+      "ka": [
+        "ჩაი"
+      ]
+    }
+  },
+  {
+    "id": "book",
+    "gloss": "book",
+    "type": "noun",
+    "definition": "A written or printed work that can be read as a unit.",
+    "terms": {
+      "en": [
+        "book"
+      ],
+      "de": [
+        "Buch"
+      ],
+      "fr": [
+        "livre"
+      ],
+      "es": [
+        "libro"
+      ],
+      "it": [
+        "libro"
+      ],
+      "pt-BR": [
+        "livro"
+      ],
+      "nl": [
+        "boek"
+      ],
+      "pl": [
+        "książka"
+      ],
+      "sv": [
+        "bok"
+      ],
+      "ja": [
+        "本",
+        "ほん"
+      ],
+      "ko": [
+        "책"
+      ],
+      "bar": [
+        "Buach"
+      ],
+      "swg": [
+        "Buach"
+      ],
+      "gsw": [
+        "Buech"
+      ],
+      "fr-x-africa": [
+        "livre"
+      ],
+      "zh-Hans": [
+        "书"
+      ],
+      "vi": [
+        "sách"
+      ],
+      "eo": [
+        "libro"
+      ],
+      "tok": [
+        "lipu"
+      ],
+      "ru": [
+        "книга"
+      ],
+      "uk": [
+        "книжка",
+        "книга"
+      ],
+      "cs": [
+        "kniha"
+      ],
+      "es-MX": [
+        "libro"
+      ],
+      "la": [
+        "liber"
+      ],
+      "pt-PT": [
+        "livro"
+      ],
+      "hi": [
+        "किताब"
+      ],
+      "ur": [
+        "کتاب"
+      ],
+      "ne": [
+        "किताब"
+      ],
+      "hu": [
+        "könyv"
+      ],
+      "nb": [
+        "bok"
+      ],
+      "nl-BE": [
+        "boek"
+      ],
+      "es-ES": [
+        "libro"
+      ],
+      "da": [
+        "bog"
+      ],
+      "rm": [
+        "cudesch"
+      ],
+      "ro": [
+        "carte"
+      ],
+      "el": [
+        "βιβλίο"
+      ],
+      "sh": [
+        "knjiga",
+        "књига"
+      ],
+      "ar": [
+        "كتاب"
+      ],
+      "fa": [
+        "کتاب"
+      ],
+      "tr": [
+        "kitap"
+      ],
+      "id": [
+        "buku"
+      ],
+      "fi": [
+        "kirja"
+      ],
+      "is": [
+        "bók"
+      ],
+      "ca": [
+        "llibre"
+      ],
+      "gl": [
+        "libro"
+      ],
+      "eu": [
+        "liburu"
+      ],
+      "ga": [
+        "leabhar"
+      ],
+      "cy": [
+        "llyfr"
+      ],
+      "ka": [
+        "წიგნი"
+      ]
+    }
+  },
+  {
+    "id": "house",
+    "gloss": "house",
+    "type": "noun",
+    "definition": "A building used as a home.",
+    "terms": {
+      "en": [
+        "house"
+      ],
+      "de": [
+        "Haus"
+      ],
+      "fr": [
+        "maison"
+      ],
+      "es": [
+        "casa"
+      ],
+      "it": [
+        "casa"
+      ],
+      "pt-BR": [
+        "casa"
+      ],
+      "nl": [
+        "huis"
+      ],
+      "pl": [
+        "dom"
+      ],
+      "sv": [
+        "hus"
+      ],
+      "ja": [
+        "家",
+        "いえ"
+      ],
+      "ko": [
+        "집"
+      ],
+      "bar": [
+        "Haus"
+      ],
+      "swg": [
+        "Haus"
+      ],
+      "gsw": [
+        "Huus"
+      ],
+      "fr-x-africa": [
+        "maison"
+      ],
+      "zh-Hans": [
+        "房子"
+      ],
+      "vi": [
+        "nhà"
+      ],
+      "eo": [
+        "domo"
+      ],
+      "tok": [
+        "tomo"
+      ],
+      "ru": [
+        "дом"
+      ],
+      "uk": [
+        "дім",
+        "будинок"
+      ],
+      "cs": [
+        "dům"
+      ],
+      "es-MX": [
+        "casa"
+      ],
+      "la": [
+        "domus"
+      ],
+      "pt-PT": [
+        "casa"
+      ],
+      "hi": [
+        "घर"
+      ],
+      "ur": [
+        "گھر"
+      ],
+      "ne": [
+        "घर"
+      ],
+      "hu": [
+        "ház"
+      ],
+      "nb": [
+        "hus"
+      ],
+      "nl-BE": [
+        "huis"
+      ],
+      "es-ES": [
+        "casa"
+      ],
+      "da": [
+        "hus"
+      ],
+      "rm": [
+        "chasa"
+      ],
+      "ro": [
+        "casă"
+      ],
+      "el": [
+        "σπίτι"
+      ],
+      "sh": [
+        "kuća",
+        "кућа"
+      ],
+      "ar": [
+        "بيت",
+        "منزل"
+      ],
+      "fa": [
+        "خانه"
+      ],
+      "tr": [
+        "ev"
+      ],
+      "id": [
+        "rumah"
+      ],
+      "fi": [
+        "talo"
+      ],
+      "is": [
+        "hús"
+      ],
+      "ca": [
+        "casa"
+      ],
+      "gl": [
+        "casa"
+      ],
+      "eu": [
+        "etxe"
+      ],
+      "ga": [
+        "teach"
+      ],
+      "cy": [
+        "tŷ"
+      ],
+      "ka": [
+        "სახლი"
+      ]
+    }
+  },
+  {
+    "id": "street",
+    "gloss": "street",
+    "type": "noun",
+    "definition": "A public way through a town or neighborhood, often lined with buildings.",
+    "terms": {
+      "en": [
+        "street"
+      ],
+      "de": [
+        "Straße"
+      ],
+      "fr": [
+        "rue"
+      ],
+      "es": [
+        "calle"
+      ],
+      "it": [
+        "strada",
+        "via"
+      ],
+      "pt-BR": [
+        "rua"
+      ],
+      "nl": [
+        "straat"
+      ],
+      "pl": [
+        "ulica"
+      ],
+      "sv": [
+        "gata"
+      ],
+      "ja": [
+        "通り",
+        "とおり"
+      ],
+      "ko": [
+        "거리"
+      ],
+      "bar": [
+        "Straß"
+      ],
+      "swg": [
+        "Straß"
+      ],
+      "gsw": [
+        "Strass"
+      ],
+      "fr-x-africa": [
+        "rue"
+      ],
+      "zh-Hans": [
+        "街道"
+      ],
+      "vi": [
+        "đường",
+        "phố"
+      ],
+      "eo": [
+        "strato"
+      ],
+      "tok": [
+        "nasin"
+      ],
+      "ru": [
+        "улица"
+      ],
+      "uk": [
+        "вулиця"
+      ],
+      "cs": [
+        "ulice"
+      ],
+      "es-MX": [
+        "calle"
+      ],
+      "la": [
+        "via"
+      ],
+      "pt-PT": [
+        "rua"
+      ],
+      "hi": [
+        "सड़क"
+      ],
+      "ur": [
+        "سڑک"
+      ],
+      "ne": [
+        "सडक"
+      ],
+      "hu": [
+        "utca"
+      ],
+      "nb": [
+        "gate"
+      ],
+      "nl-BE": [
+        "straat"
+      ],
+      "es-ES": [
+        "calle"
+      ],
+      "da": [
+        "gade"
+      ],
+      "rm": [
+        "via"
+      ],
+      "ro": [
+        "stradă"
+      ],
+      "el": [
+        "δρόμος"
+      ],
+      "sh": [
+        "ulica",
+        "улица"
+      ],
+      "ar": [
+        "شارع"
+      ],
+      "fa": [
+        "خیابان"
+      ],
+      "tr": [
+        "sokak"
+      ],
+      "id": [
+        "jalan"
+      ],
+      "fi": [
+        "katu"
+      ],
+      "is": [
+        "gata"
+      ],
+      "ca": [
+        "carrer"
+      ],
+      "gl": [
+        "rúa"
+      ],
+      "eu": [
+        "kale"
+      ],
+      "ga": [
+        "sráid"
+      ],
+      "cy": [
+        "stryd"
+      ],
+      "ka": [
+        "ქუჩა"
+      ]
+    }
+  },
+  {
+    "id": "market",
+    "gloss": "market",
+    "type": "noun",
+    "definition": "A place where vendors sell goods to customers.",
+    "terms": {
+      "en": [
+        "market"
+      ],
+      "de": [
+        "Markt"
+      ],
+      "fr": [
+        "marché"
+      ],
+      "es": [
+        "mercado"
+      ],
+      "it": [
+        "mercato"
+      ],
+      "pt-BR": [
+        "mercado"
+      ],
+      "nl": [
+        "markt"
+      ],
+      "pl": [
+        "targ"
+      ],
+      "sv": [
+        "marknad"
+      ],
+      "ja": [
+        "市場",
+        "いちば"
+      ],
+      "ko": [
+        "시장"
+      ],
+      "bar": [
+        "Markt"
+      ],
+      "swg": [
+        "Markt"
+      ],
+      "gsw": [
+        "Märt"
+      ],
+      "fr-x-africa": [
+        "marché"
+      ],
+      "zh-Hans": [
+        "市场"
+      ],
+      "vi": [
+        "chợ"
+      ],
+      "eo": [
+        "merkato"
+      ],
+      "tok": [
+        "esun"
+      ],
+      "ru": [
+        "рынок"
+      ],
+      "uk": [
+        "ринок"
+      ],
+      "cs": [
+        "trh"
+      ],
+      "es-MX": [
+        "mercado"
+      ],
+      "la": [
+        "forum"
+      ],
+      "pt-PT": [
+        "mercado"
+      ],
+      "hi": [
+        "बाज़ार",
+        "बाजार"
+      ],
+      "ur": [
+        "بازار"
+      ],
+      "ne": [
+        "बजार"
+      ],
+      "hu": [
+        "piac"
+      ],
+      "nb": [
+        "marked"
+      ],
+      "nl-BE": [
+        "markt"
+      ],
+      "es-ES": [
+        "mercado"
+      ],
+      "da": [
+        "marked"
+      ],
+      "rm": [
+        "martgà"
+      ],
+      "ro": [
+        "piață"
+      ],
+      "el": [
+        "αγορά"
+      ],
+      "sh": [
+        "tržnica",
+        "pijaca",
+        "пијаца"
+      ],
+      "ar": [
+        "سوق"
+      ],
+      "fa": [
+        "بازار"
+      ],
+      "tr": [
+        "pazar"
+      ],
+      "id": [
+        "pasar"
+      ],
+      "fi": [
+        "tori"
+      ],
+      "is": [
+        "markaður"
+      ],
+      "ca": [
+        "mercat"
+      ],
+      "gl": [
+        "mercado"
+      ],
+      "eu": [
+        "merkatu",
+        "azoka"
+      ],
+      "ga": [
+        "margadh"
+      ],
+      "cy": [
+        "marchnad"
+      ],
+      "ka": [
+        "ბაზარი"
+      ]
+    }
+  },
+  {
+    "id": "station",
+    "gloss": "train station",
+    "type": "noun",
+    "definition": "A place where passengers board or leave trains.",
+    "terms": {
+      "en": [
+        "train station"
+      ],
+      "de": [
+        "Bahnhof"
+      ],
+      "fr": [
+        "gare"
+      ],
+      "es": [
+        "estación de tren"
+      ],
+      "it": [
+        "stazione ferroviaria"
+      ],
+      "pt-BR": [
+        "estação de trem"
+      ],
+      "nl": [
+        "treinstation"
+      ],
+      "pl": [
+        "dworzec kolejowy"
+      ],
+      "sv": [
+        "tågstation"
+      ],
+      "ja": [
+        "駅",
+        "えき"
+      ],
+      "ko": [
+        "기차역"
+      ],
+      "bar": [
+        "Bahnhof"
+      ],
+      "swg": [
+        "Bahnhof"
+      ],
+      "gsw": [
+        "Bahnhof"
+      ],
+      "fr-x-africa": [
+        "gare ferroviaire"
+      ],
+      "zh-Hans": [
+        "火车站"
+      ],
+      "vi": [
+        "ga tàu"
+      ],
+      "eo": [
+        "stacidomo"
+      ],
+      "ru": [
+        "железнодорожная станция",
+        "вокзал"
+      ],
+      "uk": [
+        "залізнична станція",
+        "вокзал"
+      ],
+      "cs": [
+        "nádraží"
+      ],
+      "es-MX": [
+        "estación de tren"
+      ],
+      "pt-PT": [
+        "estação de comboios"
+      ],
+      "hi": [
+        "रेलवे स्टेशन"
+      ],
+      "ur": [
+        "ریلوے اسٹیشن"
+      ],
+      "ne": [
+        "रेलवे स्टेसन"
+      ],
+      "hu": [
+        "vasútállomás"
+      ],
+      "nb": [
+        "togstasjon"
+      ],
+      "nl-BE": [
+        "treinstation"
+      ],
+      "es-ES": [
+        "estación de tren"
+      ],
+      "da": [
+        "togstation"
+      ],
+      "rm": [
+        "staziun"
+      ],
+      "ro": [
+        "gară"
+      ],
+      "el": [
+        "σιδηροδρομικός σταθμός"
+      ],
+      "sh": [
+        "željeznička stanica",
+        "železnička stanica",
+        "железничка станица"
+      ],
+      "ar": [
+        "محطة القطار"
+      ],
+      "fa": [
+        "ایستگاه قطار"
+      ],
+      "tr": [
+        "tren istasyonu"
+      ],
+      "id": [
+        "stasiun kereta"
+      ],
+      "fi": [
+        "rautatieasema"
+      ],
+      "is": [
+        "járnbrautarstöð"
+      ],
+      "ca": [
+        "estació de tren"
+      ],
+      "gl": [
+        "estación de tren"
+      ],
+      "eu": [
+        "tren geltoki"
+      ],
+      "ga": [
+        "stáisiún traenach"
+      ],
+      "cy": [
+        "gorsaf drenau"
+      ],
+      "ka": [
+        "რკინიგზის სადგური"
+      ]
+    }
+  },
+  {
+    "id": "speak",
+    "gloss": "speak",
+    "type": "verb",
+    "definition": "To use your voice to say words or communicate in a language.",
+    "terms": {
+      "en": [
+        "speak"
+      ],
+      "de": [
+        "sprechen"
+      ],
+      "fr": [
+        "parler"
+      ],
+      "es": [
+        "hablar"
+      ],
+      "it": [
+        "parlare"
+      ],
+      "pt-BR": [
+        "falar"
+      ],
+      "nl": [
+        "spreken",
+        "praten"
+      ],
+      "pl": [
+        "mówić"
+      ],
+      "sv": [
+        "tala",
+        "prata"
+      ],
+      "ja": [
+        "話す",
+        "はなす"
+      ],
+      "ko": [
+        "말하다"
+      ],
+      "bar": [
+        "redn"
+      ],
+      "swg": [
+        "schwätza"
+      ],
+      "gsw": [
+        "rede"
+      ],
+      "fr-x-africa": [
+        "parler"
+      ],
+      "zh-Hans": [
+        "说话"
+      ],
+      "vi": [
+        "nói"
+      ],
+      "eo": [
+        "paroli"
+      ],
+      "tok": [
+        "toki"
+      ],
+      "ru": [
+        "говорить"
+      ],
+      "uk": [
+        "говорити"
+      ],
+      "cs": [
+        "mluvit"
+      ],
+      "es-MX": [
+        "hablar",
+        "platicar"
+      ],
+      "la": [
+        "loquī"
+      ],
+      "pt-PT": [
+        "falar"
+      ],
+      "hi": [
+        "बोलना"
+      ],
+      "ur": [
+        "بولنا"
+      ],
+      "ne": [
+        "बोल्नु"
+      ],
+      "hu": [
+        "beszél"
+      ],
+      "nb": [
+        "snakke"
+      ],
+      "nl-BE": [
+        "spreken",
+        "praten"
+      ],
+      "es-ES": [
+        "hablar"
+      ],
+      "da": [
+        "tale",
+        "snakke"
+      ],
+      "rm": [
+        "discurrer"
+      ],
+      "ro": [
+        "a vorbi"
+      ],
+      "el": [
+        "μιλάω",
+        "μιλώ"
+      ],
+      "sh": [
+        "govoriti",
+        "говорити"
+      ],
+      "ar": [
+        "تكلّم"
+      ],
+      "fa": [
+        "حرف زدن"
+      ],
+      "tr": [
+        "konuşmak"
+      ],
+      "id": [
+        "berbicara"
+      ],
+      "fi": [
+        "puhua"
+      ],
+      "is": [
+        "tala"
+      ],
+      "ca": [
+        "parlar"
+      ],
+      "gl": [
+        "falar"
+      ],
+      "eu": [
+        "hitz egin"
+      ],
+      "ga": [
+        "labhair",
+        "labhairt"
+      ],
+      "cy": [
+        "siarad"
+      ],
+      "ka": [
+        "ლაპარაკი"
+      ]
+    }
+  },
+  {
+    "id": "read",
+    "gloss": "read",
+    "type": "verb",
+    "definition": "To look at written language and understand what it says.",
+    "terms": {
+      "en": [
+        "read"
+      ],
+      "de": [
+        "lesen"
+      ],
+      "fr": [
+        "lire"
+      ],
+      "es": [
+        "leer"
+      ],
+      "it": [
+        "leggere"
+      ],
+      "pt-BR": [
+        "ler"
+      ],
+      "nl": [
+        "lezen"
+      ],
+      "pl": [
+        "czytać"
+      ],
+      "sv": [
+        "läsa"
+      ],
+      "ja": [
+        "読む",
+        "よむ"
+      ],
+      "ko": [
+        "읽다"
+      ],
+      "bar": [
+        "lesn"
+      ],
+      "swg": [
+        "lesa"
+      ],
+      "gsw": [
+        "läse"
+      ],
+      "fr-x-africa": [
+        "lire"
+      ],
+      "zh-Hans": [
+        "读"
+      ],
+      "vi": [
+        "đọc"
+      ],
+      "eo": [
+        "legi"
+      ],
+      "tok": [
+        "lukin e lipu"
+      ],
+      "ru": [
+        "читать"
+      ],
+      "uk": [
+        "читати"
+      ],
+      "cs": [
+        "číst"
+      ],
+      "es-MX": [
+        "leer"
+      ],
+      "la": [
+        "legere"
+      ],
+      "pt-PT": [
+        "ler"
+      ],
+      "hi": [
+        "पढ़ना"
+      ],
+      "ur": [
+        "پڑھنا"
+      ],
+      "ne": [
+        "पढ्नु"
+      ],
+      "hu": [
+        "olvas"
+      ],
+      "nb": [
+        "lese"
+      ],
+      "nl-BE": [
+        "lezen"
+      ],
+      "es-ES": [
+        "leer"
+      ],
+      "da": [
+        "læse"
+      ],
+      "rm": [
+        "leger"
+      ],
+      "ro": [
+        "a citi"
+      ],
+      "el": [
+        "διαβάζω"
+      ],
+      "sh": [
+        "čitati",
+        "читати"
+      ],
+      "ar": [
+        "قرأ"
+      ],
+      "fa": [
+        "خواندن"
+      ],
+      "tr": [
+        "okumak"
+      ],
+      "id": [
+        "membaca"
+      ],
+      "fi": [
+        "lukea"
+      ],
+      "is": [
+        "lesa"
+      ],
+      "ca": [
+        "llegir"
+      ],
+      "gl": [
+        "ler"
+      ],
+      "eu": [
+        "irakurri"
+      ],
+      "ga": [
+        "léigh",
+        "léamh"
+      ],
+      "cy": [
+        "darllen"
+      ],
+      "ka": [
+        "კითხვა"
+      ]
+    }
+  },
+  {
+    "id": "write",
+    "gloss": "write",
+    "type": "verb",
+    "definition": "To put words into a written form by hand or using a device.",
+    "terms": {
+      "en": [
+        "write"
+      ],
+      "de": [
+        "schreiben"
+      ],
+      "fr": [
+        "écrire"
+      ],
+      "es": [
+        "escribir"
+      ],
+      "it": [
+        "scrivere"
+      ],
+      "pt-BR": [
+        "escrever"
+      ],
+      "nl": [
+        "schrijven"
+      ],
+      "pl": [
+        "pisać"
+      ],
+      "sv": [
+        "skriva"
+      ],
+      "ja": [
+        "書く",
+        "かく"
+      ],
+      "ko": [
+        "쓰다"
+      ],
+      "bar": [
+        "schreibn"
+      ],
+      "swg": [
+        "schreiba"
+      ],
+      "gsw": [
+        "schriibe"
+      ],
+      "fr-x-africa": [
+        "écrire"
+      ],
+      "zh-Hans": [
+        "写"
+      ],
+      "vi": [
+        "viết"
+      ],
+      "eo": [
+        "skribi"
+      ],
+      "tok": [
+        "sitelen"
+      ],
+      "ru": [
+        "писать"
+      ],
+      "uk": [
+        "писати"
+      ],
+      "cs": [
+        "psát"
+      ],
+      "es-MX": [
+        "escribir"
+      ],
+      "la": [
+        "scrībere"
+      ],
+      "pt-PT": [
+        "escrever"
+      ],
+      "hi": [
+        "लिखना"
+      ],
+      "ur": [
+        "لکھنا"
+      ],
+      "ne": [
+        "लेख्नु"
+      ],
+      "hu": [
+        "ír"
+      ],
+      "nb": [
+        "skrive"
+      ],
+      "nl-BE": [
+        "schrijven"
+      ],
+      "es-ES": [
+        "escribir"
+      ],
+      "da": [
+        "skrive"
+      ],
+      "rm": [
+        "scriver"
+      ],
+      "ro": [
+        "a scrie"
+      ],
+      "el": [
+        "γράφω"
+      ],
+      "sh": [
+        "pisati",
+        "писати"
+      ],
+      "ar": [
+        "كتب"
+      ],
+      "fa": [
+        "نوشتن"
+      ],
+      "tr": [
+        "yazmak"
+      ],
+      "id": [
+        "menulis"
+      ],
+      "fi": [
+        "kirjoittaa"
+      ],
+      "is": [
+        "skrifa"
+      ],
+      "ca": [
+        "escriure"
+      ],
+      "gl": [
+        "escribir"
+      ],
+      "eu": [
+        "idatzi"
+      ],
+      "ga": [
+        "scríobh",
+        "scríobhadh"
+      ],
+      "cy": [
+        "ysgrifennu"
+      ],
+      "ka": [
+        "წერა"
+      ]
+    }
+  },
+  {
+    "id": "eat",
+    "gloss": "eat",
+    "type": "verb",
+    "definition": "To take food into the mouth and swallow it.",
+    "terms": {
+      "en": [
+        "eat"
+      ],
+      "de": [
+        "essen"
+      ],
+      "fr": [
+        "manger"
+      ],
+      "es": [
+        "comer"
+      ],
+      "it": [
+        "mangiare"
+      ],
+      "pt-BR": [
+        "comer"
+      ],
+      "nl": [
+        "eten"
+      ],
+      "pl": [
+        "jeść"
+      ],
+      "sv": [
+        "äta"
+      ],
+      "ja": [
+        "食べる",
+        "たべる"
+      ],
+      "ko": [
+        "먹다"
+      ],
+      "bar": [
+        "essn"
+      ],
+      "swg": [
+        "essa"
+      ],
+      "gsw": [
+        "ässe"
+      ],
+      "fr-x-africa": [
+        "manger"
+      ],
+      "zh-Hans": [
+        "吃"
+      ],
+      "vi": [
+        "ăn"
+      ],
+      "eo": [
+        "manĝi"
+      ],
+      "tok": [
+        "moku"
+      ],
+      "ru": [
+        "есть"
+      ],
+      "uk": [
+        "їсти"
+      ],
+      "cs": [
+        "jíst"
+      ],
+      "es-MX": [
+        "comer"
+      ],
+      "la": [
+        "edere"
+      ],
+      "pt-PT": [
+        "comer"
+      ],
+      "hi": [
+        "खाना"
+      ],
+      "ur": [
+        "کھانا"
+      ],
+      "ne": [
+        "खानु"
+      ],
+      "hu": [
+        "eszik"
+      ],
+      "nb": [
+        "spise"
+      ],
+      "nl-BE": [
+        "eten"
+      ],
+      "es-ES": [
+        "comer"
+      ],
+      "da": [
+        "spise"
+      ],
+      "rm": [
+        "mangiar"
+      ],
+      "ro": [
+        "a mânca"
+      ],
+      "el": [
+        "τρώω"
+      ],
+      "sh": [
+        "jesti",
+        "јести"
+      ],
+      "ar": [
+        "أكل"
+      ],
+      "fa": [
+        "خوردن"
+      ],
+      "tr": [
+        "yemek"
+      ],
+      "id": [
+        "makan"
+      ],
+      "fi": [
+        "syödä"
+      ],
+      "is": [
+        "borða"
+      ],
+      "ca": [
+        "menjar"
+      ],
+      "gl": [
+        "comer"
+      ],
+      "eu": [
+        "jan"
+      ],
+      "ga": [
+        "ith",
+        "ithe"
+      ],
+      "cy": [
+        "bwyta"
+      ],
+      "ka": [
+        "ჭამა"
+      ]
+    }
+  },
+  {
+    "id": "drink",
+    "gloss": "drink",
+    "type": "verb",
+    "definition": "To take liquid into the mouth and swallow it.",
+    "terms": {
+      "en": [
+        "drink"
+      ],
+      "de": [
+        "trinken"
+      ],
+      "fr": [
+        "boire"
+      ],
+      "es": [
+        "beber"
+      ],
+      "it": [
+        "bere"
+      ],
+      "pt-BR": [
+        "beber"
+      ],
+      "nl": [
+        "drinken"
+      ],
+      "pl": [
+        "pić"
+      ],
+      "sv": [
+        "dricka"
+      ],
+      "ja": [
+        "飲む",
+        "のむ"
+      ],
+      "ko": [
+        "마시다"
+      ],
+      "bar": [
+        "trinka"
+      ],
+      "swg": [
+        "trinka"
+      ],
+      "gsw": [
+        "trinke"
+      ],
+      "fr-x-africa": [
+        "boire"
+      ],
+      "zh-Hans": [
+        "喝"
+      ],
+      "vi": [
+        "uống"
+      ],
+      "eo": [
+        "trinki"
+      ],
+      "tok": [
+        "moku e telo"
+      ],
+      "ru": [
+        "пить"
+      ],
+      "uk": [
+        "пити"
+      ],
+      "cs": [
+        "pít"
+      ],
+      "es-MX": [
+        "beber",
+        "tomar"
+      ],
+      "la": [
+        "bibere"
+      ],
+      "pt-PT": [
+        "beber"
+      ],
+      "hi": [
+        "पीना"
+      ],
+      "ur": [
+        "پینا"
+      ],
+      "ne": [
+        "पिउनु"
+      ],
+      "hu": [
+        "iszik"
+      ],
+      "nb": [
+        "drikke"
+      ],
+      "nl-BE": [
+        "drinken"
+      ],
+      "es-ES": [
+        "beber"
+      ],
+      "da": [
+        "drikke"
+      ],
+      "rm": [
+        "baiver"
+      ],
+      "ro": [
+        "a bea"
+      ],
+      "el": [
+        "πίνω"
+      ],
+      "sh": [
+        "piti",
+        "пити"
+      ],
+      "ar": [
+        "شرب"
+      ],
+      "fa": [
+        "نوشیدن"
+      ],
+      "tr": [
+        "içmek"
+      ],
+      "id": [
+        "minum"
+      ],
+      "fi": [
+        "juoda"
+      ],
+      "is": [
+        "drekka"
+      ],
+      "ca": [
+        "beure"
+      ],
+      "gl": [
+        "beber"
+      ],
+      "eu": [
+        "edan"
+      ],
+      "ga": [
+        "ól"
+      ],
+      "cy": [
+        "yfed"
+      ],
+      "ka": [
+        "სმა"
+      ]
+    }
+  },
+  {
+    "id": "go",
+    "gloss": "go",
+    "type": "verb",
+    "definition": "To move or travel from one place to another.",
+    "terms": {
+      "en": [
+        "go"
+      ],
+      "de": [
+        "gehen"
+      ],
+      "fr": [
+        "aller"
+      ],
+      "es": [
+        "ir"
+      ],
+      "it": [
+        "andare"
+      ],
+      "pt-BR": [
+        "ir"
+      ],
+      "nl": [
+        "gaan"
+      ],
+      "pl": [
+        "iść"
+      ],
+      "sv": [
+        "gå"
+      ],
+      "ja": [
+        "行く",
+        "いく"
+      ],
+      "ko": [
+        "가다"
+      ],
+      "bar": [
+        "geh"
+      ],
+      "swg": [
+        "ganga"
+      ],
+      "gsw": [
+        "gaa"
+      ],
+      "fr-x-africa": [
+        "aller"
+      ],
+      "zh-Hans": [
+        "去"
+      ],
+      "vi": [
+        "đi"
+      ],
+      "eo": [
+        "iri"
+      ],
+      "tok": [
+        "tawa"
+      ],
+      "ru": [
+        "идти"
+      ],
+      "uk": [
+        "йти"
+      ],
+      "cs": [
+        "jít"
+      ],
+      "es-MX": [
+        "ir"
+      ],
+      "la": [
+        "īre"
+      ],
+      "pt-PT": [
+        "ir"
+      ],
+      "hi": [
+        "जाना"
+      ],
+      "ur": [
+        "جانا"
+      ],
+      "ne": [
+        "जानु"
+      ],
+      "hu": [
+        "megy"
+      ],
+      "nb": [
+        "gå"
+      ],
+      "nl-BE": [
+        "gaan"
+      ],
+      "es-ES": [
+        "ir"
+      ],
+      "da": [
+        "gå"
+      ],
+      "rm": [
+        "ir"
+      ],
+      "ro": [
+        "a merge"
+      ],
+      "el": [
+        "πηγαίνω"
+      ],
+      "sh": [
+        "ići",
+        "ићи"
+      ],
+      "ar": [
+        "ذهب"
+      ],
+      "fa": [
+        "رفتن"
+      ],
+      "tr": [
+        "gitmek"
+      ],
+      "id": [
+        "pergi"
+      ],
+      "fi": [
+        "mennä"
+      ],
+      "is": [
+        "fara"
+      ],
+      "ca": [
+        "anar"
+      ],
+      "gl": [
+        "ir"
+      ],
+      "eu": [
+        "joan"
+      ],
+      "ga": [
+        "téigh",
+        "dul"
+      ],
+      "cy": [
+        "mynd"
+      ],
+      "ka": [
+        "წასვლა"
+      ]
+    }
+  },
+  {
+    "id": "come",
+    "gloss": "come",
+    "type": "verb",
+    "definition": "To move toward the speaker or another place understood from the exchange.",
+    "terms": {
+      "en": [
+        "come"
+      ],
+      "de": [
+        "kommen"
+      ],
+      "fr": [
+        "venir"
+      ],
+      "es": [
+        "venir"
+      ],
+      "it": [
+        "venire"
+      ],
+      "pt-BR": [
+        "vir"
+      ],
+      "nl": [
+        "komen"
+      ],
+      "pl": [
+        "przychodzić"
+      ],
+      "sv": [
+        "komma"
+      ],
+      "ja": [
+        "来る",
+        "くる"
+      ],
+      "ko": [
+        "오다"
+      ],
+      "bar": [
+        "kemma"
+      ],
+      "swg": [
+        "komma"
+      ],
+      "gsw": [
+        "choo"
+      ],
+      "fr-x-africa": [
+        "venir"
+      ],
+      "zh-Hans": [
+        "来"
+      ],
+      "vi": [
+        "đến"
+      ],
+      "eo": [
+        "veni"
+      ],
+      "tok": [
+        "kama"
+      ],
+      "ru": [
+        "приходить"
+      ],
+      "uk": [
+        "приходити"
+      ],
+      "cs": [
+        "přicházet"
+      ],
+      "es-MX": [
+        "venir"
+      ],
+      "la": [
+        "venīre"
+      ],
+      "pt-PT": [
+        "vir"
+      ],
+      "hi": [
+        "आना"
+      ],
+      "ur": [
+        "آنا"
+      ],
+      "ne": [
+        "आउनु"
+      ],
+      "hu": [
+        "jön"
+      ],
+      "nb": [
+        "komme"
+      ],
+      "nl-BE": [
+        "komen"
+      ],
+      "es-ES": [
+        "venir"
+      ],
+      "da": [
+        "komme"
+      ],
+      "rm": [
+        "vegnir"
+      ],
+      "ro": [
+        "a veni"
+      ],
+      "el": [
+        "έρχομαι"
+      ],
+      "sh": [
+        "doći",
+        "доћи"
+      ],
+      "ar": [
+        "جاء"
+      ],
+      "fa": [
+        "آمدن"
+      ],
+      "tr": [
+        "gelmek"
+      ],
+      "id": [
+        "datang"
+      ],
+      "fi": [
+        "tulla"
+      ],
+      "is": [
+        "koma"
+      ],
+      "ca": [
+        "venir"
+      ],
+      "gl": [
+        "vir"
+      ],
+      "eu": [
+        "etorri"
+      ],
+      "ga": [
+        "tar",
+        "teacht"
+      ],
+      "cy": [
+        "dod"
+      ],
+      "ka": [
+        "მოსვლა"
+      ]
+    }
+  },
+  {
+    "id": "see",
+    "gloss": "see",
+    "type": "verb",
+    "definition": "To notice or recognize something using your eyes.",
+    "terms": {
+      "en": [
+        "see"
+      ],
+      "de": [
+        "sehen"
+      ],
+      "fr": [
+        "voir"
+      ],
+      "es": [
+        "ver"
+      ],
+      "it": [
+        "vedere"
+      ],
+      "pt-BR": [
+        "ver"
+      ],
+      "nl": [
+        "zien"
+      ],
+      "pl": [
+        "widzieć"
+      ],
+      "sv": [
+        "se"
+      ],
+      "ja": [
+        "見る",
+        "みる"
+      ],
+      "ko": [
+        "보다"
+      ],
+      "bar": [
+        "seng"
+      ],
+      "swg": [
+        "seha"
+      ],
+      "gsw": [
+        "gseh"
+      ],
+      "fr-x-africa": [
+        "voir"
+      ],
+      "zh-Hans": [
+        "看见"
+      ],
+      "vi": [
+        "thấy"
+      ],
+      "eo": [
+        "vidi"
+      ],
+      "tok": [
+        "lukin"
+      ],
+      "ru": [
+        "видеть"
+      ],
+      "uk": [
+        "бачити"
+      ],
+      "cs": [
+        "vidět"
+      ],
+      "es-MX": [
+        "ver"
+      ],
+      "la": [
+        "vidēre"
+      ],
+      "pt-PT": [
+        "ver"
+      ],
+      "hi": [
+        "देखना"
+      ],
+      "ur": [
+        "دیکھنا"
+      ],
+      "ne": [
+        "हेर्नु"
+      ],
+      "hu": [
+        "lát"
+      ],
+      "nb": [
+        "se"
+      ],
+      "nl-BE": [
+        "zien"
+      ],
+      "es-ES": [
+        "ver"
+      ],
+      "da": [
+        "se"
+      ],
+      "rm": [
+        "vesair"
+      ],
+      "ro": [
+        "a vedea"
+      ],
+      "el": [
+        "βλέπω"
+      ],
+      "sh": [
+        "vidjeti",
+        "videti",
+        "видети"
+      ],
+      "ar": [
+        "رأى"
+      ],
+      "fa": [
+        "دیدن"
+      ],
+      "tr": [
+        "görmek"
+      ],
+      "id": [
+        "melihat"
+      ],
+      "fi": [
+        "nähdä"
+      ],
+      "is": [
+        "sjá"
+      ],
+      "ca": [
+        "veure"
+      ],
+      "gl": [
+        "ver"
+      ],
+      "eu": [
+        "ikusi"
+      ],
+      "ga": [
+        "feic",
+        "feiceáil"
+      ],
+      "cy": [
+        "gweld"
+      ],
+      "ka": [
+        "დანახვა"
+      ]
+    }
+  },
+  {
+    "id": "learn",
+    "gloss": "learn",
+    "type": "verb",
+    "definition": "To gain knowledge or skill by study, practice, or experience.",
+    "terms": {
+      "en": [
+        "learn"
+      ],
+      "de": [
+        "lernen"
+      ],
+      "fr": [
+        "apprendre"
+      ],
+      "es": [
+        "aprender"
+      ],
+      "it": [
+        "imparare"
+      ],
+      "pt-BR": [
+        "aprender"
+      ],
+      "nl": [
+        "leren"
+      ],
+      "pl": [
+        "uczyć się"
+      ],
+      "sv": [
+        "lära sig"
+      ],
+      "ja": [
+        "学ぶ",
+        "まなぶ"
+      ],
+      "ko": [
+        "배우다"
+      ],
+      "bar": [
+        "lerna"
+      ],
+      "swg": [
+        "lerna"
+      ],
+      "gsw": [
+        "lerne"
+      ],
+      "fr-x-africa": [
+        "apprendre"
+      ],
+      "zh-Hans": [
+        "学习"
+      ],
+      "vi": [
+        "học"
+      ],
+      "eo": [
+        "lerni"
+      ],
+      "tok": [
+        "kama sona"
+      ],
+      "ru": [
+        "учиться"
+      ],
+      "uk": [
+        "вчитися",
+        "учитися"
+      ],
+      "cs": [
+        "učit se"
+      ],
+      "es-MX": [
+        "aprender"
+      ],
+      "la": [
+        "discere"
+      ],
+      "pt-PT": [
+        "aprender"
+      ],
+      "hi": [
+        "सीखना"
+      ],
+      "ur": [
+        "سیکھنا"
+      ],
+      "ne": [
+        "सिक्नु"
+      ],
+      "hu": [
+        "tanul"
+      ],
+      "nb": [
+        "lære"
+      ],
+      "nl-BE": [
+        "leren"
+      ],
+      "es-ES": [
+        "aprender"
+      ],
+      "da": [
+        "lære"
+      ],
+      "rm": [
+        "emprender"
+      ],
+      "ro": [
+        "a învăța"
+      ],
+      "el": [
+        "μαθαίνω"
+      ],
+      "sh": [
+        "učiti",
+        "учити"
+      ],
+      "ar": [
+        "تعلّم"
+      ],
+      "fa": [
+        "یاد گرفتن"
+      ],
+      "tr": [
+        "öğrenmek"
+      ],
+      "id": [
+        "belajar"
+      ],
+      "fi": [
+        "oppia"
+      ],
+      "is": [
+        "læra"
+      ],
+      "ca": [
+        "aprendre"
+      ],
+      "gl": [
+        "aprender"
+      ],
+      "eu": [
+        "ikasi"
+      ],
+      "ga": [
+        "foghlaim"
+      ],
+      "cy": [
+        "dysgu"
+      ],
+      "ka": [
+        "სწავლა"
+      ]
+    }
+  },
+  {
+    "id": "good",
+    "gloss": "good",
+    "type": "adjective",
+    "definition": "Having a desirable quality or being satisfactory for the situation.",
+    "terms": {
+      "en": [
+        "good"
+      ],
+      "de": [
+        "gut"
+      ],
+      "fr": [
+        "bon",
+        "bonne"
+      ],
+      "es": [
+        "bueno",
+        "buena"
+      ],
+      "it": [
+        "buono",
+        "buona"
+      ],
+      "pt-BR": [
+        "bom",
+        "boa"
+      ],
+      "nl": [
+        "goed"
+      ],
+      "pl": [
+        "dobry",
+        "dobra"
+      ],
+      "sv": [
+        "bra",
+        "god"
+      ],
+      "ja": [
+        "良い",
+        "よい",
+        "いい"
+      ],
+      "ko": [
+        "좋다"
+      ],
+      "bar": [
+        "guad"
+      ],
+      "swg": [
+        "guat"
+      ],
+      "gsw": [
+        "guet"
+      ],
+      "fr-x-africa": [
+        "bon",
+        "bonne"
+      ],
+      "zh-Hans": [
+        "好"
+      ],
+      "vi": [
+        "tốt"
+      ],
+      "eo": [
+        "bona"
+      ],
+      "tok": [
+        "pona"
+      ],
+      "ru": [
+        "хороший",
+        "хорошая"
+      ],
+      "uk": [
+        "добрий",
+        "добра"
+      ],
+      "cs": [
+        "dobrý",
+        "dobrá"
+      ],
+      "es-MX": [
+        "bueno",
+        "buena"
+      ],
+      "la": [
+        "bonus",
+        "bona",
+        "bonum"
+      ],
+      "pt-PT": [
+        "bom",
+        "boa"
+      ],
+      "hi": [
+        "अच्छा",
+        "अच्छी"
+      ],
+      "ur": [
+        "اچھا",
+        "اچھی"
+      ],
+      "ne": [
+        "राम्रो"
+      ],
+      "hu": [
+        "jó"
+      ],
+      "nb": [
+        "god",
+        "bra"
+      ],
+      "nl-BE": [
+        "goed"
+      ],
+      "es-ES": [
+        "bueno",
+        "buena"
+      ],
+      "da": [
+        "god"
+      ],
+      "rm": [
+        "bun",
+        "buna"
+      ],
+      "ro": [
+        "bun",
+        "bună"
+      ],
+      "el": [
+        "καλός",
+        "καλή",
+        "καλό"
+      ],
+      "sh": [
+        "dobar",
+        "dobra",
+        "добар"
+      ],
+      "ar": [
+        "جيّد",
+        "جيدة"
+      ],
+      "fa": [
+        "خوب"
+      ],
+      "tr": [
+        "iyi"
+      ],
+      "id": [
+        "baik",
+        "bagus"
+      ],
+      "fi": [
+        "hyvä"
+      ],
+      "is": [
+        "góður",
+        "góð",
+        "gott"
+      ],
+      "ca": [
+        "bo",
+        "bona"
+      ],
+      "gl": [
+        "bo",
+        "boa"
+      ],
+      "eu": [
+        "on"
+      ],
+      "ga": [
+        "maith"
+      ],
+      "cy": [
+        "da"
+      ],
+      "ka": [
+        "კარგი"
+      ]
+    }
+  },
+  {
+    "id": "new",
+    "gloss": "new",
+    "type": "adjective",
+    "definition": "Recently made, acquired, or introduced.",
+    "terms": {
+      "en": [
+        "new"
+      ],
+      "de": [
+        "neu"
+      ],
+      "fr": [
+        "nouveau",
+        "nouvelle",
+        "neuf",
+        "neuve"
+      ],
+      "es": [
+        "nuevo",
+        "nueva"
+      ],
+      "it": [
+        "nuovo",
+        "nuova"
+      ],
+      "pt-BR": [
+        "novo",
+        "nova"
+      ],
+      "nl": [
+        "nieuw"
+      ],
+      "pl": [
+        "nowy",
+        "nowa"
+      ],
+      "sv": [
+        "ny"
+      ],
+      "ja": [
+        "新しい",
+        "あたらしい"
+      ],
+      "ko": [
+        "새롭다"
+      ],
+      "bar": [
+        "nei"
+      ],
+      "swg": [
+        "nei"
+      ],
+      "gsw": [
+        "neu"
+      ],
+      "fr-x-africa": [
+        "nouveau",
+        "nouvelle",
+        "neuf",
+        "neuve"
+      ],
+      "zh-Hans": [
+        "新"
+      ],
+      "vi": [
+        "mới"
+      ],
+      "eo": [
+        "nova"
+      ],
+      "tok": [
+        "sin"
+      ],
+      "ru": [
+        "новый",
+        "новая"
+      ],
+      "uk": [
+        "новий",
+        "нова"
+      ],
+      "cs": [
+        "nový",
+        "nová"
+      ],
+      "es-MX": [
+        "nuevo",
+        "nueva"
+      ],
+      "la": [
+        "novus",
+        "nova",
+        "novum"
+      ],
+      "pt-PT": [
+        "novo",
+        "nova"
+      ],
+      "hi": [
+        "नया",
+        "नई"
+      ],
+      "ur": [
+        "نیا",
+        "نئی"
+      ],
+      "ne": [
+        "नयाँ"
+      ],
+      "hu": [
+        "új"
+      ],
+      "nb": [
+        "ny"
+      ],
+      "nl-BE": [
+        "nieuw"
+      ],
+      "es-ES": [
+        "nuevo",
+        "nueva"
+      ],
+      "da": [
+        "ny"
+      ],
+      "rm": [
+        "nov",
+        "nova"
+      ],
+      "ro": [
+        "nou",
+        "nouă"
+      ],
+      "el": [
+        "νέος",
+        "νέα",
+        "νέο",
+        "καινούριος"
+      ],
+      "sh": [
+        "nov",
+        "nova",
+        "нов"
+      ],
+      "ar": [
+        "جديد",
+        "جديدة"
+      ],
+      "fa": [
+        "نو",
+        "جدید"
+      ],
+      "tr": [
+        "yeni"
+      ],
+      "id": [
+        "baru"
+      ],
+      "fi": [
+        "uusi"
+      ],
+      "is": [
+        "nýr",
+        "ný",
+        "nýtt"
+      ],
+      "ca": [
+        "nou",
+        "nova"
+      ],
+      "gl": [
+        "novo",
+        "nova"
+      ],
+      "eu": [
+        "berri"
+      ],
+      "ga": [
+        "nua"
+      ],
+      "cy": [
+        "newydd"
+      ],
+      "ka": [
+        "ახალი"
+      ]
+    }
+  },
+  {
+    "id": "big",
+    "gloss": "big",
+    "type": "adjective",
+    "definition": "Large in physical size or extent.",
+    "terms": {
+      "en": [
+        "big"
+      ],
+      "de": [
+        "groß"
+      ],
+      "fr": [
+        "grand",
+        "grande"
+      ],
+      "es": [
+        "grande"
+      ],
+      "it": [
+        "grande"
+      ],
+      "pt-BR": [
+        "grande"
+      ],
+      "nl": [
+        "groot"
+      ],
+      "pl": [
+        "duży",
+        "duża"
+      ],
+      "sv": [
+        "stor"
+      ],
+      "ja": [
+        "大きい",
+        "おおきい"
+      ],
+      "ko": [
+        "크다"
+      ],
+      "bar": [
+        "groß"
+      ],
+      "swg": [
+        "groß"
+      ],
+      "gsw": [
+        "gross"
+      ],
+      "fr-x-africa": [
+        "grand",
+        "grande"
+      ],
+      "zh-Hans": [
+        "大"
+      ],
+      "vi": [
+        "lớn",
+        "to"
+      ],
+      "eo": [
+        "granda"
+      ],
+      "tok": [
+        "suli"
+      ],
+      "ru": [
+        "большой",
+        "большая"
+      ],
+      "uk": [
+        "великий",
+        "велика"
+      ],
+      "cs": [
+        "velký",
+        "velká"
+      ],
+      "es-MX": [
+        "grande"
+      ],
+      "la": [
+        "magnus",
+        "magna",
+        "magnum"
+      ],
+      "pt-PT": [
+        "grande"
+      ],
+      "hi": [
+        "बड़ा",
+        "बड़ी"
+      ],
+      "ur": [
+        "بڑا",
+        "بڑی"
+      ],
+      "ne": [
+        "ठूलो"
+      ],
+      "hu": [
+        "nagy"
+      ],
+      "nb": [
+        "stor"
+      ],
+      "nl-BE": [
+        "groot"
+      ],
+      "es-ES": [
+        "grande"
+      ],
+      "da": [
+        "stor"
+      ],
+      "rm": [
+        "grond",
+        "gronda"
+      ],
+      "ro": [
+        "mare"
+      ],
+      "el": [
+        "μεγάλος",
+        "μεγάλη",
+        "μεγάλο"
+      ],
+      "sh": [
+        "velik",
+        "veliki",
+        "велики"
+      ],
+      "ar": [
+        "كبير",
+        "كبيرة"
+      ],
+      "fa": [
+        "بزرگ"
+      ],
+      "tr": [
+        "büyük"
+      ],
+      "id": [
+        "besar"
+      ],
+      "fi": [
+        "iso",
+        "suuri"
+      ],
+      "is": [
+        "stór",
+        "stórt"
+      ],
+      "ca": [
+        "gran"
+      ],
+      "gl": [
+        "grande"
+      ],
+      "eu": [
+        "handi"
+      ],
+      "ga": [
+        "mór"
+      ],
+      "cy": [
+        "mawr"
+      ],
+      "ka": [
+        "დიდი"
+      ]
+    }
+  },
+  {
+    "id": "small",
+    "gloss": "small",
+    "type": "adjective",
+    "definition": "Little in physical size or extent.",
+    "terms": {
+      "en": [
+        "small"
+      ],
+      "de": [
+        "klein"
+      ],
+      "fr": [
+        "petit",
+        "petite"
+      ],
+      "es": [
+        "pequeño",
+        "pequeña"
+      ],
+      "it": [
+        "piccolo",
+        "piccola"
+      ],
+      "pt-BR": [
+        "pequeno",
+        "pequena"
+      ],
+      "nl": [
+        "klein"
+      ],
+      "pl": [
+        "mały",
+        "mała"
+      ],
+      "sv": [
+        "liten"
+      ],
+      "ja": [
+        "小さい",
+        "ちいさい"
+      ],
+      "ko": [
+        "작다"
+      ],
+      "bar": [
+        "kloa"
+      ],
+      "swg": [
+        "kloi"
+      ],
+      "gsw": [
+        "chlii"
+      ],
+      "fr-x-africa": [
+        "petit",
+        "petite"
+      ],
+      "zh-Hans": [
+        "小"
+      ],
+      "vi": [
+        "nhỏ"
+      ],
+      "eo": [
+        "malgranda"
+      ],
+      "tok": [
+        "lili"
+      ],
+      "ru": [
+        "маленький",
+        "маленькая"
+      ],
+      "uk": [
+        "малий",
+        "мала"
+      ],
+      "cs": [
+        "malý",
+        "malá"
+      ],
+      "es-MX": [
+        "pequeño",
+        "pequeña"
+      ],
+      "la": [
+        "parvus",
+        "parva",
+        "parvum"
+      ],
+      "pt-PT": [
+        "pequeno",
+        "pequena"
+      ],
+      "hi": [
+        "छोटा",
+        "छोटी"
+      ],
+      "ur": [
+        "چھوٹا",
+        "چھوٹی"
+      ],
+      "ne": [
+        "सानो"
+      ],
+      "hu": [
+        "kicsi"
+      ],
+      "nb": [
+        "liten"
+      ],
+      "nl-BE": [
+        "klein"
+      ],
+      "es-ES": [
+        "pequeño",
+        "pequeña"
+      ],
+      "da": [
+        "lille"
+      ],
+      "rm": [
+        "pitschen",
+        "pitschna"
+      ],
+      "ro": [
+        "mic",
+        "mică"
+      ],
+      "el": [
+        "μικρός",
+        "μικρή",
+        "μικρό"
+      ],
+      "sh": [
+        "mali",
+        "мали"
+      ],
+      "ar": [
+        "صغير",
+        "صغيرة"
+      ],
+      "fa": [
+        "کوچک"
+      ],
+      "tr": [
+        "küçük"
+      ],
+      "id": [
+        "kecil"
+      ],
+      "fi": [
+        "pieni"
+      ],
+      "is": [
+        "lítill",
+        "lítil",
+        "lítið"
+      ],
+      "ca": [
+        "petit",
+        "petita"
+      ],
+      "gl": [
+        "pequeno",
+        "pequena"
+      ],
+      "eu": [
+        "txiki"
+      ],
+      "ga": [
+        "beag"
+      ],
+      "cy": [
+        "bach"
+      ],
+      "ka": [
+        "პატარა"
+      ]
+    }
+  },
+  {
+    "id": "friend",
+    "gloss": "friend",
+    "type": "noun",
+    "definition": "Someone you know well and have a close, affectionate relationship with.",
+    "terms": {
+      "en": [
+        "friend"
+      ],
+      "de": [
+        "Freund",
+        "Freundin"
+      ],
+      "fr": [
+        "ami",
+        "amie"
+      ],
+      "es": [
+        "amigo",
+        "amiga"
+      ],
+      "it": [
+        "amico",
+        "amica"
+      ],
+      "pt-BR": [
+        "amigo",
+        "amiga"
+      ],
+      "nl": [
+        "vriend",
+        "vriendin"
+      ],
+      "pl": [
+        "przyjaciel",
+        "przyjaciółka"
+      ],
+      "sv": [
+        "vän"
+      ],
+      "ja": [
+        "友達",
+        "ともだち"
+      ],
+      "ko": [
+        "친구"
+      ],
+      "bar": [
+        "Freind",
+        "Freindin"
+      ],
+      "swg": [
+        "Freind",
+        "Freindin"
+      ],
+      "gsw": [
+        "Fründ",
+        "Fründin"
+      ],
+      "fr-x-africa": [
+        "ami",
+        "amie"
+      ],
+      "zh-Hans": [
+        "朋友"
+      ],
+      "vi": [
+        "bạn"
+      ],
+      "eo": [
+        "amiko",
+        "amikino"
+      ],
+      "tok": [
+        "jan pona"
+      ],
+      "ru": [
+        "друг",
+        "подруга"
+      ],
+      "uk": [
+        "друг",
+        "подруга"
+      ],
+      "cs": [
+        "kamarád",
+        "kamarádka"
+      ],
+      "es-MX": [
+        "amigo",
+        "amiga"
+      ],
+      "la": [
+        "amīcus",
+        "amīca"
+      ],
+      "pt-PT": [
+        "amigo",
+        "amiga"
+      ],
+      "hi": [
+        "दोस्त"
+      ],
+      "ur": [
+        "دوست"
+      ],
+      "ne": [
+        "साथी"
+      ],
+      "hu": [
+        "barát"
+      ],
+      "nb": [
+        "venn"
+      ],
+      "nl-BE": [
+        "vriend",
+        "vriendin"
+      ],
+      "es-ES": [
+        "amigo",
+        "amiga"
+      ],
+      "da": [
+        "ven"
+      ],
+      "rm": [
+        "ami",
+        "amia"
+      ],
+      "ro": [
+        "prieten",
+        "prietenă"
+      ],
+      "el": [
+        "φίλος",
+        "φίλη"
+      ],
+      "sh": [
+        "prijatelj",
+        "prijateljica",
+        "пријатељ"
+      ],
+      "ar": [
+        "صديق",
+        "صديقة"
+      ],
+      "fa": [
+        "دوست"
+      ],
+      "tr": [
+        "arkadaş"
+      ],
+      "id": [
+        "teman"
+      ],
+      "fi": [
+        "ystävä"
+      ],
+      "is": [
+        "vinur",
+        "vinkona"
+      ],
+      "ca": [
+        "amic",
+        "amiga"
+      ],
+      "gl": [
+        "amigo",
+        "amiga"
+      ],
+      "eu": [
+        "lagun"
+      ],
+      "ga": [
+        "cara"
+      ],
+      "cy": [
+        "ffrind",
+        "cyfaill"
+      ],
+      "ka": [
+        "მეგობარი"
+      ]
+    }
+  },
+  {
+    "id": "family",
+    "gloss": "family",
+    "type": "noun",
+    "definition": "A group of people related by birth, marriage, adoption, or close kinship.",
+    "terms": {
+      "en": [
+        "family"
+      ],
+      "de": [
+        "Familie"
+      ],
+      "fr": [
+        "famille"
+      ],
+      "es": [
+        "familia"
+      ],
+      "it": [
+        "famiglia"
+      ],
+      "pt-BR": [
+        "família"
+      ],
+      "nl": [
+        "familie"
+      ],
+      "pl": [
+        "rodzina"
+      ],
+      "sv": [
+        "familj"
+      ],
+      "ja": [
+        "家族",
+        "かぞく"
+      ],
+      "ko": [
+        "가족"
+      ],
+      "bar": [
+        "Familie"
+      ],
+      "swg": [
+        "Familie"
+      ],
+      "gsw": [
+        "Familie"
+      ],
+      "fr-x-africa": [
+        "famille"
+      ],
+      "zh-Hans": [
+        "家人",
+        "家庭"
+      ],
+      "vi": [
+        "gia đình"
+      ],
+      "eo": [
+        "familio"
+      ],
+      "tok": [
+        "kulupu mama"
+      ],
+      "ru": [
+        "семья"
+      ],
+      "uk": [
+        "сім’я",
+        "родина"
+      ],
+      "cs": [
+        "rodina"
+      ],
+      "es-MX": [
+        "familia"
+      ],
+      "la": [
+        "familia"
+      ],
+      "pt-PT": [
+        "família"
+      ],
+      "hi": [
+        "परिवार"
+      ],
+      "ur": [
+        "خاندان"
+      ],
+      "ne": [
+        "परिवार"
+      ],
+      "hu": [
+        "család"
+      ],
+      "nb": [
+        "familie"
+      ],
+      "nl-BE": [
+        "familie"
+      ],
+      "es-ES": [
+        "familia"
+      ],
+      "da": [
+        "familie"
+      ],
+      "rm": [
+        "famiglia"
+      ],
+      "ro": [
+        "familie"
+      ],
+      "el": [
+        "οικογένεια"
+      ],
+      "sh": [
+        "obitelj",
+        "porodica",
+        "породица"
+      ],
+      "ar": [
+        "عائلة",
+        "أسرة"
+      ],
+      "fa": [
+        "خانواده"
+      ],
+      "tr": [
+        "aile"
+      ],
+      "id": [
+        "keluarga"
+      ],
+      "fi": [
+        "perhe"
+      ],
+      "is": [
+        "fjölskylda"
+      ],
+      "ca": [
+        "família"
+      ],
+      "gl": [
+        "familia"
+      ],
+      "eu": [
+        "familia"
+      ],
+      "ga": [
+        "teaghlach",
+        "clann"
+      ],
+      "cy": [
+        "teulu"
+      ],
+      "ka": [
+        "ოჯახი"
+      ]
+    }
+  },
+  {
+    "id": "food",
+    "gloss": "food",
+    "type": "noun",
+    "definition": "Something people or animals eat for nourishment.",
+    "terms": {
+      "en": [
+        "food"
+      ],
+      "de": [
+        "Essen"
+      ],
+      "fr": [
+        "nourriture"
+      ],
+      "es": [
+        "comida"
+      ],
+      "it": [
+        "cibo"
+      ],
+      "pt-BR": [
+        "comida"
+      ],
+      "nl": [
+        "eten",
+        "voedsel"
+      ],
+      "pl": [
+        "jedzenie"
+      ],
+      "sv": [
+        "mat"
+      ],
+      "ja": [
+        "食べ物",
+        "たべもの"
+      ],
+      "ko": [
+        "음식"
+      ],
+      "bar": [
+        "Essn"
+      ],
+      "swg": [
+        "Essa"
+      ],
+      "gsw": [
+        "Ässe"
+      ],
+      "fr-x-africa": [
+        "nourriture"
+      ],
+      "zh-Hans": [
+        "食物"
+      ],
+      "vi": [
+        "thức ăn",
+        "đồ ăn"
+      ],
+      "eo": [
+        "manĝaĵo"
+      ],
+      "tok": [
+        "moku"
+      ],
+      "ru": [
+        "еда"
+      ],
+      "uk": [
+        "їжа"
+      ],
+      "cs": [
+        "jídlo"
+      ],
+      "es-MX": [
+        "comida"
+      ],
+      "la": [
+        "cibus"
+      ],
+      "pt-PT": [
+        "comida"
+      ],
+      "hi": [
+        "खाना",
+        "भोजन"
+      ],
+      "ur": [
+        "کھانا"
+      ],
+      "ne": [
+        "खाना"
+      ],
+      "hu": [
+        "étel"
+      ],
+      "nb": [
+        "mat"
+      ],
+      "nl-BE": [
+        "eten",
+        "voedsel"
+      ],
+      "es-ES": [
+        "comida"
+      ],
+      "da": [
+        "mad"
+      ],
+      "rm": [
+        "vivonda"
+      ],
+      "ro": [
+        "mâncare"
+      ],
+      "el": [
+        "φαγητό"
+      ],
+      "sh": [
+        "hrana",
+        "храна"
+      ],
+      "ar": [
+        "طعام"
+      ],
+      "fa": [
+        "غذا"
+      ],
+      "tr": [
+        "yiyecek",
+        "yemek"
+      ],
+      "id": [
+        "makanan"
+      ],
+      "fi": [
+        "ruoka"
+      ],
+      "is": [
+        "matur"
+      ],
+      "ca": [
+        "menjar",
+        "aliment"
+      ],
+      "gl": [
+        "comida"
+      ],
+      "eu": [
+        "janari"
+      ],
+      "ga": [
+        "bia"
+      ],
+      "cy": [
+        "bwyd"
+      ],
+      "ka": [
+        "საჭმელი",
+        "საკვები"
+      ]
+    }
+  },
+  {
+    "id": "money",
+    "gloss": "money",
+    "type": "noun",
+    "definition": "Coins, notes, or funds used to pay for things.",
+    "terms": {
+      "en": [
+        "money"
+      ],
+      "de": [
+        "Geld"
+      ],
+      "fr": [
+        "argent"
+      ],
+      "es": [
+        "dinero"
+      ],
+      "it": [
+        "denaro",
+        "soldi"
+      ],
+      "pt-BR": [
+        "dinheiro"
+      ],
+      "nl": [
+        "geld"
+      ],
+      "pl": [
+        "pieniądze"
+      ],
+      "sv": [
+        "pengar"
+      ],
+      "ja": [
+        "お金",
+        "おかね"
+      ],
+      "ko": [
+        "돈"
+      ],
+      "bar": [
+        "Geld"
+      ],
+      "swg": [
+        "Geld"
+      ],
+      "gsw": [
+        "Gäld"
+      ],
+      "fr-x-africa": [
+        "argent"
+      ],
+      "zh-Hans": [
+        "钱"
+      ],
+      "vi": [
+        "tiền"
+      ],
+      "eo": [
+        "mono"
+      ],
+      "tok": [
+        "mani"
+      ],
+      "ru": [
+        "деньги"
+      ],
+      "uk": [
+        "гроші"
+      ],
+      "cs": [
+        "peníze"
+      ],
+      "es-MX": [
+        "dinero"
+      ],
+      "la": [
+        "pecūnia"
+      ],
+      "pt-PT": [
+        "dinheiro"
+      ],
+      "hi": [
+        "पैसा"
+      ],
+      "ur": [
+        "پیسہ"
+      ],
+      "ne": [
+        "पैसा"
+      ],
+      "hu": [
+        "pénz"
+      ],
+      "nb": [
+        "penger"
+      ],
+      "nl-BE": [
+        "geld"
+      ],
+      "es-ES": [
+        "dinero"
+      ],
+      "da": [
+        "penge"
+      ],
+      "rm": [
+        "daners"
+      ],
+      "ro": [
+        "bani"
+      ],
+      "el": [
+        "χρήματα",
+        "λεφτά"
+      ],
+      "sh": [
+        "novac",
+        "новац"
+      ],
+      "ar": [
+        "مال",
+        "نقود"
+      ],
+      "fa": [
+        "پول"
+      ],
+      "tr": [
+        "para"
+      ],
+      "id": [
+        "uang"
+      ],
+      "fi": [
+        "raha"
+      ],
+      "is": [
+        "peningar"
+      ],
+      "ca": [
+        "diners"
+      ],
+      "gl": [
+        "diñeiro",
+        "cartos"
+      ],
+      "eu": [
+        "diru"
+      ],
+      "ga": [
+        "airgead"
+      ],
+      "cy": [
+        "arian",
+        "pres"
+      ],
+      "ka": [
+        "ფული"
+      ]
+    }
+  },
+  {
+    "id": "name",
+    "gloss": "name",
+    "type": "noun",
+    "definition": "A word or set of words used to identify someone or something.",
+    "terms": {
+      "en": [
+        "name"
+      ],
+      "de": [
+        "Name"
+      ],
+      "fr": [
+        "nom"
+      ],
+      "es": [
+        "nombre"
+      ],
+      "it": [
+        "nome"
+      ],
+      "pt-BR": [
+        "nome"
+      ],
+      "nl": [
+        "naam"
+      ],
+      "pl": [
+        "imię",
+        "nazwa"
+      ],
+      "sv": [
+        "namn"
+      ],
+      "ja": [
+        "名前",
+        "なまえ"
+      ],
+      "ko": [
+        "이름"
+      ],
+      "bar": [
+        "Nam"
+      ],
+      "swg": [
+        "Nama"
+      ],
+      "gsw": [
+        "Name"
+      ],
+      "fr-x-africa": [
+        "nom"
+      ],
+      "zh-Hans": [
+        "名字"
+      ],
+      "vi": [
+        "tên"
+      ],
+      "eo": [
+        "nomo"
+      ],
+      "tok": [
+        "nimi"
+      ],
+      "ru": [
+        "имя",
+        "название"
+      ],
+      "uk": [
+        "ім’я",
+        "назва"
+      ],
+      "cs": [
+        "jméno"
+      ],
+      "es-MX": [
+        "nombre"
+      ],
+      "la": [
+        "nōmen"
+      ],
+      "pt-PT": [
+        "nome"
+      ],
+      "hi": [
+        "नाम"
+      ],
+      "ur": [
+        "نام"
+      ],
+      "ne": [
+        "नाम"
+      ],
+      "hu": [
+        "név"
+      ],
+      "nb": [
+        "navn"
+      ],
+      "nl-BE": [
+        "naam"
+      ],
+      "es-ES": [
+        "nombre"
+      ],
+      "da": [
+        "navn"
+      ],
+      "rm": [
+        "num"
+      ],
+      "ro": [
+        "nume"
+      ],
+      "el": [
+        "όνομα"
+      ],
+      "sh": [
+        "ime",
+        "име"
+      ],
+      "ar": [
+        "اسم"
+      ],
+      "fa": [
+        "نام",
+        "اسم"
+      ],
+      "tr": [
+        "ad",
+        "isim"
+      ],
+      "id": [
+        "nama"
+      ],
+      "fi": [
+        "nimi"
+      ],
+      "is": [
+        "nafn"
+      ],
+      "ca": [
+        "nom"
+      ],
+      "gl": [
+        "nome"
+      ],
+      "eu": [
+        "izen"
+      ],
+      "ga": [
+        "ainm"
+      ],
+      "cy": [
+        "enw"
+      ],
+      "ka": [
+        "სახელი"
+      ]
+    }
+  },
+  {
+    "id": "work",
+    "gloss": "work",
+    "type": "verb",
+    "definition": "To do a job or spend effort on a task.",
+    "terms": {
+      "en": [
+        "work"
+      ],
+      "de": [
+        "arbeiten"
+      ],
+      "fr": [
+        "travailler"
+      ],
+      "es": [
+        "trabajar"
+      ],
+      "it": [
+        "lavorare"
+      ],
+      "pt-BR": [
+        "trabalhar"
+      ],
+      "nl": [
+        "werken"
+      ],
+      "pl": [
+        "pracować"
+      ],
+      "sv": [
+        "arbeta",
+        "jobba"
+      ],
+      "ja": [
+        "働く",
+        "はたらく"
+      ],
+      "ko": [
+        "일하다"
+      ],
+      "bar": [
+        "arbatn"
+      ],
+      "swg": [
+        "schaffa"
+      ],
+      "gsw": [
+        "schaffe"
+      ],
+      "fr-x-africa": [
+        "travailler"
+      ],
+      "zh-Hans": [
+        "工作"
+      ],
+      "vi": [
+        "làm việc"
+      ],
+      "eo": [
+        "labori"
+      ],
+      "tok": [
+        "pali"
+      ],
+      "ru": [
+        "работать"
+      ],
+      "uk": [
+        "працювати"
+      ],
+      "cs": [
+        "pracovat"
+      ],
+      "es-MX": [
+        "trabajar"
+      ],
+      "la": [
+        "labōrāre"
+      ],
+      "pt-PT": [
+        "trabalhar"
+      ],
+      "hi": [
+        "काम करना"
+      ],
+      "ur": [
+        "کام کرنا"
+      ],
+      "ne": [
+        "काम गर्नु"
+      ],
+      "hu": [
+        "dolgozik"
+      ],
+      "nb": [
+        "arbeide",
+        "jobbe"
+      ],
+      "nl-BE": [
+        "werken"
+      ],
+      "es-ES": [
+        "trabajar"
+      ],
+      "da": [
+        "arbejde"
+      ],
+      "rm": [
+        "lavurar"
+      ],
+      "ro": [
+        "a lucra"
+      ],
+      "el": [
+        "δουλεύω",
+        "εργάζομαι"
+      ],
+      "sh": [
+        "raditi",
+        "радити"
+      ],
+      "ar": [
+        "عمل"
+      ],
+      "fa": [
+        "کار کردن"
+      ],
+      "tr": [
+        "çalışmak"
+      ],
+      "id": [
+        "bekerja"
+      ],
+      "fi": [
+        "työskennellä"
+      ],
+      "is": [
+        "vinna"
+      ],
+      "ca": [
+        "treballar"
+      ],
+      "gl": [
+        "traballar"
+      ],
+      "eu": [
+        "lan egin"
+      ],
+      "ga": [
+        "oibrigh",
+        "obair"
+      ],
+      "cy": [
+        "gweithio"
+      ],
+      "ka": [
+        "მუშაობა"
+      ]
+    }
+  },
+  {
+    "id": "help",
+    "gloss": "help",
+    "type": "verb",
+    "definition": "To assist someone so they can do something or deal with a difficulty.",
+    "terms": {
+      "en": [
+        "help"
+      ],
+      "de": [
+        "helfen"
+      ],
+      "fr": [
+        "aider"
+      ],
+      "es": [
+        "ayudar"
+      ],
+      "it": [
+        "aiutare"
+      ],
+      "pt-BR": [
+        "ajudar"
+      ],
+      "nl": [
+        "helpen"
+      ],
+      "pl": [
+        "pomagać"
+      ],
+      "sv": [
+        "hjälpa"
+      ],
+      "ja": [
+        "手伝う",
+        "てつだう"
+      ],
+      "ko": [
+        "돕다"
+      ],
+      "bar": [
+        "helfa"
+      ],
+      "swg": [
+        "helfa"
+      ],
+      "gsw": [
+        "hälfe"
+      ],
+      "fr-x-africa": [
+        "aider"
+      ],
+      "zh-Hans": [
+        "帮助"
+      ],
+      "vi": [
+        "giúp"
+      ],
+      "eo": [
+        "helpi"
+      ],
+      "tok": [
+        "pana e pona"
+      ],
+      "ru": [
+        "помогать"
+      ],
+      "uk": [
+        "допомагати"
+      ],
+      "cs": [
+        "pomáhat"
+      ],
+      "es-MX": [
+        "ayudar"
+      ],
+      "la": [
+        "iuvāre"
+      ],
+      "pt-PT": [
+        "ajudar"
+      ],
+      "hi": [
+        "मदद करना"
+      ],
+      "ur": [
+        "مدد کرنا"
+      ],
+      "ne": [
+        "मद्दत गर्नु"
+      ],
+      "hu": [
+        "segít"
+      ],
+      "nb": [
+        "hjelpe"
+      ],
+      "nl-BE": [
+        "helpen"
+      ],
+      "es-ES": [
+        "ayudar"
+      ],
+      "da": [
+        "hjælpe"
+      ],
+      "rm": [
+        "gidar"
+      ],
+      "ro": [
+        "a ajuta"
+      ],
+      "el": [
+        "βοηθάω",
+        "βοηθώ"
+      ],
+      "sh": [
+        "pomoći",
+        "помоћи"
+      ],
+      "ar": [
+        "ساعد"
+      ],
+      "fa": [
+        "کمک کردن"
+      ],
+      "tr": [
+        "yardım etmek"
+      ],
+      "id": [
+        "membantu"
+      ],
+      "fi": [
+        "auttaa"
+      ],
+      "is": [
+        "hjálpa"
+      ],
+      "ca": [
+        "ajudar"
+      ],
+      "gl": [
+        "axudar"
+      ],
+      "eu": [
+        "lagundu"
+      ],
+      "ga": [
+        "cuidigh",
+        "cuidiú"
+      ],
+      "cy": [
+        "helpu"
+      ],
+      "ka": [
+        "დახმარება"
+      ]
+    }
+  },
+  {
+    "id": "ask",
+    "gloss": "ask",
+    "type": "verb",
+    "definition": "To put a question to someone in order to get information.",
+    "terms": {
+      "en": [
+        "ask"
+      ],
+      "de": [
+        "fragen"
+      ],
+      "fr": [
+        "demander"
+      ],
+      "es": [
+        "preguntar"
+      ],
+      "it": [
+        "chiedere"
+      ],
+      "pt-BR": [
+        "perguntar"
+      ],
+      "nl": [
+        "vragen"
+      ],
+      "pl": [
+        "pytać"
+      ],
+      "sv": [
+        "fråga"
+      ],
+      "ja": [
+        "尋ねる",
+        "たずねる"
+      ],
+      "ko": [
+        "묻다",
+        "질문하다"
+      ],
+      "bar": [
+        "fragn"
+      ],
+      "swg": [
+        "froga"
+      ],
+      "gsw": [
+        "frage"
+      ],
+      "fr-x-africa": [
+        "demander"
+      ],
+      "zh-Hans": [
+        "问"
+      ],
+      "vi": [
+        "hỏi"
+      ],
+      "eo": [
+        "demandi"
+      ],
+      "ru": [
+        "спрашивать"
+      ],
+      "uk": [
+        "питати",
+        "запитувати"
+      ],
+      "cs": [
+        "ptát se"
+      ],
+      "es-MX": [
+        "preguntar"
+      ],
+      "la": [
+        "rogāre"
+      ],
+      "pt-PT": [
+        "perguntar"
+      ],
+      "hi": [
+        "पूछना"
+      ],
+      "ur": [
+        "پوچھنا"
+      ],
+      "ne": [
+        "सोध्नु"
+      ],
+      "hu": [
+        "kérdez"
+      ],
+      "nb": [
+        "spørre"
+      ],
+      "nl-BE": [
+        "vragen"
+      ],
+      "es-ES": [
+        "preguntar"
+      ],
+      "da": [
+        "spørge"
+      ],
+      "rm": [
+        "dumandar"
+      ],
+      "ro": [
+        "a întreba"
+      ],
+      "el": [
+        "ρωτάω",
+        "ρωτώ"
+      ],
+      "sh": [
+        "pitati",
+        "питати"
+      ],
+      "ar": [
+        "سأل"
+      ],
+      "fa": [
+        "پرسیدن"
+      ],
+      "tr": [
+        "sormak"
+      ],
+      "id": [
+        "bertanya"
+      ],
+      "fi": [
+        "kysyä"
+      ],
+      "is": [
+        "spyrja"
+      ],
+      "ca": [
+        "preguntar"
+      ],
+      "gl": [
+        "preguntar"
+      ],
+      "eu": [
+        "galdetu"
+      ],
+      "ga": [
+        "fiafraigh",
+        "fiafraí"
+      ],
+      "cy": [
+        "gofyn"
+      ],
+      "ka": [
+        "შეკითხვა",
+        "კითხვა"
+      ]
+    }
+  },
+  {
+    "id": "buy",
+    "gloss": "buy",
+    "type": "verb",
+    "definition": "To get something by paying money for it.",
+    "terms": {
+      "en": [
+        "buy"
+      ],
+      "de": [
+        "kaufen"
+      ],
+      "fr": [
+        "acheter"
+      ],
+      "es": [
+        "comprar"
+      ],
+      "it": [
+        "comprare"
+      ],
+      "pt-BR": [
+        "comprar"
+      ],
+      "nl": [
+        "kopen"
+      ],
+      "pl": [
+        "kupować",
+        "kupić"
+      ],
+      "sv": [
+        "köpa"
+      ],
+      "ja": [
+        "買う",
+        "かう"
+      ],
+      "ko": [
+        "사다"
+      ],
+      "bar": [
+        "kafa"
+      ],
+      "swg": [
+        "kaufa"
+      ],
+      "gsw": [
+        "chaufe"
+      ],
+      "fr-x-africa": [
+        "acheter"
+      ],
+      "zh-Hans": [
+        "买"
+      ],
+      "vi": [
+        "mua"
+      ],
+      "eo": [
+        "aĉeti"
+      ],
+      "tok": [
+        "esun"
+      ],
+      "ru": [
+        "покупать",
+        "купить"
+      ],
+      "uk": [
+        "купувати",
+        "купити"
+      ],
+      "cs": [
+        "kupovat",
+        "koupit"
+      ],
+      "es-MX": [
+        "comprar"
+      ],
+      "la": [
+        "emere"
+      ],
+      "pt-PT": [
+        "comprar"
+      ],
+      "hi": [
+        "ख़रीदना",
+        "खरीदना"
+      ],
+      "ur": [
+        "خریدنا"
+      ],
+      "ne": [
+        "किन्नु"
+      ],
+      "hu": [
+        "vesz",
+        "vásárol"
+      ],
+      "nb": [
+        "kjøpe"
+      ],
+      "nl-BE": [
+        "kopen"
+      ],
+      "es-ES": [
+        "comprar"
+      ],
+      "da": [
+        "købe"
+      ],
+      "rm": [
+        "cumprar"
+      ],
+      "ro": [
+        "a cumpăra"
+      ],
+      "el": [
+        "αγοράζω"
+      ],
+      "sh": [
+        "kupiti",
+        "купити"
+      ],
+      "ar": [
+        "اشترى"
+      ],
+      "fa": [
+        "خریدن"
+      ],
+      "tr": [
+        "satın almak"
+      ],
+      "id": [
+        "membeli"
+      ],
+      "fi": [
+        "ostaa"
+      ],
+      "is": [
+        "kaupa"
+      ],
+      "ca": [
+        "comprar"
+      ],
+      "gl": [
+        "comprar"
+      ],
+      "eu": [
+        "erosi"
+      ],
+      "ga": [
+        "ceannaigh",
+        "ceannach"
+      ],
+      "cy": [
+        "prynu"
+      ],
+      "ka": [
+        "ყიდვა"
+      ]
+    }
+  },
+  {
+    "id": "open",
+    "gloss": "open",
+    "type": "verb",
+    "definition": "To move something such as a door so it no longer blocks an opening.",
+    "terms": {
+      "en": [
+        "open"
+      ],
+      "de": [
+        "öffnen",
+        "aufmachen"
+      ],
+      "fr": [
+        "ouvrir"
+      ],
+      "es": [
+        "abrir"
+      ],
+      "it": [
+        "aprire"
+      ],
+      "pt-BR": [
+        "abrir"
+      ],
+      "nl": [
+        "openen",
+        "opendoen"
+      ],
+      "pl": [
+        "otwierać",
+        "otworzyć"
+      ],
+      "sv": [
+        "öppna"
+      ],
+      "ja": [
+        "開ける",
+        "あける"
+      ],
+      "ko": [
+        "열다"
+      ],
+      "bar": [
+        "aufmacha"
+      ],
+      "swg": [
+        "aufmacha"
+      ],
+      "gsw": [
+        "ufmache"
+      ],
+      "fr-x-africa": [
+        "ouvrir"
+      ],
+      "zh-Hans": [
+        "打开"
+      ],
+      "vi": [
+        "mở"
+      ],
+      "eo": [
+        "malfermi"
+      ],
+      "tok": [
+        "open"
+      ],
+      "ru": [
+        "открывать",
+        "открыть"
+      ],
+      "uk": [
+        "відчиняти",
+        "відчинити"
+      ],
+      "cs": [
+        "otevírat",
+        "otevřít"
+      ],
+      "es-MX": [
+        "abrir"
+      ],
+      "la": [
+        "aperīre"
+      ],
+      "pt-PT": [
+        "abrir"
+      ],
+      "hi": [
+        "खोलना"
+      ],
+      "ur": [
+        "کھولنا"
+      ],
+      "ne": [
+        "खोल्नु"
+      ],
+      "hu": [
+        "kinyit"
+      ],
+      "nb": [
+        "åpne"
+      ],
+      "nl-BE": [
+        "openen",
+        "opendoen"
+      ],
+      "es-ES": [
+        "abrir"
+      ],
+      "da": [
+        "åbne"
+      ],
+      "rm": [
+        "avrir"
+      ],
+      "ro": [
+        "a deschide"
+      ],
+      "el": [
+        "ανοίγω"
+      ],
+      "sh": [
+        "otvoriti",
+        "отворити"
+      ],
+      "ar": [
+        "فتح"
+      ],
+      "fa": [
+        "باز کردن"
+      ],
+      "tr": [
+        "açmak"
+      ],
+      "id": [
+        "membuka"
+      ],
+      "fi": [
+        "avata"
+      ],
+      "is": [
+        "opna"
+      ],
+      "ca": [
+        "obrir"
+      ],
+      "gl": [
+        "abrir"
+      ],
+      "eu": [
+        "ireki"
+      ],
+      "ga": [
+        "oscail",
+        "oscailt"
+      ],
+      "cy": [
+        "agor"
+      ],
+      "ka": [
+        "გაღება"
+      ]
+    }
+  },
+  {
+    "id": "close",
+    "gloss": "close",
+    "type": "verb",
+    "definition": "To move something such as a door so it blocks the opening again.",
+    "terms": {
+      "en": [
+        "close"
+      ],
+      "de": [
+        "schließen",
+        "zumachen"
+      ],
+      "fr": [
+        "fermer"
+      ],
+      "es": [
+        "cerrar"
+      ],
+      "it": [
+        "chiudere"
+      ],
+      "pt-BR": [
+        "fechar"
+      ],
+      "nl": [
+        "sluiten",
+        "dichtdoen"
+      ],
+      "pl": [
+        "zamykać",
+        "zamknąć"
+      ],
+      "sv": [
+        "stänga"
+      ],
+      "ja": [
+        "閉める",
+        "しめる"
+      ],
+      "ko": [
+        "닫다"
+      ],
+      "bar": [
+        "zumacha"
+      ],
+      "swg": [
+        "zuamacha"
+      ],
+      "gsw": [
+        "zuemache"
+      ],
+      "fr-x-africa": [
+        "fermer"
+      ],
+      "zh-Hans": [
+        "关上"
+      ],
+      "vi": [
+        "đóng"
+      ],
+      "eo": [
+        "fermi"
+      ],
+      "tok": [
+        "pini"
+      ],
+      "ru": [
+        "закрывать",
+        "закрыть"
+      ],
+      "uk": [
+        "зачиняти",
+        "зачинити"
+      ],
+      "cs": [
+        "zavírat",
+        "zavřít"
+      ],
+      "es-MX": [
+        "cerrar"
+      ],
+      "la": [
+        "claudere"
+      ],
+      "pt-PT": [
+        "fechar"
+      ],
+      "hi": [
+        "बंद करना"
+      ],
+      "ur": [
+        "بند کرنا"
+      ],
+      "ne": [
+        "बन्द गर्नु"
+      ],
+      "hu": [
+        "becsuk"
+      ],
+      "nb": [
+        "lukke"
+      ],
+      "nl-BE": [
+        "sluiten",
+        "dichtdoen"
+      ],
+      "es-ES": [
+        "cerrar"
+      ],
+      "da": [
+        "lukke"
+      ],
+      "rm": [
+        "serrar"
+      ],
+      "ro": [
+        "a închide"
+      ],
+      "el": [
+        "κλείνω"
+      ],
+      "sh": [
+        "zatvoriti",
+        "затворити"
+      ],
+      "ar": [
+        "أغلق"
+      ],
+      "fa": [
+        "بستن"
+      ],
+      "tr": [
+        "kapatmak"
+      ],
+      "id": [
+        "menutup"
+      ],
+      "fi": [
+        "sulkea"
+      ],
+      "is": [
+        "loka"
+      ],
+      "ca": [
+        "tancar"
+      ],
+      "gl": [
+        "pechar"
+      ],
+      "eu": [
+        "itxi"
+      ],
+      "ga": [
+        "dún",
+        "dúnadh"
+      ],
+      "cy": [
+        "cau"
+      ],
+      "ka": [
+        "დახურვა"
+      ]
+    }
+  },
+  {
+    "id": "wait",
+    "gloss": "wait",
+    "type": "verb",
+    "definition": "To remain somewhere or delay an action until someone or something is ready.",
+    "terms": {
+      "en": [
+        "wait"
+      ],
+      "de": [
+        "warten"
+      ],
+      "fr": [
+        "attendre"
+      ],
+      "es": [
+        "esperar"
+      ],
+      "it": [
+        "aspettare"
+      ],
+      "pt-BR": [
+        "esperar"
+      ],
+      "nl": [
+        "wachten"
+      ],
+      "pl": [
+        "czekać"
+      ],
+      "sv": [
+        "vänta"
+      ],
+      "ja": [
+        "待つ",
+        "まつ"
+      ],
+      "ko": [
+        "기다리다"
+      ],
+      "bar": [
+        "wartn"
+      ],
+      "swg": [
+        "warta"
+      ],
+      "gsw": [
+        "warte"
+      ],
+      "fr-x-africa": [
+        "attendre"
+      ],
+      "zh-Hans": [
+        "等"
+      ],
+      "vi": [
+        "chờ",
+        "đợi"
+      ],
+      "eo": [
+        "atendi"
+      ],
+      "tok": [
+        "awen"
+      ],
+      "ru": [
+        "ждать"
+      ],
+      "uk": [
+        "чекати"
+      ],
+      "cs": [
+        "čekat"
+      ],
+      "es-MX": [
+        "esperar"
+      ],
+      "la": [
+        "exspectāre"
+      ],
+      "pt-PT": [
+        "esperar"
+      ],
+      "hi": [
+        "इंतज़ार करना"
+      ],
+      "ur": [
+        "انتظار کرنا"
+      ],
+      "ne": [
+        "पर्खनु"
+      ],
+      "hu": [
+        "vár"
+      ],
+      "nb": [
+        "vente"
+      ],
+      "nl-BE": [
+        "wachten"
+      ],
+      "es-ES": [
+        "esperar"
+      ],
+      "da": [
+        "vente"
+      ],
+      "rm": [
+        "spetgar"
+      ],
+      "ro": [
+        "a aștepta"
+      ],
+      "el": [
+        "περιμένω"
+      ],
+      "sh": [
+        "čekati",
+        "чекати"
+      ],
+      "ar": [
+        "انتظر"
+      ],
+      "fa": [
+        "صبر کردن"
+      ],
+      "tr": [
+        "beklemek"
+      ],
+      "id": [
+        "menunggu"
+      ],
+      "fi": [
+        "odottaa"
+      ],
+      "is": [
+        "bíða"
+      ],
+      "ca": [
+        "esperar"
+      ],
+      "gl": [
+        "agardar",
+        "esperar"
+      ],
+      "eu": [
+        "itxaron"
+      ],
+      "ga": [
+        "fan",
+        "fanacht"
+      ],
+      "cy": [
+        "aros",
+        "disgwyl"
+      ],
+      "ka": [
+        "ლოდინი"
+      ]
+    }
+  },
+  {
+    "id": "please",
+    "gloss": "please",
+    "type": "expression",
+    "definition": "A word or expression that makes a request courteous.",
+    "terms": {
+      "en": [
+        "please"
+      ],
+      "de": [
+        "bitte"
+      ],
+      "fr": [
+        "s’il vous plaît",
+        "s’il te plaît"
+      ],
+      "es": [
+        "por favor"
+      ],
+      "it": [
+        "per favore"
+      ],
+      "pt-BR": [
+        "por favor"
+      ],
+      "nl": [
+        "alstublieft",
+        "alsjeblieft"
+      ],
+      "pl": [
+        "proszę"
+      ],
+      "sv": [
+        "snälla",
+        "är du snäll"
+      ],
+      "ja": [
+        "お願いします",
+        "おねがいします",
+        "ください"
+      ],
+      "ko": [
+        "주세요"
+      ],
+      "bar": [
+        "bittschee"
+      ],
+      "swg": [
+        "bittschee"
+      ],
+      "gsw": [
+        "bitte"
+      ],
+      "fr-x-africa": [
+        "s’il vous plaît",
+        "s’il te plaît"
+      ],
+      "zh-Hans": [
+        "请"
+      ],
+      "vi": [
+        "làm ơn",
+        "xin"
+      ],
+      "eo": [
+        "bonvolu"
+      ],
+      "ru": [
+        "пожалуйста"
+      ],
+      "uk": [
+        "будь ласка"
+      ],
+      "cs": [
+        "prosím"
+      ],
+      "es-MX": [
+        "por favor"
+      ],
+      "la": [
+        "quaesō"
+      ],
+      "pt-PT": [
+        "por favor",
+        "se faz favor"
+      ],
+      "hi": [
+        "कृपया"
+      ],
+      "ur": [
+        "براہ کرم"
+      ],
+      "ne": [
+        "कृपया"
+      ],
+      "hu": [
+        "kérem",
+        "legyen szíves"
+      ],
+      "nb": [
+        "vær så snill"
+      ],
+      "nl-BE": [
+        "alstublieft",
+        "alsjeblieft"
+      ],
+      "es-ES": [
+        "por favor"
+      ],
+      "da": [
+        "vær så venlig"
+      ],
+      "rm": [
+        "per plaschair"
+      ],
+      "ro": [
+        "vă rog",
+        "te rog"
+      ],
+      "el": [
+        "παρακαλώ"
+      ],
+      "sh": [
+        "molim",
+        "молим"
+      ],
+      "ar": [
+        "من فضلك",
+        "لو سمحت"
+      ],
+      "fa": [
+        "لطفاً"
+      ],
+      "tr": [
+        "lütfen"
+      ],
+      "id": [
+        "tolong",
+        "mohon"
+      ],
+      "fi": [
+        "ole hyvä",
+        "olkaa hyvä"
+      ],
+      "is": [
+        "vinsamlegast"
+      ],
+      "ca": [
+        "si us plau",
+        "sisplau"
+      ],
+      "gl": [
+        "por favor"
+      ],
+      "eu": [
+        "mesedez"
+      ],
+      "ga": [
+        "le do thoil",
+        "le bhur dtoil"
+      ],
+      "cy": [
+        "os gwelwch yn dda",
+        "os gweli di’n dda"
+      ],
+      "ka": [
+        "გთხოვთ",
+        "გთხოვ"
+      ]
+    }
+  },
+  {
+    "id": "excuse-me",
+    "gloss": "excuse me",
+    "type": "expression",
+    "definition": "An expression used to get a stranger’s attention courteously.",
+    "terms": {
+      "en": [
+        "excuse me"
+      ],
+      "de": [
+        "Entschuldigung"
+      ],
+      "fr": [
+        "excusez-moi",
+        "pardon"
+      ],
+      "es": [
+        "disculpe",
+        "perdón"
+      ],
+      "it": [
+        "mi scusi",
+        "scusi"
+      ],
+      "pt-BR": [
+        "com licença",
+        "desculpe"
+      ],
+      "nl": [
+        "pardon",
+        "neem me niet kwalijk"
+      ],
+      "pl": [
+        "przepraszam"
+      ],
+      "sv": [
+        "ursäkta"
+      ],
+      "ja": [
+        "すみません"
+      ],
+      "ko": [
+        "실례합니다",
+        "저기요"
+      ],
+      "bar": [
+        "Entschuldigung"
+      ],
+      "swg": [
+        "Entschuldigung"
+      ],
+      "gsw": [
+        "exgüsi"
+      ],
+      "fr-x-africa": [
+        "excusez-moi",
+        "pardon"
+      ],
+      "zh-Hans": [
+        "不好意思",
+        "打扰一下"
+      ],
+      "vi": [
+        "xin lỗi"
+      ],
+      "eo": [
+        "pardonu"
+      ],
+      "tok": [
+        "o kute"
+      ],
+      "ru": [
+        "извините"
+      ],
+      "uk": [
+        "вибачте",
+        "перепрошую"
+      ],
+      "cs": [
+        "promiňte"
+      ],
+      "es-MX": [
+        "disculpe",
+        "perdón"
+      ],
+      "la": [
+        "ignōsce mihi"
+      ],
+      "pt-PT": [
+        "com licença",
+        "desculpe"
+      ],
+      "hi": [
+        "माफ़ कीजिए"
+      ],
+      "ur": [
+        "معاف کیجیے"
+      ],
+      "ne": [
+        "माफ गर्नुहोस्"
+      ],
+      "hu": [
+        "elnézést"
+      ],
+      "nb": [
+        "unnskyld"
+      ],
+      "nl-BE": [
+        "pardon",
+        "neem me niet kwalijk"
+      ],
+      "es-ES": [
+        "perdone",
+        "disculpe"
+      ],
+      "da": [
+        "undskyld"
+      ],
+      "rm": [
+        "perstgisa"
+      ],
+      "ro": [
+        "scuzați-mă"
+      ],
+      "el": [
+        "συγγνώμη",
+        "με συγχωρείτε"
+      ],
+      "sh": [
+        "oprostite",
+        "izvinite",
+        "извините"
+      ],
+      "ar": [
+        "عفوا",
+        "المعذرة"
+      ],
+      "fa": [
+        "ببخشید"
+      ],
+      "tr": [
+        "affedersiniz",
+        "pardon"
+      ],
+      "id": [
+        "permisi"
+      ],
+      "fi": [
+        "anteeksi"
+      ],
+      "is": [
+        "afsakið"
+      ],
+      "ca": [
+        "perdoni",
+        "disculpi"
+      ],
+      "gl": [
+        "desculpe",
+        "perdoe"
+      ],
+      "eu": [
+        "barkatu"
+      ],
+      "ga": [
+        "gabh mo leithscéal"
+      ],
+      "cy": [
+        "esgusodwch fi"
+      ],
+      "ka": [
+        "უკაცრავად"
+      ]
+    }
+  },
+  {
+    "id": "library",
+    "gloss": "library",
+    "type": "noun",
+    "definition": "A place that keeps books and other resources for reading or borrowing.",
+    "terms": {
+      "en": [
+        "library"
+      ],
+      "de": [
+        "Bibliothek"
+      ],
+      "fr": [
+        "bibliothèque"
+      ],
+      "es": [
+        "biblioteca"
+      ],
+      "it": [
+        "biblioteca"
+      ],
+      "pt-BR": [
+        "biblioteca"
+      ],
+      "nl": [
+        "bibliotheek"
+      ],
+      "pl": [
+        "biblioteka"
+      ],
+      "sv": [
+        "bibliotek"
+      ],
+      "ja": [
+        "図書館",
+        "としょかん"
+      ],
+      "ko": [
+        "도서관"
+      ],
+      "bar": [
+        "Bibliothek"
+      ],
+      "swg": [
+        "Bibliothek"
+      ],
+      "gsw": [
+        "Bibliothek"
+      ],
+      "fr-x-africa": [
+        "bibliothèque"
+      ],
+      "zh-Hans": [
+        "图书馆"
+      ],
+      "vi": [
+        "thư viện"
+      ],
+      "eo": [
+        "biblioteko"
+      ],
+      "tok": [
+        "tomo lipu"
+      ],
+      "ru": [
+        "библиотека"
+      ],
+      "uk": [
+        "бібліотека"
+      ],
+      "cs": [
+        "knihovna"
+      ],
+      "es-MX": [
+        "biblioteca"
+      ],
+      "la": [
+        "bibliothēca"
+      ],
+      "pt-PT": [
+        "biblioteca"
+      ],
+      "hi": [
+        "पुस्तकालय"
+      ],
+      "ur": [
+        "کتب خانہ",
+        "لائبریری"
+      ],
+      "ne": [
+        "पुस्तकालय"
+      ],
+      "hu": [
+        "könyvtár"
+      ],
+      "nb": [
+        "bibliotek"
+      ],
+      "nl-BE": [
+        "bibliotheek"
+      ],
+      "es-ES": [
+        "biblioteca"
+      ],
+      "da": [
+        "bibliotek"
+      ],
+      "rm": [
+        "biblioteca"
+      ],
+      "ro": [
+        "bibliotecă"
+      ],
+      "el": [
+        "βιβλιοθήκη"
+      ],
+      "sh": [
+        "biblioteka",
+        "knjižnica",
+        "библиотека"
+      ],
+      "ar": [
+        "مكتبة"
+      ],
+      "fa": [
+        "کتابخانه"
+      ],
+      "tr": [
+        "kütüphane"
+      ],
+      "id": [
+        "perpustakaan"
+      ],
+      "fi": [
+        "kirjasto"
+      ],
+      "is": [
+        "bókasafn"
+      ],
+      "ca": [
+        "biblioteca"
+      ],
+      "gl": [
+        "biblioteca"
+      ],
+      "eu": [
+        "liburutegi"
+      ],
+      "ga": [
+        "leabharlann"
+      ],
+      "cy": [
+        "llyfrgell"
+      ],
+      "ka": [
+        "ბიბლიოთეკა"
+      ]
+    }
+  },
+  {
+    "id": "school",
+    "gloss": "school",
+    "type": "noun",
+    "definition": "An institution where students receive instruction.",
+    "terms": {
+      "en": [
+        "school"
+      ],
+      "de": [
+        "Schule"
+      ],
+      "fr": [
+        "école"
+      ],
+      "es": [
+        "escuela"
+      ],
+      "it": [
+        "scuola"
+      ],
+      "pt-BR": [
+        "escola"
+      ],
+      "nl": [
+        "school"
+      ],
+      "pl": [
+        "szkoła"
+      ],
+      "sv": [
+        "skola"
+      ],
+      "ja": [
+        "学校",
+        "がっこう"
+      ],
+      "ko": [
+        "학교"
+      ],
+      "bar": [
+        "Schui"
+      ],
+      "swg": [
+        "Schual"
+      ],
+      "gsw": [
+        "Schuel"
+      ],
+      "fr-x-africa": [
+        "école"
+      ],
+      "zh-Hans": [
+        "学校"
+      ],
+      "vi": [
+        "trường học"
+      ],
+      "eo": [
+        "lernejo"
+      ],
+      "tok": [
+        "tomo sona"
+      ],
+      "ru": [
+        "школа"
+      ],
+      "uk": [
+        "школа"
+      ],
+      "cs": [
+        "škola"
+      ],
+      "es-MX": [
+        "escuela"
+      ],
+      "la": [
+        "schola",
+        "lūdus"
+      ],
+      "pt-PT": [
+        "escola"
+      ],
+      "hi": [
+        "स्कूल",
+        "विद्यालय"
+      ],
+      "ur": [
+        "اسکول"
+      ],
+      "ne": [
+        "विद्यालय",
+        "स्कुल"
+      ],
+      "hu": [
+        "iskola"
+      ],
+      "nb": [
+        "skole"
+      ],
+      "nl-BE": [
+        "school"
+      ],
+      "es-ES": [
+        "escuela"
+      ],
+      "da": [
+        "skole"
+      ],
+      "rm": [
+        "scola"
+      ],
+      "ro": [
+        "școală"
+      ],
+      "el": [
+        "σχολείο"
+      ],
+      "sh": [
+        "škola",
+        "школа"
+      ],
+      "ar": [
+        "مدرسة"
+      ],
+      "fa": [
+        "مدرسه"
+      ],
+      "tr": [
+        "okul"
+      ],
+      "id": [
+        "sekolah"
+      ],
+      "fi": [
+        "koulu"
+      ],
+      "is": [
+        "skóli"
+      ],
+      "ca": [
+        "escola"
+      ],
+      "gl": [
+        "escola"
+      ],
+      "eu": [
+        "eskola"
+      ],
+      "ga": [
+        "scoil"
+      ],
+      "cy": [
+        "ysgol"
+      ],
+      "ka": [
+        "სკოლა"
+      ]
+    }
+  },
+  {
+    "id": "letter",
+    "gloss": "letter",
+    "type": "noun",
+    "definition": "A written message addressed to someone, especially one sent by post.",
+    "terms": {
+      "en": [
+        "letter"
+      ],
+      "de": [
+        "Brief"
+      ],
+      "fr": [
+        "lettre"
+      ],
+      "es": [
+        "carta"
+      ],
+      "it": [
+        "lettera"
+      ],
+      "pt-BR": [
+        "carta"
+      ],
+      "nl": [
+        "brief"
+      ],
+      "pl": [
+        "list"
+      ],
+      "sv": [
+        "brev"
+      ],
+      "ja": [
+        "手紙",
+        "てがみ"
+      ],
+      "ko": [
+        "편지"
+      ],
+      "bar": [
+        "Briaf"
+      ],
+      "swg": [
+        "Briaf"
+      ],
+      "gsw": [
+        "Brief"
+      ],
+      "fr-x-africa": [
+        "lettre"
+      ],
+      "zh-Hans": [
+        "信"
+      ],
+      "vi": [
+        "thư",
+        "bức thư"
+      ],
+      "eo": [
+        "letero"
+      ],
+      "tok": [
+        "lipu toki"
+      ],
+      "ru": [
+        "письмо"
+      ],
+      "uk": [
+        "лист"
+      ],
+      "cs": [
+        "dopis"
+      ],
+      "es-MX": [
+        "carta"
+      ],
+      "la": [
+        "epistula"
+      ],
+      "pt-PT": [
+        "carta"
+      ],
+      "hi": [
+        "चिट्ठी",
+        "पत्र"
+      ],
+      "ur": [
+        "خط"
+      ],
+      "ne": [
+        "चिठी",
+        "पत्र"
+      ],
+      "hu": [
+        "levél"
+      ],
+      "nb": [
+        "brev"
+      ],
+      "nl-BE": [
+        "brief"
+      ],
+      "es-ES": [
+        "carta"
+      ],
+      "da": [
+        "brev"
+      ],
+      "rm": [
+        "brev"
+      ],
+      "ro": [
+        "scrisoare"
+      ],
+      "el": [
+        "γράμμα",
+        "επιστολή"
+      ],
+      "sh": [
+        "pismo",
+        "писмо"
+      ],
+      "ar": [
+        "رسالة"
+      ],
+      "fa": [
+        "نامه"
+      ],
+      "tr": [
+        "mektup"
+      ],
+      "id": [
+        "surat"
+      ],
+      "fi": [
+        "kirje"
+      ],
+      "is": [
+        "bréf"
+      ],
+      "ca": [
+        "carta"
+      ],
+      "gl": [
+        "carta"
+      ],
+      "eu": [
+        "gutun"
+      ],
+      "ga": [
+        "litir"
+      ],
+      "cy": [
+        "llythyr"
+      ],
+      "ka": [
+        "წერილი"
+      ]
+    }
+  },
+  {
+    "id": "morning",
+    "gloss": "morning",
+    "type": "noun",
+    "definition": "The early part of the day, up to about noon.",
+    "terms": {
+      "en": [
+        "morning"
+      ],
+      "de": [
+        "Morgen"
+      ],
+      "fr": [
+        "matin"
+      ],
+      "es": [
+        "mañana"
+      ],
+      "it": [
+        "mattina"
+      ],
+      "pt-BR": [
+        "manhã"
+      ],
+      "nl": [
+        "ochtend"
+      ],
+      "pl": [
+        "ranek",
+        "poranek"
+      ],
+      "sv": [
+        "morgon"
+      ],
+      "ja": [
+        "朝",
+        "あさ"
+      ],
+      "ko": [
+        "아침"
+      ],
+      "bar": [
+        "Moing"
+      ],
+      "swg": [
+        "Morga"
+      ],
+      "gsw": [
+        "Morge"
+      ],
+      "fr-x-africa": [
+        "matin"
+      ],
+      "zh-Hans": [
+        "早上"
+      ],
+      "vi": [
+        "buổi sáng"
+      ],
+      "eo": [
+        "mateno"
+      ],
+      "tok": [
+        "open suno"
+      ],
+      "ru": [
+        "утро"
+      ],
+      "uk": [
+        "ранок"
+      ],
+      "cs": [
+        "ráno"
+      ],
+      "es-MX": [
+        "mañana"
+      ],
+      "la": [
+        "māne"
+      ],
+      "pt-PT": [
+        "manhã"
+      ],
+      "hi": [
+        "सुबह"
+      ],
+      "ur": [
+        "صبح"
+      ],
+      "ne": [
+        "बिहान"
+      ],
+      "hu": [
+        "reggel"
+      ],
+      "nb": [
+        "morgen"
+      ],
+      "nl-BE": [
+        "ochtend"
+      ],
+      "es-ES": [
+        "mañana"
+      ],
+      "da": [
+        "morgen"
+      ],
+      "rm": [
+        "damaun"
+      ],
+      "ro": [
+        "dimineață"
+      ],
+      "el": [
+        "πρωί"
+      ],
+      "sh": [
+        "jutro",
+        "јутро"
+      ],
+      "ar": [
+        "صباح"
+      ],
+      "fa": [
+        "صبح"
+      ],
+      "tr": [
+        "sabah"
+      ],
+      "id": [
+        "pagi"
+      ],
+      "fi": [
+        "aamu"
+      ],
+      "is": [
+        "morgunn"
+      ],
+      "ca": [
+        "matí"
+      ],
+      "gl": [
+        "mañá"
+      ],
+      "eu": [
+        "goiz"
+      ],
+      "ga": [
+        "maidin"
+      ],
+      "cy": [
+        "bore"
+      ],
+      "ka": [
+        "დილა"
+      ]
+    }
+  },
+  {
+    "id": "evening",
+    "gloss": "evening",
+    "type": "noun",
+    "definition": "The later part of the day around and after sunset, before night.",
+    "terms": {
+      "en": [
+        "evening"
+      ],
+      "de": [
+        "Abend"
+      ],
+      "fr": [
+        "soir",
+        "soirée"
+      ],
+      "es": [
+        "tarde",
+        "noche"
+      ],
+      "it": [
+        "sera"
+      ],
+      "pt-BR": [
+        "fim de tarde",
+        "noite"
+      ],
+      "nl": [
+        "avond"
+      ],
+      "pl": [
+        "wieczór"
+      ],
+      "sv": [
+        "kväll"
+      ],
+      "ja": [
+        "夕方",
+        "ゆうがた"
+      ],
+      "ko": [
+        "저녁"
+      ],
+      "bar": [
+        "Obnd"
+      ],
+      "swg": [
+        "Obed"
+      ],
+      "gsw": [
+        "Aabig"
+      ],
+      "fr-x-africa": [
+        "soir",
+        "soirée"
+      ],
+      "zh-Hans": [
+        "晚上",
+        "傍晚"
+      ],
+      "vi": [
+        "buổi tối"
+      ],
+      "eo": [
+        "vespero"
+      ],
+      "tok": [
+        "pini suno"
+      ],
+      "ru": [
+        "вечер"
+      ],
+      "uk": [
+        "вечір"
+      ],
+      "cs": [
+        "večer"
+      ],
+      "es-MX": [
+        "tarde",
+        "noche"
+      ],
+      "la": [
+        "vesper"
+      ],
+      "pt-PT": [
+        "fim da tarde",
+        "noite"
+      ],
+      "hi": [
+        "शाम"
+      ],
+      "ur": [
+        "شام"
+      ],
+      "ne": [
+        "साँझ"
+      ],
+      "hu": [
+        "este"
+      ],
+      "nb": [
+        "kveld"
+      ],
+      "nl-BE": [
+        "avond"
+      ],
+      "es-ES": [
+        "tarde",
+        "noche"
+      ],
+      "da": [
+        "aften"
+      ],
+      "rm": [
+        "saira"
+      ],
+      "ro": [
+        "seară"
+      ],
+      "el": [
+        "βράδυ"
+      ],
+      "sh": [
+        "večer",
+        "veče",
+        "вече"
+      ],
+      "ar": [
+        "مساء"
+      ],
+      "fa": [
+        "عصر"
+      ],
+      "tr": [
+        "akşam"
+      ],
+      "id": [
+        "petang",
+        "malam"
+      ],
+      "fi": [
+        "ilta"
+      ],
+      "is": [
+        "kvöld"
+      ],
+      "ca": [
+        "vespre"
+      ],
+      "gl": [
+        "serán",
+        "tardiña"
+      ],
+      "eu": [
+        "arrats",
+        "iluntze"
+      ],
+      "ga": [
+        "tráthnóna"
+      ],
+      "cy": [
+        "noswaith"
+      ],
+      "ka": [
+        "საღამო"
+      ]
+    }
+  },
+  {
+    "id": "bus",
+    "gloss": "bus",
+    "type": "noun",
+    "definition": "A road vehicle used to carry a number of passengers, often along a regular route.",
+    "terms": {
+      "en": [
+        "bus"
+      ],
+      "de": [
+        "Bus"
+      ],
+      "fr": [
+        "bus",
+        "autobus"
+      ],
+      "es": [
+        "autobús"
+      ],
+      "it": [
+        "autobus"
+      ],
+      "pt-BR": [
+        "ônibus"
+      ],
+      "nl": [
+        "bus"
+      ],
+      "pl": [
+        "autobus"
+      ],
+      "sv": [
+        "buss"
+      ],
+      "ja": [
+        "バス"
+      ],
+      "ko": [
+        "버스"
+      ],
+      "bar": [
+        "Bus"
+      ],
+      "swg": [
+        "Bus"
+      ],
+      "gsw": [
+        "Bus"
+      ],
+      "fr-x-africa": [
+        "bus",
+        "autobus"
+      ],
+      "zh-Hans": [
+        "公共汽车",
+        "公交车"
+      ],
+      "vi": [
+        "xe buýt"
+      ],
+      "eo": [
+        "buso"
+      ],
+      "ru": [
+        "автобус"
+      ],
+      "uk": [
+        "автобус"
+      ],
+      "cs": [
+        "autobus"
+      ],
+      "es-MX": [
+        "camión",
+        "autobús"
+      ],
+      "pt-PT": [
+        "autocarro"
+      ],
+      "hi": [
+        "बस"
+      ],
+      "ur": [
+        "بس"
+      ],
+      "ne": [
+        "बस"
+      ],
+      "hu": [
+        "busz"
+      ],
+      "nb": [
+        "buss"
+      ],
+      "nl-BE": [
+        "bus"
+      ],
+      "es-ES": [
+        "autobús"
+      ],
+      "da": [
+        "bus"
+      ],
+      "rm": [
+        "bus"
+      ],
+      "ro": [
+        "autobuz"
+      ],
+      "el": [
+        "λεωφορείο"
+      ],
+      "sh": [
+        "autobus",
+        "аутобус"
+      ],
+      "ar": [
+        "حافلة"
+      ],
+      "fa": [
+        "اتوبوس"
+      ],
+      "tr": [
+        "otobüs"
+      ],
+      "id": [
+        "bus"
+      ],
+      "fi": [
+        "bussi",
+        "linja-auto"
+      ],
+      "is": [
+        "strætó",
+        "strætisvagn"
+      ],
+      "ca": [
+        "autobús",
+        "bus"
+      ],
+      "gl": [
+        "autobús"
+      ],
+      "eu": [
+        "autobus"
+      ],
+      "ga": [
+        "bus"
+      ],
+      "cy": [
+        "bws"
+      ],
+      "ka": [
+        "ავტობუსი"
+      ]
+    }
+  },
+  {
+    "id": "train",
+    "gloss": "train",
+    "type": "noun",
+    "definition": "A rail vehicle or connected set of vehicles that carries passengers or goods.",
+    "terms": {
+      "en": [
+        "train"
+      ],
+      "de": [
+        "Zug"
+      ],
+      "fr": [
+        "train"
+      ],
+      "es": [
+        "tren"
+      ],
+      "it": [
+        "treno"
+      ],
+      "pt-BR": [
+        "trem"
+      ],
+      "nl": [
+        "trein"
+      ],
+      "pl": [
+        "pociąg"
+      ],
+      "sv": [
+        "tåg"
+      ],
+      "ja": [
+        "電車",
+        "でんしゃ",
+        "列車",
+        "れっしゃ"
+      ],
+      "ko": [
+        "기차"
+      ],
+      "bar": [
+        "Zug"
+      ],
+      "swg": [
+        "Zug"
+      ],
+      "gsw": [
+        "Zug"
+      ],
+      "fr-x-africa": [
+        "train"
+      ],
+      "zh-Hans": [
+        "火车"
+      ],
+      "vi": [
+        "tàu hỏa"
+      ],
+      "eo": [
+        "trajno"
+      ],
+      "ru": [
+        "поезд"
+      ],
+      "uk": [
+        "поїзд",
+        "потяг"
+      ],
+      "cs": [
+        "vlak"
+      ],
+      "es-MX": [
+        "tren"
+      ],
+      "pt-PT": [
+        "comboio"
+      ],
+      "hi": [
+        "रेलगाड़ी",
+        "ट्रेन"
+      ],
+      "ur": [
+        "ریل گاڑی",
+        "ٹرین"
+      ],
+      "ne": [
+        "रेल"
+      ],
+      "hu": [
+        "vonat"
+      ],
+      "nb": [
+        "tog"
+      ],
+      "nl-BE": [
+        "trein"
+      ],
+      "es-ES": [
+        "tren"
+      ],
+      "da": [
+        "tog"
+      ],
+      "rm": [
+        "tren"
+      ],
+      "ro": [
+        "tren"
+      ],
+      "el": [
+        "τρένο"
+      ],
+      "sh": [
+        "vlak",
+        "voz",
+        "воз"
+      ],
+      "ar": [
+        "قطار"
+      ],
+      "fa": [
+        "قطار"
+      ],
+      "tr": [
+        "tren"
+      ],
+      "id": [
+        "kereta api"
+      ],
+      "fi": [
+        "juna"
+      ],
+      "is": [
+        "lest"
+      ],
+      "ca": [
+        "tren"
+      ],
+      "gl": [
+        "tren"
+      ],
+      "eu": [
+        "tren"
+      ],
+      "ga": [
+        "traein"
+      ],
+      "cy": [
+        "trên"
+      ],
+      "ka": [
+        "მატარებელი"
+      ]
+    }
+  },
+  {
+    "id": "listen",
+    "gloss": "listen",
+    "type": "verb",
+    "definition": "To pay attention to a sound or what someone is saying.",
+    "terms": {
+      "en": [
+        "listen"
+      ],
+      "de": [
+        "zuhören"
+      ],
+      "fr": [
+        "écouter"
+      ],
+      "es": [
+        "escuchar"
+      ],
+      "it": [
+        "ascoltare"
+      ],
+      "pt-BR": [
+        "escutar"
+      ],
+      "nl": [
+        "luisteren"
+      ],
+      "pl": [
+        "słuchać"
+      ],
+      "sv": [
+        "lyssna"
+      ],
+      "ja": [
+        "聞く",
+        "きく"
+      ],
+      "ko": [
+        "듣다"
+      ],
+      "bar": [
+        "zuahean"
+      ],
+      "swg": [
+        "zuhöra"
+      ],
+      "gsw": [
+        "zuelose"
+      ],
+      "fr-x-africa": [
+        "écouter"
+      ],
+      "zh-Hans": [
+        "听"
+      ],
+      "vi": [
+        "nghe",
+        "lắng nghe"
+      ],
+      "eo": [
+        "aŭskulti"
+      ],
+      "tok": [
+        "kute"
+      ],
+      "ru": [
+        "слушать"
+      ],
+      "uk": [
+        "слухати"
+      ],
+      "cs": [
+        "poslouchat"
+      ],
+      "es-MX": [
+        "escuchar"
+      ],
+      "la": [
+        "auscultāre"
+      ],
+      "pt-PT": [
+        "escutar",
+        "ouvir"
+      ],
+      "hi": [
+        "सुनना"
+      ],
+      "ur": [
+        "سننا"
+      ],
+      "ne": [
+        "सुन्नु"
+      ],
+      "hu": [
+        "hallgat"
+      ],
+      "nb": [
+        "lytte"
+      ],
+      "nl-BE": [
+        "luisteren"
+      ],
+      "es-ES": [
+        "escuchar"
+      ],
+      "da": [
+        "lytte"
+      ],
+      "rm": [
+        "tadlar"
+      ],
+      "ro": [
+        "a asculta"
+      ],
+      "el": [
+        "ακούω"
+      ],
+      "sh": [
+        "slušati",
+        "слушати"
+      ],
+      "ar": [
+        "استمع"
+      ],
+      "fa": [
+        "گوش دادن"
+      ],
+      "tr": [
+        "dinlemek"
+      ],
+      "id": [
+        "mendengarkan"
+      ],
+      "fi": [
+        "kuunnella"
+      ],
+      "is": [
+        "hlusta"
+      ],
+      "ca": [
+        "escoltar"
+      ],
+      "gl": [
+        "escoitar"
+      ],
+      "eu": [
+        "entzun"
+      ],
+      "ga": [
+        "éist"
+      ],
+      "cy": [
+        "gwrando"
+      ],
+      "ka": [
+        "მოსმენა"
+      ]
+    }
+  },
+  {
+    "id": "understand",
+    "gloss": "understand",
+    "type": "verb",
+    "definition": "To grasp the sense of what is said, written, or shown.",
+    "terms": {
+      "en": [
+        "understand"
+      ],
+      "de": [
+        "verstehen"
+      ],
+      "fr": [
+        "comprendre"
+      ],
+      "es": [
+        "entender",
+        "comprender"
+      ],
+      "it": [
+        "capire",
+        "comprendere"
+      ],
+      "pt-BR": [
+        "entender",
+        "compreender"
+      ],
+      "nl": [
+        "begrijpen"
+      ],
+      "pl": [
+        "rozumieć"
+      ],
+      "sv": [
+        "förstå"
+      ],
+      "ja": [
+        "分かる",
+        "わかる"
+      ],
+      "ko": [
+        "이해하다"
+      ],
+      "bar": [
+        "vasteh"
+      ],
+      "swg": [
+        "verstanda"
+      ],
+      "gsw": [
+        "verstaa"
+      ],
+      "fr-x-africa": [
+        "comprendre"
+      ],
+      "zh-Hans": [
+        "懂",
+        "理解"
+      ],
+      "vi": [
+        "hiểu"
+      ],
+      "eo": [
+        "kompreni"
+      ],
+      "tok": [
+        "sona"
+      ],
+      "ru": [
+        "понимать"
+      ],
+      "uk": [
+        "розуміти"
+      ],
+      "cs": [
+        "rozumět"
+      ],
+      "es-MX": [
+        "entender",
+        "comprender"
+      ],
+      "la": [
+        "intellegere"
+      ],
+      "pt-PT": [
+        "perceber",
+        "compreender"
+      ],
+      "hi": [
+        "समझना"
+      ],
+      "ur": [
+        "سمجھنا"
+      ],
+      "ne": [
+        "बुझ्नु"
+      ],
+      "hu": [
+        "ért"
+      ],
+      "nb": [
+        "forstå"
+      ],
+      "nl-BE": [
+        "begrijpen"
+      ],
+      "es-ES": [
+        "entender",
+        "comprender"
+      ],
+      "da": [
+        "forstå"
+      ],
+      "rm": [
+        "chapir"
+      ],
+      "ro": [
+        "a înțelege"
+      ],
+      "el": [
+        "καταλαβαίνω"
+      ],
+      "sh": [
+        "razumjeti",
+        "razumeti",
+        "разумети"
+      ],
+      "ar": [
+        "فهم"
+      ],
+      "fa": [
+        "فهمیدن"
+      ],
+      "tr": [
+        "anlamak"
+      ],
+      "id": [
+        "mengerti",
+        "memahami"
+      ],
+      "fi": [
+        "ymmärtää"
+      ],
+      "is": [
+        "skilja"
+      ],
+      "ca": [
+        "entendre"
+      ],
+      "gl": [
+        "entender",
+        "comprender"
+      ],
+      "eu": [
+        "ulertu"
+      ],
+      "ga": [
+        "tuig"
+      ],
+      "cy": [
+        "deall"
+      ],
+      "ka": [
+        "გაგება"
+      ]
+    }
+  },
+  {
+    "id": "answer",
+    "gloss": "answer",
+    "type": "verb",
+    "definition": "To reply when someone asks a question or speaks to you.",
+    "terms": {
+      "en": [
+        "answer"
+      ],
+      "de": [
+        "antworten"
+      ],
+      "fr": [
+        "répondre"
+      ],
+      "es": [
+        "responder",
+        "contestar"
+      ],
+      "it": [
+        "rispondere"
+      ],
+      "pt-BR": [
+        "responder"
+      ],
+      "nl": [
+        "antwoorden"
+      ],
+      "pl": [
+        "odpowiadać",
+        "odpowiedzieć"
+      ],
+      "sv": [
+        "svara"
+      ],
+      "ja": [
+        "答える",
+        "こたえる"
+      ],
+      "ko": [
+        "대답하다"
+      ],
+      "bar": [
+        "antwortn"
+      ],
+      "swg": [
+        "antworta"
+      ],
+      "gsw": [
+        "antworte"
+      ],
+      "fr-x-africa": [
+        "répondre"
+      ],
+      "zh-Hans": [
+        "回答"
+      ],
+      "vi": [
+        "trả lời"
+      ],
+      "eo": [
+        "respondi"
+      ],
+      "tok": [
+        "toki sin"
+      ],
+      "ru": [
+        "отвечать",
+        "ответить"
+      ],
+      "uk": [
+        "відповідати",
+        "відповісти"
+      ],
+      "cs": [
+        "odpovídat",
+        "odpovědět"
+      ],
+      "es-MX": [
+        "contestar",
+        "responder"
+      ],
+      "la": [
+        "respondēre"
+      ],
+      "pt-PT": [
+        "responder"
+      ],
+      "hi": [
+        "जवाब देना"
+      ],
+      "ur": [
+        "جواب دینا"
+      ],
+      "ne": [
+        "जवाफ दिनु"
+      ],
+      "hu": [
+        "válaszol"
+      ],
+      "nb": [
+        "svare"
+      ],
+      "nl-BE": [
+        "antwoorden"
+      ],
+      "es-ES": [
+        "responder",
+        "contestar"
+      ],
+      "da": [
+        "svare"
+      ],
+      "rm": [
+        "respunder"
+      ],
+      "ro": [
+        "a răspunde"
+      ],
+      "el": [
+        "απαντώ",
+        "απαντάω"
+      ],
+      "sh": [
+        "odgovoriti",
+        "odgovarati",
+        "одговорити"
+      ],
+      "ar": [
+        "أجاب"
+      ],
+      "fa": [
+        "جواب دادن"
+      ],
+      "tr": [
+        "cevap vermek",
+        "yanıtlamak"
+      ],
+      "id": [
+        "menjawab"
+      ],
+      "fi": [
+        "vastata"
+      ],
+      "is": [
+        "svara"
+      ],
+      "ca": [
+        "respondre",
+        "contestar"
+      ],
+      "gl": [
+        "responder",
+        "contestar"
+      ],
+      "eu": [
+        "erantzun"
+      ],
+      "ga": [
+        "freagair"
+      ],
+      "cy": [
+        "ateb"
+      ],
+      "ka": [
+        "პასუხის გაცემა"
+      ]
+    }
+  },
+  {
+    "id": "my-name-is",
+    "gloss": "my name is",
+    "type": "expression",
+    "definition": "A formula used to give your name when introducing yourself.",
+    "terms": {
+      "en": [
+        "my name is"
+      ],
+      "ca": [
+        "em dic"
+      ],
+      "gl": [
+        "chámome"
+      ],
+      "eu": [
+        "nire izena … da"
+      ],
+      "ga": [
+        "is mise"
+      ],
+      "cy": [
+        "… dw i"
+      ],
+      "ka": [
+        "მე მქვია"
+      ],
+      "de": [
+        "ich heiße"
+      ],
+      "fr": [
+        "je m’appelle"
+      ],
+      "swg": [
+        "i heiß"
+      ],
+      "eo": [
+        "mi nomiĝas"
+      ]
+    }
+  },
+  {
+    "id": "where-are-you",
+    "gloss": "where are you?",
+    "type": "question",
+    "definition": "A question asking for the listener’s present location.",
+    "terms": {
+      "en": [
+        "where are you?"
+      ],
+      "eu": [
+        "non zaude?"
+      ],
+      "ka": [
+        "სად ხარ?"
+      ],
+      "ca": [
+        "on ets?"
+      ],
+      "gl": [
+        "onde estás?"
+      ],
+      "cy": [
+        "ble wyt ti?"
+      ],
+      "ga": [
+        "cá bhfuil tú?"
+      ],
+      "hi": [
+        "आप कहाँ हैं?"
+      ],
+      "ja": [
+        "どこにいますか"
+      ],
+      "ko": [
+        "어디에 있어요?"
+      ]
+    }
+  },
+  {
+    "id": "good-morning",
+    "gloss": "good morning",
+    "type": "greeting",
+    "definition": "A greeting used when meeting someone during the morning.",
+    "terms": {
+      "en": [
+        "good morning"
+      ],
+      "ca": [
+        "bon dia"
+      ],
+      "gl": [
+        "bos días"
+      ],
+      "eu": [
+        "egun on"
+      ],
+      "cy": [
+        "bore da"
+      ],
+      "ga": [
+        "maidin mhaith"
+      ],
+      "ka": [
+        "დილა მშვიდობისა"
+      ],
+      "de": [
+        "guten Morgen"
+      ],
+      "gsw": [
+        "guete Morge"
+      ],
+      "it": [
+        "buongiorno"
+      ],
+      "fr": [
+        "bonjour"
+      ],
+      "eo": [
+        "bonan matenon"
+      ],
+      "id": [
+        "selamat pagi"
+      ]
+    }
+  },
+  {
+    "id": "go-together",
+    "gloss": "go together",
+    "type": "expression",
+    "definition": "To travel somewhere in company, at the same time.",
+    "terms": {
+      "en": [
+        "go together"
+      ],
+      "ka": [
+        "ერთად წასვლა"
+      ],
+      "cy": [
+        "mynd gyda’n gilydd",
+        "efo’n gilydd"
+      ],
+      "ga": [
+        "dul le chéile"
+      ],
+      "ca": [
+        "anar junts",
+        "anar juntes"
+      ],
+      "gl": [
+        "ir xuntos",
+        "ir xuntas"
+      ],
+      "eu": [
+        "elkarrekin joan"
+      ],
+      "es": [
+        "ir juntos",
+        "ir juntas"
+      ],
+      "eo": [
+        "iri kune"
+      ]
+    }
+  },
+  {
+    "id": "want-coffee",
+    "gloss": "would like",
+    "type": "polite request",
+    "definition": "A softened way to ask for something or say what you would like.",
+    "terms": {
+      "en": [
+        "would like"
+      ],
+      "bar": [
+        "i hätt gern"
+      ],
+      "swg": [
+        "i hätt gern"
+      ],
+      "gsw": [
+        "ich hett gärn"
+      ],
+      "de": [
+        "ich hätte gern"
+      ],
+      "fr": [
+        "je voudrais"
+      ],
+      "nl": [
+        "ik zou graag willen"
+      ],
+      "nl-BE": [
+        "ik zou graag willen"
+      ]
+    }
+  },
+  {
+    "id": "maquis",
+    "gloss": "open-air restaurant",
+    "type": "regional noun",
+    "definition": "A casual restaurant or bar in Côte d’Ivoire serving food and drinks.",
+    "terms": {
+      "en": [
+        "open-air restaurant"
+      ],
+      "fr-x-africa": [
+        "maquis"
+      ]
+    }
+  },
+  {
+    "id": "car-rapide",
+    "gloss": "Dakar minibus",
+    "type": "regional noun",
+    "definition": "A brightly decorated minibus traditionally used for public transport in Dakar.",
+    "terms": {
+      "en": [
+        "Dakar minibus"
+      ],
+      "fr-x-africa": [
+        "car rapide"
+      ]
+    }
+  },
+  {
+    "id": "street-market",
+    "gloss": "street market",
+    "type": "regional noun",
+    "definition": "A street market that can take place on a regular schedule.",
+    "terms": {
+      "en": [
+        "street market"
+      ],
+      "es-MX": [
+        "tianguis"
+      ],
+      "it": [
+        "mercato di strada"
+      ],
+      "de": [
+        "Straßenmarkt"
+      ]
+    }
+  },
+  {
+    "id": "familiar-plural",
+    "gloss": "you (familiar plural)",
+    "type": "pronoun",
+    "definition": "Used to address two or more people familiarly in much of Spain.",
+    "terms": {
+      "en": [
+        "you (familiar plural)"
+      ],
+      "es-ES": [
+        "vosotros",
+        "vosotras"
+      ]
+    }
+  },
+  {
+    "id": "feel-like",
+    "gloss": "feel like",
+    "type": "expression",
+    "definition": "Used when someone has the desire or appetite to do something.",
+    "terms": {
+      "en": [
+        "feel like"
+      ],
+      "nl-BE": [
+        "goesting hebben"
+      ],
+      "nl": [
+        "zin hebben"
+      ],
+      "de": [
+        "Lust haben"
+      ],
+      "fr": [
+        "avoir envie"
+      ]
+    }
+  },
+  {
+    "id": "wait-a-moment",
+    "gloss": "wait a moment",
+    "type": "request",
+    "definition": "A request for someone to wait briefly before continuing.",
+    "terms": {
+      "en": [
+        "wait a moment"
+      ],
+      "ja": [
+        "ちょっと待ってください"
+      ],
+      "ko": [
+        "잠깐만 기다려 주세요"
+      ],
+      "zh-Hans": [
+        "请等一下"
+      ],
+      "eo": [
+        "bonvolu atendi"
+      ],
+      "de": [
+        "warte kurz"
+      ],
+      "fr": [
+        "attendez un instant"
+      ],
+      "ar": [
+        "انتظر لحظة"
+      ],
+      "id": [
+        "tunggu sebentar"
+      ]
+    }
+  },
+  {
+    "id": "no-longer",
+    "gloss": "no longer",
+    "type": "time",
+    "definition": "Signals that a situation which used to be true is now over.",
+    "terms": {
+      "en": [
+        "no longer"
+      ],
+      "de": [
+        "nicht mehr"
+      ],
+      "bar": [
+        "nimma"
+      ],
+      "swg": [
+        "nimmer"
+      ],
+      "gsw": [
+        "nümme"
+      ],
+      "fr": [
+        "ne … plus"
+      ],
+      "it": [
+        "non … più"
+      ],
+      "hi": [
+        "अब नहीं"
+      ]
+    }
+  },
+  {
+    "id": "because",
+    "gloss": "because",
+    "type": "conjunction",
+    "definition": "Introduces a reason for the situation described.",
+    "terms": {
+      "en": [
+        "because"
+      ],
+      "eo": [
+        "ĉar"
+      ],
+      "tok": [
+        "tan ni:"
+      ],
+      "fr": [
+        "parce que"
+      ],
+      "la": [
+        "quia"
+      ],
+      "sv": [
+        "eftersom"
+      ],
+      "de": [
+        "weil"
+      ],
+      "swg": [
+        "weil"
+      ],
+      "fi": [
+        "koska"
+      ],
+      "is": [
+        "af því að"
+      ],
+      "id": [
+        "karena"
+      ],
+      "fa": [
+        "چون"
+      ],
+      "ar": [
+        "لأنّ"
+      ]
+    }
+  },
+  {
+    "id": "not-yet",
+    "gloss": "not yet",
+    "type": "time",
+    "definition": "Indicates that an expected action or change has still to happen.",
+    "terms": {
+      "en": [
+        "not yet"
+      ],
+      "rm": [
+        "anc betg"
+      ],
+      "de": [
+        "noch nicht"
+      ],
+      "nl": [
+        "nog niet"
+      ],
+      "nl-BE": [
+        "nog niet"
+      ],
+      "nb": [
+        "ikke ennå"
+      ],
+      "fi": [
+        "ei vielä"
+      ],
+      "id": [
+        "belum"
+      ],
+      "hi": [
+        "अभी तक नहीं"
+      ],
+      "ur": [
+        "ابھی تک نہیں"
+      ]
+    }
+  },
+  {
+    "id": "right-away",
+    "gloss": "right away",
+    "type": "time",
+    "definition": "Immediately, with no intentional delay.",
+    "terms": {
+      "en": [
+        "right away",
+        "immediately"
+      ],
+      "la": [
+        "statim"
+      ],
+      "eo": [
+        "tuj"
+      ],
+      "sv": [
+        "genast"
+      ],
+      "cs": [
+        "hned"
+      ],
+      "ru": [
+        "сразу"
+      ],
+      "uk": [
+        "відразу"
+      ],
+      "swg": [
+        "gloi"
+      ]
+    }
+  },
+  {
+    "id": "what-name",
+    "gloss": "what is your name?",
+    "type": "question",
+    "definition": "A question used to find out the name of the person being addressed.",
+    "terms": {
+      "en": [
+        "what is your name?"
+      ],
+      "fr": [
+        "comment vous appelez-vous ?"
+      ],
+      "de": [
+        "wie heißen Sie?"
+      ],
+      "ja": [
+        "お名前は何ですか"
+      ],
+      "hi": [
+        "आपका नाम क्या है?"
+      ],
+      "ur": [
+        "آپ کا نام کیا ہے؟"
+      ],
+      "ne": [
+        "तपाईंको नाम के हो?"
+      ],
+      "tr": [
+        "adınız ne?"
+      ],
+      "fa": [
+        "اسم شما چیست؟"
+      ],
+      "ar": [
+        "ما اسمك؟"
+      ]
+    }
+  }
+]

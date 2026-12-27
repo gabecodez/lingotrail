@@ -1,0 +1,1602 @@
+{
+  "units": [
+    {
+      "title": "Letters and introductions",
+      "level": "A1",
+      "lessons": [
+        {
+          "id": "path-introductions",
+          "name": "Say hello and give your name",
+          "summary": "Use Dobrý den and Jmenuji se.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Dobrý den suits a polite encounter. Ahoj works among people on familiar terms. Jmenuji se and jmenuju se both give your name. Use vy for a polite singular or plural listener.",
+              "examples": [
+                [
+                  "Dobrý den, jmenuji se Jana.",
+                  "Good day, my name is Jana."
+                ],
+                [
+                  "Ahoj, já jsem Petr.",
+                  "Hi, I’m Petr."
+                ],
+                [
+                  "Jak se jmenujete?",
+                  "What is your name? (polite)"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which question is polite?",
+            "choices": [
+              "Jak se jmenuješ?",
+              "Jak se jmenujete?",
+              "Jmenuji se Jana."
+            ],
+            "answer": 1,
+            "explanation": "Jmenujete is the form for vy."
+          },
+          "practice": "Introduce yourself politely and then try a familiar introduction."
+        },
+        {
+          "id": "path-read-czech-diacritics",
+          "name": "Read Czech accents and hooks",
+          "summary": "Distinguish vowel length from consonant spelling.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Marks such as á and ů indicate vowel length. A háček changes the consonant represented by letters such as č, š, and ž. Standard Czech stress usually falls on the first syllable.",
+              "examples": [
+                [
+                  "rada / ráda",
+                  "advice / glad (feminine)"
+                ],
+                [
+                  "čaj",
+                  "tea"
+                ],
+                [
+                  "dům",
+                  "house"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which spelling contains a long vowel?",
+            "choices": [
+              "dům",
+              "čaj",
+              "rada"
+            ],
+            "answer": 0,
+            "explanation": "Ů marks a long u sound."
+          },
+          "practice": "Write the three examples and name the mark on each relevant letter."
+        }
+      ]
+    },
+    {
+      "title": "Everyday Czech",
+      "level": "A1",
+      "lessons": [
+        {
+          "id": "path-use-byt",
+          "name": "Use jsem, jsi, and jste",
+          "summary": "Use the forms of být for common introductions and questions.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Být is “to be.” Learn já jsem, ty jsi, and vy jste. Czech often omits a subject pronoun when it is clear from the form and context.",
+              "examples": [
+                [
+                  "Jsem doma.",
+                  "I’m at home."
+                ],
+                [
+                  "Jsi připravený?",
+                  "Are you ready? (familiar, to a man)"
+                ],
+                [
+                  "Jste tady poprvé?",
+                  "Are you here for the first time? (polite or plural)"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which form belongs to vy?",
+            "choices": [
+              "jsem",
+              "jsi",
+              "jste"
+            ],
+            "answer": 2,
+            "explanation": "Vy takes jste."
+          },
+          "practice": "Say where you are and ask whether someone is here for the first time."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "A1",
+      "lessons": [
+        {
+          "id": "path-practice-pack-three-everyday-items",
+          "name": "Recognize everyday items",
+          "summary": "Match common words to objects you could carry or use today.",
+          "sections": [
+            {
+              "title": "Vocabulary in this task",
+              "text": "Say each word while picturing its object. Look for accent marks or script features that let you recognize the word again. When there are alternatives, pick one for speaking practice.",
+              "examples": [
+                [
+                  "kniha",
+                  "book"
+                ],
+                [
+                  "chléb, chleba",
+                  "bread"
+                ],
+                [
+                  "voda",
+                  "water"
+                ],
+                [
+                  "jídlo",
+                  "food"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which entry names bread?",
+            "choices": [
+              "kniha",
+              "voda",
+              "chléb, chleba",
+              "jídlo"
+            ],
+            "answer": 2,
+            "explanation": "In this set, chléb, chleba corresponds to “bread.”"
+          },
+          "practice": "List three items for a study break, then recall each word from the English name. Use the dictionary to check its spelling."
+        },
+        {
+          "id": "path-practice-read-time-and-place-words",
+          "name": "Recognize time and place words",
+          "summary": "Distinguish words for when something happens from a question about its location.",
+          "sections": [
+            {
+              "title": "Vocabulary in this task",
+              "text": "Make a time column and a place column. Some languages use the same word for two days relative to today. In context, use the verb or the surrounding sentence to decide which time is meant.",
+              "examples": [
+                [
+                  "dnes",
+                  "today"
+                ],
+                [
+                  "zítra",
+                  "tomorrow"
+                ],
+                [
+                  "teď",
+                  "now"
+                ],
+                [
+                  "kde",
+                  "where"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which entry asks a question about location?",
+            "choices": [
+              "kde",
+              "dnes",
+              "zítra",
+              "teď"
+            ],
+            "answer": 0,
+            "explanation": "In this set, kde corresponds to “where.”"
+          },
+          "practice": "Use two time words with a familiar action. Then ask where that action takes place. Copy a question from the course as a model."
+        }
+      ]
+    },
+    {
+      "title": "Elementary",
+      "level": "A2",
+      "lessons": [
+        {
+          "id": "path-change-a-train-platform",
+          "name": "Read a platform change",
+          "summary": "Find the new platform and departure time.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Vlak do Brna dnes odjíždí z třetího nástupiště místo druhého. Odjezd je v půl šesté.",
+                  "The train to Brno leaves from platform three instead of two today. Departure is at half past five."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Místo identifies the replaced option. Půl šesté means half an hour before six.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What is the new platform?",
+            "choices": [
+              "Two",
+              "Three",
+              "Six"
+            ],
+            "answer": 1,
+            "explanation": "Z třetího nástupiště gives the new platform."
+          },
+          "practice": "Message a friend with the new platform and the exact time."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "A2",
+      "lessons": [
+        {
+          "id": "path-practice-look-up-a-venue",
+          "name": "Find the right place on a notice",
+          "summary": "Tell public buildings apart and choose the right term for a destination.",
+          "sections": [
+            {
+              "title": "Vocabulary in this task",
+              "text": "Compare the meanings before you turn the nouns into destination phrases. If a form changes in a sentence, write that form next to the dictionary form.",
+              "examples": [
+                [
+                  "knihovna",
+                  "library"
+                ],
+                [
+                  "škola",
+                  "school"
+                ],
+                [
+                  "trh",
+                  "market"
+                ],
+                [
+                  "dům",
+                  "house"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which entry is the right destination for borrowing a book?",
+            "choices": [
+              "knihovna",
+              "škola",
+              "trh",
+              "dům"
+            ],
+            "answer": 0,
+            "explanation": "In this set, knihovna corresponds to “library.”"
+          },
+          "practice": "Make two short notices for the same event in different places. Give a place and time in each. Then give a friend only one notice and ask them to identify the destination."
+        },
+        {
+          "id": "path-practice-read-a-changed-venue",
+          "name": "Find the time and the new venue",
+          "summary": "Read a short notice and locate its time, place, and the reason for a closure.",
+          "sections": [
+            {
+              "title": "Event notice",
+              "text": "",
+              "examples": [
+                [
+                  "Výměna knih proběhne v jedenáct hodin v knihovně. Venkovní místo setkání je kvůli dešti uzavřené.",
+                  "The book exchange will take place at eleven at the library. The outdoor meeting place is closed because of the rain."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Copy the time and the destination from the first sentence. Use the second sentence to identify the place to avoid and the reason it is unavailable.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "V jedenáct hodin gives the time. V knihovně identifies the location and kvůli gives the reason.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Where and when should a visitor arrive?",
+            "choices": [
+              "At the library at eleven",
+              "Outside at eleven",
+              "At the library in the evening"
+            ],
+            "answer": 0,
+            "explanation": "The first sentence gives eleven at the library. The second sentence rules out the outdoor meeting spot."
+          },
+          "practice": "Write a one-line reminder. Then move the event to the afternoon and change its location. Keep the two versions as separate messages."
+        },
+        {
+          "id": "path-practice-ask-about-a-late-arrival",
+          "name": "Ask a practical follow-up question",
+          "summary": "Pick out a yes/no request in a short message about plans.",
+          "sections": [
+            {
+              "title": "Visitor message",
+              "text": "",
+              "examples": [
+                [
+                  "Mohu přijít v jedenáct, ale můj kamarád dorazí později. Můžeme po výměně nechat naše knihy u přepážky?",
+                  "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Find the two arrival times before you read the request. Read the question separately and find the action the writer wants permission to take.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What permission does the writer ask for?",
+            "choices": [
+              "To leave books at the desk after the exchange",
+              "To move the event outside",
+              "To delay the start until the friend arrives"
+            ],
+            "answer": 0,
+            "explanation": "The writer’s friend will arrive later, and the question asks what can happen to their books after the event."
+          },
+          "practice": "Keep the opening sentence. Ask whether your friend can pick up a book at the desk instead. Give one affirmative reply and one polite refusal."
+        },
+        {
+          "id": "path-practice-separate-information-from-a-request",
+          "name": "Separate information from a request",
+          "summary": "Work out which parts of a plan are confirmed and which still need an answer.",
+          "sections": [
+            {
+              "title": "Event notice",
+              "text": "",
+              "examples": [
+                [
+                  "Výměna knih proběhne v jedenáct hodin v knihovně. Venkovní místo setkání je kvůli dešti uzavřené.",
+                  "The book exchange will take place at eleven at the library. The outdoor meeting place is closed because of the rain."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Visitor message",
+              "text": "",
+              "examples": [
+                [
+                  "Mohu přijít v jedenáct, ale můj kamarád dorazí později. Můžeme po výměně nechat naše knihy u přepážky?",
+                  "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Label the sentences “schedule,” “reason,” “availability,” and “request.” A request can be understood without treating it as an agreed arrangement.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "V jedenáct hodin gives the time. V knihovně identifies the location and kvůli gives the reason.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which point still needs a reply?",
+            "choices": [
+              "Whether the books can be left at the desk",
+              "Whether it is raining",
+              "Where the exchange starts"
+            ],
+            "answer": 0,
+            "explanation": "The notice gives the venue and the reason for the change. The visitor’s question about the desk remains open."
+          },
+          "practice": "Send one sentence confirming the venue and a separate question about dropping off the books."
+        }
+      ]
+    },
+    {
+      "title": "Intermediate",
+      "level": "B1",
+      "lessons": [
+        {
+          "id": "path-retell-a-czech-detour",
+          "name": "Retell a Czech detour",
+          "summary": "Distinguish an intended action from what actually happened.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Chtěl jsem jít pěšky, ale most byl zavřený. Proto jsem se vrátil na zastávku a počkal na tramvaj. Nakonec jsem dorazil jen o deset minut později.",
+                  "I wanted to walk, but the bridge was closed. So I went back to the stop and waited for a tram. In the end I arrived only ten minutes later."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Ale marks the interruption. Proto connects the decision to its cause. Nakonec points to the result.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Why did the speaker turn back?",
+            "choices": [
+              "The bridge was closed.",
+              "The tram had left.",
+              "They forgot the destination."
+            ],
+            "answer": 0,
+            "explanation": "The first line explains why the route changed."
+          },
+          "practice": "Write about a detour with a reason, an alternative, and an outcome."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "B1",
+      "lessons": [
+        {
+          "id": "path-practice-retell-a-changed-plan",
+          "name": "Retell a change of plans",
+          "summary": "Connect a reason, a new arrangement, and a visitor’s next step.",
+          "sections": [
+            {
+              "title": "Event notice",
+              "text": "",
+              "examples": [
+                [
+                  "Výměna knih proběhne v jedenáct hodin v knihovně. Venkovní místo setkání je kvůli dešti uzavřené.",
+                  "The book exchange will take place at eleven at the library. The outdoor meeting place is closed because of the rain."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Visitor message",
+              "text": "",
+              "examples": [
+                [
+                  "Mohu přijít v jedenáct, ale můj kamarád dorazí později. Můžeme po výměně nechat naše knihy u přepážky?",
+                  "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Arrange the facts in order. Start with the outdoor spot becoming unavailable, move to the library arrangement, then add what the visitor needs to find out.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "V jedenáct hodin gives the time. V knihovně identifies the location and kvůli gives the reason.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which sequence preserves the two sources?",
+            "choices": [
+              "The drop-off is rejected, causing the site to move outside.",
+              "The friend arrives first and decides to close the library.",
+              "Rain closes the outdoor spot, the exchange is at the library, and a visitor asks about a late drop-off."
+            ],
+            "answer": 2,
+            "explanation": "The notice explains the venue and the visitor adds a practical question. Neither announces an answer to that question."
+          },
+          "practice": "Retell the change in three sentences, keeping the reason and the unresolved question. Then add a fourth sentence describing what you would do next."
+        },
+        {
+          "id": "path-practice-answer-with-an-alternative",
+          "name": "Offer an alternative in a reply",
+          "summary": "Write a practical response that acknowledges a difficulty and gives a next step.",
+          "sections": [
+            {
+              "title": "Visitor message",
+              "text": "",
+              "examples": [
+                [
+                  "Mohu přijít v jedenáct, ale můj kamarád dorazí později. Můžeme po výměně nechat naše knihy u přepážky?",
+                  "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Separate what you can confirm from what you need to propose. As a writing exercise, assume the desk closes after the exchange and a volunteer can meet the friend at the door.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Given the exercise assumptions, which reply is most helpful?",
+            "choices": [
+              "Yes, the desk is open all day.",
+              "The desk will be closed, so ask the friend to meet a volunteer at the door.",
+              "Thanks for letting us know."
+            ],
+            "answer": 1,
+            "explanation": "This reply answers the request, explains the limit, and offers the available alternative."
+          },
+          "practice": "Write the reply in the course language. Then make a second version in which the visitor is allowed to leave the books but needs to label them."
+        },
+        {
+          "id": "path-practice-recount-results-with-a-limit",
+          "name": "Report what happened and name the limit",
+          "summary": "Use a contrast to distinguish a recorded result from a missing observation.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Organizátoři tentokrát zaznamenali více vyměněných knih. Nezapočítali lidi, kteří se přišli jen podívat.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Underline the result in the first sentence and the exclusion in the second. Write two connected clauses that give both facts.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Jen limits the visitors’ purpose. The word někteří points to some of the visitors.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which contrast is supported?",
+            "choices": [
+              "Fewer books were exchanged, but visits increased.",
+              "More books were exchanged, but people who only looked were omitted from the count.",
+              "More people arrived, so more books were counted."
+            ],
+            "answer": 1,
+            "explanation": "The unit of the recorded result is books. This source also names a group missing from the record."
+          },
+          "practice": "Tell a friend what the organizers found. Use “but” or another natural contrast marker to name the excluded group."
+        },
+        {
+          "id": "path-practice-contrast-two-verb-forms",
+          "name": "Compare two verb prompts",
+          "summary": "Choose a form or sentence pattern from the speaker and situation in the prompt.",
+          "sections": [
+            {
+              "title": "Compare the prompt and the answer",
+              "text": "Read each prompt with its label. Say what changed between the first two answers. It may be a person, time, aspect, or the kind of sentence the prompt asks for.",
+              "examples": [
+                [
+                  "jsem",
+                  "být — já (present)"
+                ],
+                [
+                  "jste",
+                  "být — vy (present)"
+                ],
+                [
+                  "mám",
+                  "mít — já (present)"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which answer matches “být — vy (present)”?",
+            "choices": [
+              "jsem",
+              "jste",
+              "mám"
+            ],
+            "answer": 1,
+            "explanation": "“být — vy (present)” calls for jste."
+          },
+          "practice": "Use the verb trainer to repeat both prompts. Then pick a new verb and write two sentences that make the reason for the change clear."
+        }
+      ]
+    },
+    {
+      "title": "Upper intermediate",
+      "level": "B2",
+      "lessons": [
+        {
+          "id": "path-weigh-a-czech-opening-schedule",
+          "name": "Weigh an opening-hours proposal",
+          "summary": "Build a case with a concession and a practical criterion.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Delší otevírací doba by pomohla lidem, kteří pracují do večera. Na druhou stranu bychom potřebovali více zaměstnanců. Navrhuji zkušební provoz, pokud budeme sledovat návštěvnost i náklady.",
+                  "Longer hours would help people who work until evening. On the other hand, we would need more staff. I propose a trial if we track attendance and costs."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Na druhou stranu introduces the counterweight. Pokud states the condition and i joins the measures.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What should the trial track?",
+            "choices": [
+              "Both attendance and costs",
+              "Attendance only",
+              "Costs from the previous year only"
+            ],
+            "answer": 0,
+            "explanation": "The final sentence includes návštěvnost i náklady."
+          },
+          "practice": "Write an alternative with a concession and one clear criterion."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "B2",
+      "lessons": [
+        {
+          "id": "path-practice-compare-sign-and-location",
+          "name": "Balance a good location with clearer signs",
+          "summary": "Acknowledge what improved and recommend a proportionate change.",
+          "sections": [
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Dobrovolnice říká, že novou místnost bylo snazší najít, ale někteří návštěvníci nedokázali přečíst ceduli. Příště navrhuje použít srozumitelnější ceduli.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Separate convenience of the room from readability of the sign. State a recommendation that addresses the observed problem while preserving any benefit.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Jen limits the visitors’ purpose. The word někteří points to some of the visitors.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which recommendation addresses both points?",
+            "choices": [
+              "Keep the easier-to-find room and test a clearer sign.",
+              "Move the exchange outdoors immediately.",
+              "Keep the sign exactly as it is."
+            ],
+            "answer": 0,
+            "explanation": "The room and the sign are separate parts of the visitor experience. Changing the sign can address the problem without giving up the room’s advantage."
+          },
+          "practice": "Make your recommendation in three sentences. Acknowledge the current sign’s purpose and explain what you would test."
+        },
+        {
+          "id": "path-practice-argue-for-a-better-count",
+          "name": "Argue for a better count",
+          "summary": "Propose a measurement that answers a different question from the original count.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Organizátoři tentokrát zaznamenali více vyměněných knih. Nezapočítali lidi, kteří se přišli jen podívat.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Dobrovolnice říká, že novou místnost bylo snazší najít, ale někteří návštěvníci nedokázali přečíst ceduli. Příště navrhuje použít srozumitelnější ceduli.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "List two outcomes that the organizers might care about. The record counts exchanges, while the feedback suggests a reason some visitors may have had trouble navigating.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Jen limits the visitors’ purpose. The word někteří points to some of the visitors.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which measurement would add information about who visited?",
+            "choices": [
+              "Count each book twice.",
+              "Ask staff to estimate the number of signs.",
+              "Count arrivals separately from book exchanges."
+            ],
+            "answer": 2,
+            "explanation": "A separate arrival count would cover people who came without exchanging a book."
+          },
+          "practice": "Write a short proposal for separate arrival and exchange counts. Include an objection about effort and a way to keep the task manageable."
+        },
+        {
+          "id": "path-practice-anticipate-a-counterargument",
+          "name": "Anticipate a counterargument",
+          "summary": "Answer an objection without overstating the evidence.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Organizátoři tentokrát zaznamenali více vyměněných knih. Nezapočítali lidi, kteří se přišli jen podívat.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Dobrovolnice říká, že novou místnost bylo snazší najít, ale někteří návštěvníci nedokázali přečíst ceduli. Příště navrhuje použít srozumitelnější ceduli.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Imagine someone says a clearer sign is unnecessary because the exchange count rose. Test whether that evidence actually addresses readability.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Jen limits the visitors’ purpose. The word někteří points to some of the visitors.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which reply deals with the objection?",
+            "choices": [
+              "The count proves fewer people could read the sign.",
+              "The count proves the room must be abandoned.",
+              "The exchange count increased, but it does not measure whether visitors could read the sign."
+            ],
+            "answer": 2,
+            "explanation": "Rising exchanges and difficulty reading the sign can coexist. The count measures a different outcome."
+          },
+          "practice": "Write a polite concession followed by a reason to run a small sign test. Say what result would make you change your mind."
+        },
+        {
+          "id": "path-practice-draft-an-accessible-notice",
+          "name": "Draft a notice readers can act on",
+          "summary": "Revise a public message in response to a report of confusion.",
+          "sections": [
+            {
+              "title": "Event notice",
+              "text": "",
+              "examples": [
+                [
+                  "Výměna knih proběhne v jedenáct hodin v knihovně. Venkovní místo setkání je kvůli dešti uzavřené.",
+                  "The book exchange will take place at eleven at the library. The outdoor meeting place is closed because of the rain."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Dobrovolnice říká, že novou místnost bylo snazší najít, ale někteří návštěvníci nedokázali přečíst ceduli. Příště navrhuje použít srozumitelnější ceduli.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Identify the details a newcomer must see first. Use the volunteer’s feedback to decide how to display those details, without inventing directions.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "V jedenáct hodin gives the time. V knihovně identifies the location and kvůli gives the reason.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which information belongs at the start of the revised notice?",
+            "choices": [
+              "A comparison of event totals",
+              "An explanation of the volunteer’s role",
+              "The event, eleven o’clock, and the library"
+            ],
+            "answer": 2,
+            "explanation": "A newcomer first needs to know what is happening and where and when to go."
+          },
+          "practice": "Write a sign with a short heading and two lines. Then read it aloud as an announcement for someone who cannot see the sign."
+        }
+      ]
+    },
+    {
+      "title": "Advanced",
+      "level": "C1",
+      "lessons": [
+        {
+          "id": "path-shift-between-czech-registers",
+          "name": "Shift between conversational and formal Czech",
+          "summary": "Recognize Common Czech in dialogue and preserve the speaker’s stance.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Je to dobrej nápad, ale ještě bych počkal, jestli to fakt pomůže.",
+                  "It’s a good idea, but I’d still wait to see if it really helps."
+                ],
+                [
+                  "Návrh považuji za přínosný, ale doporučuji vyhodnotit jeho účinek před rozhodnutím.",
+                  "I consider the proposal promising, but recommend evaluating its effect before deciding."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Dobrej is a familiar Common Czech form for dobrý in this context and fakt is informal here. The second register preserves the recommendation to wait without copying the informal spelling.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What stance is shared?",
+            "choices": [
+              "Approval with a reservation about evidence",
+              "Rejection of the proposal",
+              "A decision to implement immediately"
+            ],
+            "answer": 0,
+            "explanation": "Both speakers see merit and want evidence first."
+          },
+          "practice": "Rewrite a different colloquial opinion for a formal meeting and preserve the strength of the reservation."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "C1",
+      "lessons": [
+        {
+          "id": "path-practice-preserve-attribution",
+          "name": "Keep claims attached to their sources",
+          "summary": "Distinguish information in a record from a person’s observation.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Organizátoři tentokrát zaznamenali více vyměněných knih. Nezapočítali lidi, kteří se přišli jen podívat.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Dobrovolnice říká, že novou místnost bylo snazší najít, ale někteří návštěvníci nedokázali přečíst ceduli. Příště navrhuje použít srozumitelnější ceduli.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Trace each claim to the organizers or the volunteer. Identify where the language formally introduces reported speech or uses a phrase equivalent to “according to.”",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Jen limits the visitors’ purpose. The word někteří points to some of the visitors.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which claim is attributed to the volunteer?",
+            "choices": [
+              "More books were exchanged.",
+              "Some visitors could not read the sign.",
+              "Visitors who only looked were omitted from the count."
+            ],
+            "answer": 1,
+            "explanation": "The second source gives the volunteer’s observations. The organizers provide the count and its limit."
+          },
+          "practice": "Write a two-sentence briefing with a distinct attribution for each source. Then rewrite it as an email without changing who said what."
+        },
+        {
+          "id": "path-practice-detect-an-inference-gap",
+          "name": "Detect a gap between evidence and a claim",
+          "summary": "Identify the evidence required to say whether more people attended.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Organizátoři tentokrát zaznamenali více vyměněných knih. Nezapočítali lidi, kteří se přišli jen podívat.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Dobrovolnice říká, že novou místnost bylo snazší najít, ale někteří návštěvníci nedokázali přečíst ceduli. Příště navrhuje použít srozumitelnější ceduli.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Separate the unit being counted from the population being discussed. Decide whether both the count and the testimony answer the question of overall attendance.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Jen limits the visitors’ purpose. The word někteří points to some of the visitors.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What can the sources establish about overall attendance?",
+            "choices": [
+              "They give no complete attendance count.",
+              "They show that every visitor exchanged a book.",
+              "They prove that fewer people came than before."
+            ],
+            "answer": 0,
+            "explanation": "The count covers exchanged books, and the volunteer reports a problem with the sign. Neither gives total attendance."
+          },
+          "practice": "Draft a brief note that gives a supported result, an uncertain finding, and the evidence you would need to resolve it."
+        },
+        {
+          "id": "path-practice-edit-an-overstated-headline",
+          "name": "Edit an overstated headline",
+          "summary": "Make a headline accurate without burying the main result.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Organizátoři tentokrát zaznamenali více vyměněných knih. Nezapočítali lidi, kteří se přišli jen podívat.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Test the headline “Record visitor turnout at the library” against the report. Look for the comparative phrase and the category it describes.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Jen limits the visitors’ purpose. The word někteří points to some of the visitors.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which rewrite keeps the reported comparison?",
+            "choices": [
+              "More books exchanged at the library event",
+              "All library visitors took part",
+              "No attendance changes this time"
+            ],
+            "answer": 0,
+            "explanation": "The original comparison is between numbers of exchanged books. The headline can state that clearly without claiming a turnout record."
+          },
+          "practice": "Write an accurate headline and a one-sentence caption that identifies the count’s limitation. Then make a version suitable for the organizers’ newsletter."
+        },
+        {
+          "id": "path-practice-translate-scope-with-care",
+          "name": "Translate who is included and excluded",
+          "summary": "Preserve a quantifier and a restriction in a careful paraphrase.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Organizátoři tentokrát zaznamenali více vyměněných knih. Nezapočítali lidi, kteří se přišli jen podívat.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Dobrovolnice říká, že novou místnost bylo snazší najít, ale někteří návštěvníci nedokázali přečíst ceduli. Příště navrhuje použít srozumitelnější ceduli.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Find the parts corresponding to “some visitors” and “only came to look.” Compare their effects before and after you change phrasing.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Jen limits the visitors’ purpose. The word někteří points to some of the visitors.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which change would materially alter the first account?",
+            "choices": [
+              "Replacing “people who only came to look” with “everyone who looked.”",
+              "Using a close synonym for “recorded.”",
+              "Naming the organizers in the first sentence."
+            ],
+            "answer": 0,
+            "explanation": "People may both look and exchange books. The word “only” limits the excluded group to people who came just to look."
+          },
+          "practice": "Write two paraphrases, one in the course language and one in English. Mark which words preserve the quantifier and the excluded group in each."
+        }
+      ]
+    },
+    {
+      "title": "Proficiency",
+      "level": "C2",
+      "lessons": [
+        {
+          "id": "path-mediate-a-czech-service-debate",
+          "name": "Mediate a debate about access to a service",
+          "summary": "Synthesize contrasting definitions of access for two audiences.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Zástupci obyvatel oceňují, že nová služba je bezplatná. Namítají však, že kdo se nedostane na pobočku v pracovní době, nemá stejnou možnost ji využít.",
+                  "Residents’ representatives appreciate the new service being free. They object that people who cannot reach the branch during working hours do not have the same chance to use it."
+                ],
+                [
+                  "Správce nevylučuje večerní provoz, bude-li možné zajistit obsluhu. Navrhuje měřit nejen počet návštěv, ale i to, zda nová doba skutečně osloví lidi, kteří dříve nepřicházeli.",
+                  "The manager does not rule out evening hours if staffing can be arranged. He proposes measuring visits and whether the new hours actually reach people who did not come before."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Bezplatná and stejná možnost distinguish cost from access. Nevylučuje preserves an option without a promise. The final measure tests reach, rather than counting any rise as success.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What condition and outcome belong in a fair synthesis?",
+            "choices": [
+              "Staffing and reaching people previously unable to visit",
+              "Price alone",
+              "A guarantee of immediate evening access"
+            ],
+            "answer": 0,
+            "explanation": "The two sources identify staffing and actual reach as separate issues."
+          },
+          "practice": "Write a short formal memo and a public notice in Czech. Preserve the commitment level and distinguish total visits from new users."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "C2",
+      "lessons": [
+        {
+          "id": "path-practice-synthesize-a-decision-note",
+          "name": "Synthesize evidence for a decision",
+          "summary": "Write a recommendation with sources, limits, and a follow-up measure.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Organizátoři tentokrát zaznamenali více vyměněných knih. Nezapočítali lidi, kteří se přišli jen podívat.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Dobrovolnice říká, že novou místnost bylo snazší najít, ale někteří návštěvníci nedokázali přečíst ceduli. Příště navrhuje použít srozumitelnější ceduli.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Start with what the count establishes, add the volunteer’s observations separately, then recommend a test. Make clear which decision can be taken before the next event and what would need later evidence.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Jen limits the visitors’ purpose. The word někteří points to some of the visitors.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which brief supports a decision while respecting both sources?",
+            "choices": [
+              "Attendance rose because the new room was universally easier to find.",
+              "The exchange failed because nobody could read the sign.",
+              "More books were exchanged. Test clearer signs and count arrivals separately next time."
+            ],
+            "answer": 2,
+            "explanation": "A limited test can respond to the feedback. Counting arrivals separately would answer the attendance question."
+          },
+          "practice": "Write a decision note of 100–150 words for organizers. Include two pieces of evidence, one unresolved question, and one test with a success criterion."
+        },
+        {
+          "id": "path-practice-write-for-two-audiences",
+          "name": "Write for two audiences from the same record",
+          "summary": "Adapt register and detail while keeping the findings consistent.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Organizátoři tentokrát zaznamenali více vyměněných knih. Nezapočítali lidi, kteří se přišli jen podívat.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Dobrovolnice říká, že novou místnost bylo snazší najít, ale někteří návštěvníci nedokázali přečíst ceduli. Příště navrhuje použít srozumitelnější ceduli.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Write separately for the event committee and for future visitors. The committee needs the evidence and its limits. Visitors need an action they can take or an expectation they can rely on.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Jen limits the visitors’ purpose. The word někteří points to some of the visitors.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which point can appear accurately in both versions?",
+            "choices": [
+              "The new sign has already been installed.",
+              "The team received a suggestion for a clearer sign.",
+              "The report proves every visitor found the room."
+            ],
+            "answer": 1,
+            "explanation": "A clearer sign is proposed. Neither passage says it has been installed or confirms every visitor’s experience."
+          },
+          "practice": "Draft a formal committee note and a public message. Compare them line by line to check that every statement about what has happened remains consistent."
+        },
+        {
+          "id": "path-practice-revise-a-misleading-summary",
+          "name": "Revise a misleading summary",
+          "summary": "Edit a short summary that overstates both the numbers and the feedback.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Organizátoři tentokrát zaznamenali více vyměněných knih. Nezapočítali lidi, kteří se přišli jen podívat.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Dobrovolnice říká, že novou místnost bylo snazší najít, ale někteří návštěvníci nedokázali přečíst ceduli. Příště navrhuje použít srozumitelnější ceduli.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Review this draft: “More people came, and everyone found the room easily.” Identify the two changes of scope, then determine which details can be retained in a translation.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Jen limits the visitors’ purpose. The word někteří points to some of the visitors.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What are the two overstatements?",
+            "choices": [
+              "It gives too much detail about the weather and the start time.",
+              "The draft converts books into people and a volunteer’s observation into a claim about everyone.",
+              "It repeats the exact units and attribution of both sources."
+            ],
+            "answer": 1,
+            "explanation": "Neither passage supplies those broad visitor claims. The counts and the feedback should remain distinct."
+          },
+          "practice": "Rewrite the two claims as an accurate brief. Add a translator’s note explaining exactly which words in your draft make the scope clear."
+        },
+        {
+          "id": "path-practice-mediate-a-review-meeting",
+          "name": "Mediate a review meeting",
+          "summary": "Design questions that let different participants test the same proposal.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Organizátoři tentokrát zaznamenali více vyměněných knih. Nezapočítali lidi, kteří se přišli jen podívat.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Dobrovolnice říká, že novou místnost bylo snazší najít, ale někteří návštěvníci nedokázali přečíst ceduli. Příště navrhuje použít srozumitelnější ceduli.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Give the organizers and the volunteer each one question tied to what they observed. Then add an open question for visitors whose experiences may be missing from both accounts.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Jen limits the visitors’ purpose. The word někteří points to some of the visitors.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which question would fill an important gap?",
+            "choices": [
+              "Why did everyone prefer the room?",
+              "What made it difficult to find or use the room, even if you did not exchange a book?",
+              "How many signs did all visitors read correctly?"
+            ],
+            "answer": 1,
+            "explanation": "The open question can capture barriers without assuming respondents liked the room or successfully read the sign."
+          },
+          "practice": "Write a meeting agenda with three questions, a neutral opening summary, and one condition for recommending a permanent change."
+        }
+      ]
+    }
+  ],
+  "study": [
+    {
+      "id": "guide-czech-guide-to-reading-a-notice",
+      "title": "Read a short notice in Czech",
+      "summary": "Find the time, place, and exception before checking the full translation.",
+      "minutes": 5,
+      "lesson": "path-practice-read-a-changed-venue",
+      "sections": [
+        [
+          "Find the detail you came for",
+          "Hide the English line below and skim the notice. Write the time and destination as separate notes. Underline the phrase that explains why the other meeting spot is closed."
+        ],
+        [
+          "Notice to annotate",
+          "The book exchange will take place at eleven at the library. The outdoor meeting place is closed because of the rain.",
+          "Výměna knih proběhne v jedenáct hodin v knihovně. Venkovní místo setkání je kvůli dešti uzavřené."
+        ],
+        [
+          "Check one word in context",
+          "Look up “knihovna” and compare its entry with the way it appears in the notice. Record the complete place phrase. If the form differs, copy both forms onto the same card."
+        ],
+        [
+          "Test yourself with a new plan",
+          "Change the hour and the place. Write your own notice and give it to a partner. Ask them when and where to go and which place to avoid. Check whether they can answer without translating everything."
+        ]
+      ]
+    },
+    {
+      "id": "guide-czech-guide-to-giving-a-useful-reply",
+      "title": "Write a useful reply in Czech",
+      "summary": "Practice answering a request while preserving its timing and practical details.",
+      "minutes": 5,
+      "lesson": "path-practice-ask-about-a-late-arrival",
+      "sections": [
+        [
+          "Read the visitor’s message",
+          "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?",
+          "Mohu přijít v jedenáct, ale můj kamarád dorazí později. Můžeme po výměně nechat naše knihy u přepážky?"
+        ],
+        [
+          "Split the message into two jobs",
+          "Circle what the visitor has already told you about the two arrivals. Underline the question about leaving books. Read it as a request for permission. Plan a reply that directly answers it."
+        ],
+        [
+          "Change how you address the reader",
+          "Write an affirmative response to a friend and a polite refusal from the front desk. Give a brief reason and an alternative in the refusal. Keep the timing consistent in both answers."
+        ],
+        [
+          "Check with a new reader",
+          "Remove the original message and give someone just your reply. Ask them what action they should take. If their answer is uncertain, revise the instruction or the time reference."
+        ]
+      ]
+    },
+    {
+      "id": "guide-czech-guide-to-verb-retrieval",
+      "title": "Retrieve verb forms in Czech",
+      "summary": "Learn a contrast from the trainer, then use both forms in short sentences.",
+      "minutes": 5,
+      "lesson": "path-practice-contrast-two-verb-forms",
+      "sections": [
+        [
+          "Start with a single verb",
+          "Filter the trainer to “být.” Begin with “já (present),” then switch to “vy (present).” Read the full prompt each time. Say who or what the form represents before answering."
+        ],
+        [
+          "Put the forms side by side",
+          "Use “jsem” for “být” in the first prompt and “jste” for “být” in the second. Underline the part that changes. If the main verb stays the same, identify the subject, marker, or auxiliary that supplies the difference."
+        ],
+        [
+          "Try the contrast in context",
+          "Write two short sentences that make the contrast useful. Ask someone to read one English gloss and try to say or write the course-language version from memory. Check it against the trainer before switching verbs."
+        ]
+      ]
+    },
+    {
+      "id": "guide-czech-guide-to-summarizing-evidence",
+      "title": "Summarize two sources in Czech",
+      "summary": "Write a short summary that keeps a count, an observation, and an open question distinct.",
+      "minutes": 5,
+      "lesson": "path-practice-synthesize-a-decision-note",
+      "sections": [
+        [
+          "What the organizers recorded",
+          "The organizers recorded more books exchanged this time. They did not count the people who came just to look.",
+          "Organizátoři tentokrát zaznamenali více vyměněných knih. Nezapočítali lidi, kteří se přišli jen podívat."
+        ],
+        [
+          "What the volunteer observed",
+          "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time.",
+          "Dobrovolnice říká, že novou místnost bylo snazší najít, ale někteří návštěvníci nedokázali přečíst ceduli. Příště navrhuje použít srozumitelnější ceduli."
+        ],
+        [
+          "Name the thing being counted",
+          "Write the unit of the first account and identify the group that was omitted. In a second column record the volunteer’s observations and suggestion. Mark which details can be attributed to one source only."
+        ],
+        [
+          "Write for someone deciding what to do",
+          "Draft two sentences that report the findings and one that recommends a reversible test. Keep the suggestion for a clearer sign distinct from what has already happened. Give one question for people who were left out of the records."
+        ]
+      ]
+    }
+  ],
+  "trainer": {
+    "language": "cs",
+    "subjectLabels": {
+      "1": ""
+    },
+    "formLabels": {
+      "first": "já (present)",
+      "polite": "vy (present)"
+    },
+    "characters": [
+      "á",
+      "č",
+      "ď",
+      "é",
+      "ě",
+      "í",
+      "ň",
+      "ó",
+      "ř",
+      "š",
+      "ť",
+      "ú",
+      "ů",
+      "ý",
+      "ž"
+    ],
+    "verbs": [
+      {
+        "infinitive": "být",
+        "conjugations": {
+          "first": {
+            "1": "jsem"
+          },
+          "polite": {
+            "1": "jste"
+          }
+        }
+      },
+      {
+        "infinitive": "mít",
+        "conjugations": {
+          "first": {
+            "1": "mám"
+          },
+          "polite": {
+            "1": "máte"
+          }
+        }
+      },
+      {
+        "infinitive": "dělat",
+        "conjugations": {
+          "first": {
+            "1": "dělám"
+          },
+          "polite": {
+            "1": "děláte"
+          }
+        }
+      },
+      {
+        "infinitive": "mluvit",
+        "conjugations": {
+          "first": {
+            "1": "mluvím"
+          },
+          "polite": {
+            "1": "mluvíte"
+          }
+        }
+      },
+      {
+        "infinitive": "číst",
+        "conjugations": {
+          "first": {
+            "1": "čtu"
+          },
+          "polite": {
+            "1": "čtete"
+          }
+        }
+      },
+      {
+        "infinitive": "psát",
+        "conjugations": {
+          "first": {
+            "1": [
+              "píšu",
+              "píši"
+            ]
+          },
+          "polite": {
+            "1": "píšete"
+          }
+        }
+      },
+      {
+        "infinitive": "jít",
+        "conjugations": {
+          "first": {
+            "1": "jdu"
+          },
+          "polite": {
+            "1": "jdete"
+          }
+        }
+      },
+      {
+        "infinitive": "jíst",
+        "conjugations": {
+          "first": {
+            "1": "jím"
+          },
+          "polite": {
+            "1": "jíte"
+          }
+        }
+      },
+      {
+        "infinitive": "pít",
+        "conjugations": {
+          "first": {
+            "1": [
+              "piju",
+              "piji"
+            ]
+          },
+          "polite": {
+            "1": "pijete"
+          }
+        }
+      },
+      {
+        "infinitive": "pracovat",
+        "conjugations": {
+          "first": {
+            "1": [
+              "pracuju",
+              "pracuji"
+            ]
+          },
+          "polite": {
+            "1": "pracujete"
+          }
+        }
+      }
+    ],
+    "description": "Practice standard Czech present forms for já and vy. Leave the pronoun out of the answer."
+  }
+}

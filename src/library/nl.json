@@ -1,0 +1,1572 @@
+{
+  "units": [
+    {
+      "title": "Introductions and basic verbs",
+      "level": "A1",
+      "lessons": [
+        {
+          "id": "path-introductions",
+          "name": "Say hello and give your name",
+          "summary": "Greet someone and introduce yourself with ik heet.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Hallo is an everyday greeting. Use Ik heet for your name, Ik kom uit for where you come from, and Ik woon in for where you live now. Use jij informally and u in a more formal exchange.",
+              "examples": [
+                [
+                  "Hallo, ik heet Noor.",
+                  "Hello, my name is Noor."
+                ],
+                [
+                  "Ik kom uit België.",
+                  "I’m from Belgium."
+                ],
+                [
+                  "Waar woont u?",
+                  "Where do you live?"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which gives your name?",
+            "choices": [
+              "Ik woon in Noor.",
+              "Ik heet Noor.",
+              "Ik kom uit Noor."
+            ],
+            "answer": 1,
+            "explanation": "Ik heet is followed by your name."
+          },
+          "practice": "Say hello, introduce yourself, and say where you live."
+        },
+        {
+          "id": "path-articles",
+          "name": "Learn de and het with nouns",
+          "summary": "Use de or het for the and een for a or an.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Learn the definite article with each singular noun. Both groups use een for an unspecified singular item. Plurals use de, even when the singular has het.",
+              "examples": [
+                [
+                  "de tafel / de tafels",
+                  "the table / the tables"
+                ],
+                [
+                  "het boek / de boeken",
+                  "the book / the books"
+                ],
+                [
+                  "een huis",
+                  "a house"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "What is the definite plural of het boek?",
+            "choices": [
+              "het boeken",
+              "een boeken",
+              "de boeken"
+            ],
+            "answer": 2,
+            "explanation": "Use de for a definite plural noun."
+          },
+          "practice": "Say de tafel, het boek, and het huis aloud, then use each with een."
+        },
+        {
+          "id": "path-present-tense",
+          "name": "Make a present-tense verb",
+          "summary": "Use a stem, stem plus t, or the infinitive.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "In a regular statement, ik uses the stem and jij, hij, and zij (singular) generally use the stem plus -t. Plural forms match the infinitive. A stem sometimes changes its spelling, as in wonen → woon.",
+              "examples": [
+                [
+                  "Ik werk vandaag.",
+                  "I work today."
+                ],
+                [
+                  "Jij woont hier.",
+                  "You live here."
+                ],
+                [
+                  "Wij werken samen.",
+                  "We work together."
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Complete “Ik ___ vandaag.”",
+            "choices": [
+              "werk",
+              "werkt",
+              "werken"
+            ],
+            "answer": 0,
+            "explanation": "Use the stem werk with ik."
+          },
+          "practice": "Use the trainer to practice werken and wonen in the present."
+        },
+        {
+          "id": "path-zijn-hebben",
+          "name": "Say what you are and what you have",
+          "summary": "Practice zijn and hebben.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Zijn and hebben have irregular present forms. Start with ik ben, jij bent, hij is, we zijn and ik heb, jij hebt, hij heeft, we hebben. Use hebben with the things you have.",
+              "examples": [
+                [
+                  "Ik ben thuis.",
+                  "I’m at home."
+                ],
+                [
+                  "Zij heeft een fiets.",
+                  "She has a bicycle."
+                ],
+                [
+                  "Wij zijn klaar.",
+                  "We’re ready."
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Complete “Hij ___ een kaart.”",
+            "choices": [
+              "hebben",
+              "heeft",
+              "is"
+            ],
+            "answer": 1,
+            "explanation": "Heeft is the form of hebben used with hij."
+          },
+          "practice": "Say where you are and name one thing you have."
+        }
+      ]
+    },
+    {
+      "title": "Sentence order and questions",
+      "level": "A1",
+      "lessons": [
+        {
+          "id": "path-word-order",
+          "name": "Put the finite verb second",
+          "summary": "Start a statement with a time or place phrase.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "In a Dutch main-clause statement, the finite verb usually takes the second position. A time expression can take the first slot. When that happens, the subject follows the finite verb.",
+              "examples": [
+                [
+                  "Ik werk morgen thuis.",
+                  "I work at home tomorrow."
+                ],
+                [
+                  "Morgen werk ik thuis.",
+                  "Tomorrow I work at home."
+                ],
+                [
+                  "Om acht uur vertrekt de trein.",
+                  "The train leaves at eight."
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Start “Ik woon nu in Utrecht” with Nu.",
+            "choices": [
+              "Nu woon ik in Utrecht.",
+              "Nu ik woon in Utrecht.",
+              "Nu in Utrecht ik woon."
+            ],
+            "answer": 0,
+            "explanation": "After Nu, the finite verb woon comes before ik."
+          },
+          "practice": "Move vandaag to the start of Ik werk vandaag thuis."
+        },
+        {
+          "id": "path-questions-negation",
+          "name": "Ask a question and make it negative",
+          "summary": "Start yes/no questions with the verb and learn geen.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Yes/no questions usually start with the finite verb. A regular stem loses its -t when jij follows it in inversion, as in woon jij. Use geen to negate an indefinite noun phrase and niet for many other negatives.",
+              "examples": [
+                [
+                  "Woon jij hier?",
+                  "Do you live here?"
+                ],
+                [
+                  "Ik heb geen fiets.",
+                  "I don’t have a bicycle."
+                ],
+                [
+                  "Ik werk vandaag niet.",
+                  "I’m not working today."
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which says “I don’t have a ticket”?",
+            "choices": [
+              "Ik heb niet kaartje.",
+              "Ik heb geen kaartje.",
+              "Ik niet heb een kaartje."
+            ],
+            "answer": 1,
+            "explanation": "Use geen with the indefinite noun kaartje."
+          },
+          "practice": "Ask whether someone has a bicycle and answer using geen."
+        },
+        {
+          "id": "path-modals",
+          "name": "Say what you can or want to do",
+          "summary": "Use kunnen, willen, and moeten with another verb.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Conjugate the modal verb in the finite verb position and put the other verb in the infinitive near the end. Learn the common first-person forms kan, wil, and moet.",
+              "examples": [
+                [
+                  "Ik kan Nederlands lezen.",
+                  "I can read Dutch."
+                ],
+                [
+                  "We willen samen eten.",
+                  "We want to eat together."
+                ],
+                [
+                  "Ik moet morgen werken.",
+                  "I have to work tomorrow."
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which sentence says “We have to leave tomorrow”?",
+            "choices": [
+              "We vertrekken morgen moeten.",
+              "We moet morgen vertrekken.",
+              "We moeten morgen vertrekken."
+            ],
+            "answer": 2,
+            "explanation": "Moeten matches the plural subject and vertrekken stays in the infinitive."
+          },
+          "practice": "Say one thing you can do and one thing you have to do tomorrow."
+        },
+        {
+          "id": "path-there-is",
+          "name": "Say what is nearby",
+          "summary": "Use er is and er zijn.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Use er is before an indefinite singular subject and er zijn before an indefinite plural subject. Add a place expression to say where something can be found. Ask Is er …? for a singular item.",
+              "examples": [
+                [
+                  "Er is een bakker op de hoek.",
+                  "There’s a baker’s shop on the corner."
+                ],
+                [
+                  "Er zijn twee fietsen buiten.",
+                  "There are two bicycles outside."
+                ],
+                [
+                  "Is er hier een apotheek?",
+                  "Is there a pharmacy here?"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Complete “Er ___ drie stoelen.”",
+            "choices": [
+              "is",
+              "zijn",
+              "heeft"
+            ],
+            "answer": 1,
+            "explanation": "Use er zijn with a plural subject."
+          },
+          "practice": "Describe one item and two more items near you with er is and er zijn."
+        }
+      ]
+    },
+    {
+      "title": "Daily routines and getting around",
+      "level": "A1",
+      "lessons": [
+        {
+          "id": "path-separable-verbs",
+          "name": "Put separable prefixes in the right place",
+          "summary": "Use opstaan and aankomen in a simple statement.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "In a main clause with a separable finite verb, the stem takes the usual verb position and the prefix goes near the end. With a modal, the whole infinitive stays together.",
+              "examples": [
+                [
+                  "Ik sta om zeven uur op.",
+                  "I get up at seven."
+                ],
+                [
+                  "De trein komt laat aan.",
+                  "The train arrives late."
+                ],
+                [
+                  "Ik moet vroeg opstaan.",
+                  "I have to get up early."
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Complete “Ik sta elke dag vroeg ___.”",
+            "choices": [
+              "aan",
+              "op",
+              "uit"
+            ],
+            "answer": 1,
+            "explanation": "Op is the separable part of opstaan."
+          },
+          "practice": "Say when you get up tomorrow. Then rewrite it with moet."
+        },
+        {
+          "id": "path-perfect-tense",
+          "name": "Talk about completed actions",
+          "summary": "Use hebben or zijn with a past participle.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Build the perfect with a present form of hebben or zijn and a past participle, often near the end. Many verbs take hebben, while gaan and komen use zijn. Learn irregular participles such as gegeten and gekomen as complete forms.",
+              "examples": [
+                [
+                  "Ik heb thuis gegeten.",
+                  "I ate at home."
+                ],
+                [
+                  "De trein is laat gekomen.",
+                  "The train came late."
+                ],
+                [
+                  "We zijn naar huis gegaan.",
+                  "We went home."
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Complete “Ik ___ naar huis gegaan.”",
+            "choices": [
+              "heb",
+              "ben",
+              "is"
+            ],
+            "answer": 1,
+            "explanation": "Gaan takes zijn. With ik, use ben."
+          },
+          "practice": "Write one sentence about what you ate and one about where you went."
+        },
+        {
+          "id": "path-directions",
+          "name": "Ask for and follow directions",
+          "summary": "Ask for the station and recognize left, right, and straight ahead.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Waar is …? asks where something is, and Hoe kom ik bij …? asks how to get there. Listen for rechtdoor (straight ahead), linksaf (turn left), and rechtsaf (turn right).",
+              "examples": [
+                [
+                  "Waar is het station?",
+                  "Where is the station?"
+                ],
+                [
+                  "Ga rechtdoor.",
+                  "Go straight ahead."
+                ],
+                [
+                  "Sla bij de brug linksaf.",
+                  "Turn left at the bridge."
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which instruction means “Turn right”?",
+            "choices": [
+              "Sla linksaf.",
+              "Ga rechtdoor.",
+              "Sla rechtsaf."
+            ],
+            "answer": 2,
+            "explanation": "Rechtsaf means to the right when giving a turn."
+          },
+          "practice": "Give one instruction for the first turn and one for the second turn on a route you know."
+        },
+        {
+          "id": "path-at-a-cafe",
+          "name": "Order at a café",
+          "summary": "Ask for a drink and request the bill.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Use Mag ik …? to make a polite order. Alstublieft is the formal equivalent of please in many requests. De rekening is the bill, and pinnen means to pay by card in this context.",
+              "examples": [
+                [
+                  "Mag ik een thee, alstublieft?",
+                  "May I have a tea, please?"
+                ],
+                [
+                  "De rekening, alstublieft.",
+                  "The bill, please."
+                ],
+                [
+                  "Kan ik pinnen?",
+                  "Can I pay by card?"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which asks for the bill?",
+            "choices": [
+              "De rekening, alstublieft.",
+              "Een thee, alstublieft.",
+              "Is er een tafel vrij?"
+            ],
+            "answer": 0,
+            "explanation": "De rekening means the bill."
+          },
+          "practice": "Order two coffees and ask to pay by card."
+        }
+      ]
+    },
+    {
+      "title": "Elementary",
+      "level": "A2",
+      "lessons": [
+        {
+          "id": "path-read-an-appointment-message",
+          "name": "Read an appointment message",
+          "summary": "Find the revised meeting time and the action you need to take.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Uw afspraak is verplaatst naar vrijdag om half drie. Kunt u dan niet? Bel ons dan vóór donderdag om twaalf uur. Neem uw identiteitsbewijs mee.",
+                  "Your appointment has been moved to Friday at half past two. Can’t you make it then? If so, call us before noon on Thursday. Bring your ID."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Half drie means halfway to three, or 2:30. Vóór gives an earlier deadline. In neem … mee, take the two pieces as one separable verb.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "When is the appointment?",
+            "choices": [
+              "Thursday at noon",
+              "Friday at 2:30",
+              "Friday at 3:30"
+            ],
+            "answer": 1,
+            "explanation": "Half drie refers to 2:30. Thursday is only the call deadline."
+          },
+          "practice": "Write a short reply accepting the time and confirming what you will bring."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "A2",
+      "lessons": [
+        {
+          "id": "path-practice-look-up-a-venue",
+          "name": "Find the right place on a notice",
+          "summary": "Tell public buildings apart and choose the right term for a destination.",
+          "sections": [
+            {
+              "title": "Vocabulary in this task",
+              "text": "Compare the meanings before you turn the nouns into destination phrases. If a form changes in a sentence, write that form next to the dictionary form.",
+              "examples": [
+                [
+                  "bibliotheek",
+                  "library"
+                ],
+                [
+                  "school",
+                  "school"
+                ],
+                [
+                  "markt",
+                  "market"
+                ],
+                [
+                  "huis",
+                  "house"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which entry is the right destination for borrowing a book?",
+            "choices": [
+              "school",
+              "markt",
+              "bibliotheek",
+              "huis"
+            ],
+            "answer": 2,
+            "explanation": "In this set, bibliotheek corresponds to “library.”"
+          },
+          "practice": "Make two short notices for the same event in different places. Give a place and time in each. Then give a friend only one notice and ask them to identify the destination."
+        },
+        {
+          "id": "path-practice-read-a-changed-venue",
+          "name": "Find the time and the new venue",
+          "summary": "Read a short notice and locate its time, place, and the reason for a closure.",
+          "sections": [
+            {
+              "title": "Event notice",
+              "text": "",
+              "examples": [
+                [
+                  "De boekenruil vindt om elf uur plaats in de bibliotheek. De ontmoetingsplek buiten is dicht vanwege de regen.",
+                  "The book exchange will take place at eleven at the library. The outdoor meeting place is closed because of the rain."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Copy the time and the destination from the first sentence. Use the second sentence to identify the place to avoid and the reason it is unavailable.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Vindt … plaats is a separated verb in the notice. Om elf uur and in de bibliotheek identify the schedule and place.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Where and when should a visitor arrive?",
+            "choices": [
+              "At the library at eleven",
+              "Outside at eleven",
+              "At the library in the evening"
+            ],
+            "answer": 0,
+            "explanation": "The first sentence gives eleven at the library. The second sentence rules out the outdoor meeting spot."
+          },
+          "practice": "Write a one-line reminder. Then move the event to the afternoon and change its location. Keep the two versions as separate messages."
+        },
+        {
+          "id": "path-practice-ask-about-a-late-arrival",
+          "name": "Ask a practical follow-up question",
+          "summary": "Pick out a yes/no request in a short message about plans.",
+          "sections": [
+            {
+              "title": "Visitor message",
+              "text": "",
+              "examples": [
+                [
+                  "Ik kan om elf uur komen, maar mijn vriend komt later. Kunnen we onze boeken na de ruil bij de balie afgeven?",
+                  "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Find the two arrival times before you read the request. Read the question separately and find the action the writer wants permission to take.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What permission does the writer ask for?",
+            "choices": [
+              "To move the event outside",
+              "To delay the start until the friend arrives",
+              "To leave books at the desk after the exchange"
+            ],
+            "answer": 2,
+            "explanation": "The writer’s friend will arrive later, and the question asks what can happen to their books after the event."
+          },
+          "practice": "Keep the opening sentence. Ask whether your friend can pick up a book at the desk instead. Give one affirmative reply and one polite refusal."
+        }
+      ]
+    },
+    {
+      "title": "Intermediate",
+      "level": "B1",
+      "lessons": [
+        {
+          "id": "path-explain-a-missed-connection",
+          "name": "Explain a missed connection",
+          "summary": "Order a series of events and explain your next decision.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Toen ik bij de halte kwam, was de bus al weg. Omdat ik op tijd op mijn afspraak wilde zijn, belde ik een collega. Zij kon me meenemen, maar alleen als ik meteen naar het plein liep.",
+                  "When I reached the stop, the bus was already gone. Because I wanted to make my appointment on time, I called a colleague. She could give me a ride, but only if I immediately walked to the square."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Toen places a single event in the past. Omdat gives the reason and als states the condition. Notice that the verb order changes in these subordinate clauses.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Where did they have to go right away?",
+            "choices": [
+              "The bus stop",
+              "The appointment",
+              "The square"
+            ],
+            "answer": 2,
+            "explanation": "Naar het plein liep names the condition of the ride."
+          },
+          "practice": "Retell an interrupted journey using toen, omdat, and daarna. Make clear what happened before you changed plans."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "B1",
+      "lessons": [
+        {
+          "id": "path-practice-retell-a-changed-plan",
+          "name": "Retell a change of plans",
+          "summary": "Connect a reason, a new arrangement, and a visitor’s next step.",
+          "sections": [
+            {
+              "title": "Event notice",
+              "text": "",
+              "examples": [
+                [
+                  "De boekenruil vindt om elf uur plaats in de bibliotheek. De ontmoetingsplek buiten is dicht vanwege de regen.",
+                  "The book exchange will take place at eleven at the library. The outdoor meeting place is closed because of the rain."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Visitor message",
+              "text": "",
+              "examples": [
+                [
+                  "Ik kan om elf uur komen, maar mijn vriend komt later. Kunnen we onze boeken na de ruil bij de balie afgeven?",
+                  "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Arrange the facts in order. Start with the outdoor spot becoming unavailable, move to the library arrangement, then add what the visitor needs to find out.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Vindt … plaats is a separated verb in the notice. Om elf uur and in de bibliotheek identify the schedule and place.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which sequence preserves the two sources?",
+            "choices": [
+              "The drop-off is rejected, causing the site to move outside.",
+              "The friend arrives first and decides to close the library.",
+              "Rain closes the outdoor spot, the exchange is at the library, and a visitor asks about a late drop-off."
+            ],
+            "answer": 2,
+            "explanation": "The notice explains the venue and the visitor adds a practical question. Neither announces an answer to that question."
+          },
+          "practice": "Retell the change in three sentences, keeping the reason and the unresolved question. Then add a fourth sentence describing what you would do next."
+        },
+        {
+          "id": "path-practice-answer-with-an-alternative",
+          "name": "Offer an alternative in a reply",
+          "summary": "Write a practical response that acknowledges a difficulty and gives a next step.",
+          "sections": [
+            {
+              "title": "Visitor message",
+              "text": "",
+              "examples": [
+                [
+                  "Ik kan om elf uur komen, maar mijn vriend komt later. Kunnen we onze boeken na de ruil bij de balie afgeven?",
+                  "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Separate what you can confirm from what you need to propose. As a writing exercise, assume the desk closes after the exchange and a volunteer can meet the friend at the door.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Given the exercise assumptions, which reply is most helpful?",
+            "choices": [
+              "Yes, the desk is open all day.",
+              "The desk will be closed, so ask the friend to meet a volunteer at the door.",
+              "Thanks for letting us know."
+            ],
+            "answer": 1,
+            "explanation": "This reply answers the request, explains the limit, and offers the available alternative."
+          },
+          "practice": "Write the reply in the course language. Then make a second version in which the visitor is allowed to leave the books but needs to label them."
+        },
+        {
+          "id": "path-practice-recount-results-with-a-limit",
+          "name": "Report what happened and name the limit",
+          "summary": "Use a contrast to distinguish a recorded result from a missing observation.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "De organisatoren hebben deze keer meer geruilde boeken geregistreerd. Ze hebben de mensen die alleen kwamen kijken niet geteld.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Underline the result in the first sentence and the exclusion in the second. Write two connected clauses that give both facts.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Alleen modifies the reason for coming. In the feedback, dat introduces what the volunteer says.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which contrast is supported?",
+            "choices": [
+              "More books were exchanged, but people who only looked were omitted from the count.",
+              "Fewer books were exchanged, but visits increased.",
+              "More people arrived, so more books were counted."
+            ],
+            "answer": 0,
+            "explanation": "The unit of the recorded result is books. This source also names a group missing from the record."
+          },
+          "practice": "Tell a friend what the organizers found. Use “but” or another natural contrast marker to name the excluded group."
+        }
+      ]
+    },
+    {
+      "title": "Upper intermediate",
+      "level": "B2",
+      "lessons": [
+        {
+          "id": "path-weigh-a-cycling-route",
+          "name": "Weigh a cycling route proposal",
+          "summary": "Support a trial with a concession and an evaluation criterion.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Een vrijliggend fietspad zou scholieren meer ruimte geven. Daar staat tegenover dat er minder plek overblijft voor laden en lossen. Een proef is verdedigbaar, mits de gemeente de leveringstijden meeneemt in de evaluatie.",
+                  "A separated bike lane would give pupils more space. On the other hand, less space would remain for loading and unloading. A trial is defensible, provided the municipality includes delivery times in its evaluation."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Daar staat tegenover adds a counterweight. Mits expresses a condition stronger than an example or preference. Keep the safety and delivery criteria distinct.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What condition makes the trial defensible?",
+            "choices": [
+              "Give up on deliveries.",
+              "Track delivery times in the evaluation.",
+              "Count all bikes before any changes."
+            ],
+            "answer": 1,
+            "explanation": "Mits directly connects the condition to the trial."
+          },
+          "practice": "Write a counterproposal and specify how it addresses both cycling space and deliveries. Include one short concession before making your case."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "B2",
+      "lessons": [
+        {
+          "id": "path-practice-compare-sign-and-location",
+          "name": "Balance a good location with clearer signs",
+          "summary": "Acknowledge what improved and recommend a proportionate change.",
+          "sections": [
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Een vrijwilligster zegt dat de nieuwe ruimte makkelijker te vinden was, maar dat sommige bezoekers het bord niet konden lezen. Ze stelt voor om de volgende keer een duidelijker bord te gebruiken.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Separate convenience of the room from readability of the sign. State a recommendation that addresses the observed problem while preserving any benefit.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Alleen modifies the reason for coming. In the feedback, dat introduces what the volunteer says.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which recommendation addresses both points?",
+            "choices": [
+              "Keep the easier-to-find room and test a clearer sign.",
+              "Move the exchange outdoors immediately.",
+              "Keep the sign exactly as it is."
+            ],
+            "answer": 0,
+            "explanation": "The room and the sign are separate parts of the visitor experience. Changing the sign can address the problem without giving up the room’s advantage."
+          },
+          "practice": "Make your recommendation in three sentences. Acknowledge the current sign’s purpose and explain what you would test."
+        },
+        {
+          "id": "path-practice-argue-for-a-better-count",
+          "name": "Argue for a better count",
+          "summary": "Propose a measurement that answers a different question from the original count.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "De organisatoren hebben deze keer meer geruilde boeken geregistreerd. Ze hebben de mensen die alleen kwamen kijken niet geteld.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Een vrijwilligster zegt dat de nieuwe ruimte makkelijker te vinden was, maar dat sommige bezoekers het bord niet konden lezen. Ze stelt voor om de volgende keer een duidelijker bord te gebruiken.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "List two outcomes that the organizers might care about. The record counts exchanges, while the feedback suggests a reason some visitors may have had trouble navigating.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Alleen modifies the reason for coming. In the feedback, dat introduces what the volunteer says.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which measurement would add information about who visited?",
+            "choices": [
+              "Count each book twice.",
+              "Ask staff to estimate the number of signs.",
+              "Count arrivals separately from book exchanges."
+            ],
+            "answer": 2,
+            "explanation": "A separate arrival count would cover people who came without exchanging a book."
+          },
+          "practice": "Write a short proposal for separate arrival and exchange counts. Include an objection about effort and a way to keep the task manageable."
+        },
+        {
+          "id": "path-practice-anticipate-a-counterargument",
+          "name": "Anticipate a counterargument",
+          "summary": "Answer an objection without overstating the evidence.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "De organisatoren hebben deze keer meer geruilde boeken geregistreerd. Ze hebben de mensen die alleen kwamen kijken niet geteld.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Een vrijwilligster zegt dat de nieuwe ruimte makkelijker te vinden was, maar dat sommige bezoekers het bord niet konden lezen. Ze stelt voor om de volgende keer een duidelijker bord te gebruiken.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Imagine someone says a clearer sign is unnecessary because the exchange count rose. Test whether that evidence actually addresses readability.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Alleen modifies the reason for coming. In the feedback, dat introduces what the volunteer says.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which reply deals with the objection?",
+            "choices": [
+              "The count proves fewer people could read the sign.",
+              "The exchange count increased, but it does not measure whether visitors could read the sign.",
+              "The count proves the room must be abandoned."
+            ],
+            "answer": 1,
+            "explanation": "Rising exchanges and difficulty reading the sign can coexist. The count measures a different outcome."
+          },
+          "practice": "Write a polite concession followed by a reason to run a small sign test. Say what result would make you change your mind."
+        }
+      ]
+    },
+    {
+      "title": "Advanced",
+      "level": "C1",
+      "lessons": [
+        {
+          "id": "path-read-a-qualified-conclusion",
+          "name": "Read a qualified conclusion",
+          "summary": "Distinguish a report’s measured result from its tentative explanation.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Sinds de balie langer open is, komen er meer bezoekers na werktijd. Dat wijst mogelijk op een lagere drempel, maar het is vooralsnog niet duidelijk of er ook nieuwe groepen worden bereikt. De tellingen geven geen uitsluitsel over wie eerder al langskwam.",
+                  "Since the desk has stayed open longer, more visitors come after work. That may indicate a lower barrier, but it is not yet clear whether new groups are also being reached. The counts do not settle who was already coming before."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Mogelijk qualifies the inference. Vooralsnog keeps a question open pending further evidence. Geen uitsluitsel rejects certainty about composition while preserving the observed rise in later visits.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which finding does the report actually establish?",
+            "choices": [
+              "More visits occur after work.",
+              "New groups are definitely being reached.",
+              "The barrier has fully disappeared."
+            ],
+            "answer": 0,
+            "explanation": "The first sentence is the observation; the rest identifies unresolved implications."
+          },
+          "practice": "Write a 100-word briefing that separates attendance by time from attendance by group and proposes a way to measure both."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "C1",
+      "lessons": [
+        {
+          "id": "path-practice-preserve-attribution",
+          "name": "Keep claims attached to their sources",
+          "summary": "Distinguish information in a record from a person’s observation.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "De organisatoren hebben deze keer meer geruilde boeken geregistreerd. Ze hebben de mensen die alleen kwamen kijken niet geteld.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Een vrijwilligster zegt dat de nieuwe ruimte makkelijker te vinden was, maar dat sommige bezoekers het bord niet konden lezen. Ze stelt voor om de volgende keer een duidelijker bord te gebruiken.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Trace each claim to the organizers or the volunteer. Identify where the language formally introduces reported speech or uses a phrase equivalent to “according to.”",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Alleen modifies the reason for coming. In the feedback, dat introduces what the volunteer says.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which claim is attributed to the volunteer?",
+            "choices": [
+              "More books were exchanged.",
+              "Some visitors could not read the sign.",
+              "Visitors who only looked were omitted from the count."
+            ],
+            "answer": 1,
+            "explanation": "The second source gives the volunteer’s observations. The organizers provide the count and its limit."
+          },
+          "practice": "Write a two-sentence briefing with a distinct attribution for each source. Then rewrite it as an email without changing who said what."
+        },
+        {
+          "id": "path-practice-detect-an-inference-gap",
+          "name": "Detect a gap between evidence and a claim",
+          "summary": "Identify the evidence required to say whether more people attended.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "De organisatoren hebben deze keer meer geruilde boeken geregistreerd. Ze hebben de mensen die alleen kwamen kijken niet geteld.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Een vrijwilligster zegt dat de nieuwe ruimte makkelijker te vinden was, maar dat sommige bezoekers het bord niet konden lezen. Ze stelt voor om de volgende keer een duidelijker bord te gebruiken.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Separate the unit being counted from the population being discussed. Decide whether both the count and the testimony answer the question of overall attendance.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Alleen modifies the reason for coming. In the feedback, dat introduces what the volunteer says.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What can the sources establish about overall attendance?",
+            "choices": [
+              "They give no complete attendance count.",
+              "They show that every visitor exchanged a book.",
+              "They prove that fewer people came than before."
+            ],
+            "answer": 0,
+            "explanation": "The count covers exchanged books, and the volunteer reports a problem with the sign. Neither gives total attendance."
+          },
+          "practice": "Draft a brief note that gives a supported result, an uncertain finding, and the evidence you would need to resolve it."
+        }
+      ]
+    },
+    {
+      "title": "Proficiency",
+      "level": "C2",
+      "lessons": [
+        {
+          "id": "path-mediate-a-neighborhood-dispute",
+          "name": "Mediate a neighborhood dispute",
+          "summary": "Explain a disagreement about a mixed-use courtyard without overstating either source.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "De bewonerscommissie noemt het plein openbaar op papier, maar ontoegankelijk in de praktijk. Volgens haar maken vaste reserveringen en onduidelijke openingstijden spontaan gebruik steeds moeilijker.",
+                  "The residents’ committee calls the square public on paper but inaccessible in practice. In its view, recurring reservations and unclear hours make spontaneous use increasingly difficult."
+                ],
+                [
+                  "De beheerder wijst erop dat reserveringen juist kleine verenigingen een zekere plek bieden. Zij wil het gebruik niet verder vastleggen, maar acht een vrij inloopuur haalbaar zolang geboekte groepen tijdig weten waar zij aan toe zijn.",
+                  "The manager points out that reservations give small associations a reliable place. She does not want to add more fixed scheduling, but considers an open hour feasible as long as booked groups get timely notice of what to expect."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Openbaar op papier criticizes the gap between legal status and practice. Juist challenges the suggestion that reservations only hinder access. A synthesis distinguishes predictable access for groups from spontaneous access for residents.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What adjustment has a place in a fair synthesis?",
+            "choices": [
+              "Reserve every hour in advance.",
+              "Trial an announced drop-in hour alongside predictable group bookings.",
+              "End access for associations."
+            ],
+            "answer": 1,
+            "explanation": "The manager proposes open access under a notice condition, which addresses the residents’ concern."
+          },
+          "practice": "Write a council summary and a sign for the entrance. In the summary, attribute each concern. On the sign, use shorter wording without promising unrestricted access."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "C2",
+      "lessons": [
+        {
+          "id": "path-practice-synthesize-a-decision-note",
+          "name": "Synthesize evidence for a decision",
+          "summary": "Write a recommendation with sources, limits, and a follow-up measure.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "De organisatoren hebben deze keer meer geruilde boeken geregistreerd. Ze hebben de mensen die alleen kwamen kijken niet geteld.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Een vrijwilligster zegt dat de nieuwe ruimte makkelijker te vinden was, maar dat sommige bezoekers het bord niet konden lezen. Ze stelt voor om de volgende keer een duidelijker bord te gebruiken.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Start with what the count establishes, add the volunteer’s observations separately, then recommend a test. Make clear which decision can be taken before the next event and what would need later evidence.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Alleen modifies the reason for coming. In the feedback, dat introduces what the volunteer says.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which brief supports a decision while respecting both sources?",
+            "choices": [
+              "Attendance rose because the new room was universally easier to find.",
+              "The exchange failed because nobody could read the sign.",
+              "More books were exchanged. Test clearer signs and count arrivals separately next time."
+            ],
+            "answer": 2,
+            "explanation": "A limited test can respond to the feedback. Counting arrivals separately would answer the attendance question."
+          },
+          "practice": "Write a decision note of 100–150 words for organizers. Include two pieces of evidence, one unresolved question, and one test with a success criterion."
+        },
+        {
+          "id": "path-practice-write-for-two-audiences",
+          "name": "Write for two audiences from the same record",
+          "summary": "Adapt register and detail while keeping the findings consistent.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "De organisatoren hebben deze keer meer geruilde boeken geregistreerd. Ze hebben de mensen die alleen kwamen kijken niet geteld.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Een vrijwilligster zegt dat de nieuwe ruimte makkelijker te vinden was, maar dat sommige bezoekers het bord niet konden lezen. Ze stelt voor om de volgende keer een duidelijker bord te gebruiken.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Write separately for the event committee and for future visitors. The committee needs the evidence and its limits. Visitors need an action they can take or an expectation they can rely on.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Alleen modifies the reason for coming. In the feedback, dat introduces what the volunteer says.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which point can appear accurately in both versions?",
+            "choices": [
+              "The new sign has already been installed.",
+              "The team received a suggestion for a clearer sign.",
+              "The report proves every visitor found the room."
+            ],
+            "answer": 1,
+            "explanation": "A clearer sign is proposed. Neither passage says it has been installed or confirms every visitor’s experience."
+          },
+          "practice": "Draft a formal committee note and a public message. Compare them line by line to check that every statement about what has happened remains consistent."
+        }
+      ]
+    }
+  ],
+  "study": [
+    {
+      "id": "guide-ask-for-directions-with-a-map",
+      "title": "Practice directions with a sketch map",
+      "summary": "Use a simple map to check that the words match the route.",
+      "minutes": 5,
+      "lesson": "path-directions",
+      "sections": [
+        [
+          "Draw three places and one turn",
+          "Put home, a station, and a shop on a small map. Draw a road between them. In Dutch, practice asking Waar is het station? while pointing to the place where the walk starts."
+        ],
+        [
+          "Give two instructions",
+          "Describe the route using Ga rechtdoor and either Sla linksaf or Sla rechtsaf. Trace the path as you say it. If you have a partner, see where they stop without showing them the destination first."
+        ],
+        [
+          "Reverse the trip",
+          "Start at the station and give directions back. A left turn may turn into a right turn when you approach from the other side. Let the map tell you what language you need."
+        ]
+      ]
+    },
+    {
+      "id": "guide-dutch-guide-to-giving-a-useful-reply",
+      "title": "Write a useful reply in Dutch",
+      "summary": "Practice answering a request while preserving its timing and practical details.",
+      "minutes": 5,
+      "lesson": "path-practice-ask-about-a-late-arrival",
+      "sections": [
+        [
+          "Read the visitor’s message",
+          "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?",
+          "Ik kan om elf uur komen, maar mijn vriend komt later. Kunnen we onze boeken na de ruil bij de balie afgeven?"
+        ],
+        [
+          "Split the message into two jobs",
+          "Circle what the visitor has already told you about the two arrivals. Underline the question about leaving books. Read it as a request for permission. Plan a reply that directly answers it."
+        ],
+        [
+          "Change how you address the reader",
+          "Write an affirmative response to a friend and a polite refusal from the front desk. Give a brief reason and an alternative in the refusal. Keep the timing consistent in both answers."
+        ],
+        [
+          "Check with a new reader",
+          "Remove the original message and give someone just your reply. Ask them what action they should take. If their answer is uncertain, revise the instruction or the time reference."
+        ]
+      ]
+    },
+    {
+      "id": "guide-dutch-guide-to-verb-retrieval",
+      "title": "Retrieve verb forms in Dutch",
+      "summary": "Learn a contrast from the trainer, then use both forms in short sentences.",
+      "minutes": 5,
+      "lesson": "path-explain-a-missed-connection",
+      "sections": [
+        [
+          "Start with a single verb",
+          "Filter the trainer to “hebben.” Begin with “Tegenwoordige tijd,” then switch to “Voltooide tijd.” Read the full prompt each time. Say who or what the form represents before answering."
+        ],
+        [
+          "Put the forms side by side",
+          "Use “heb” for “ik + hebben” in the first prompt and “heb gehad” for “ik + hebben” in the second. Underline the part that changes. If the main verb stays the same, identify the subject, marker, or auxiliary that supplies the difference."
+        ],
+        [
+          "Try the contrast in context",
+          "Write two short sentences that make the contrast useful. Ask someone to read one English gloss and try to say or write the course-language version from memory. Check it against the trainer before switching verbs."
+        ]
+      ]
+    },
+    {
+      "id": "guide-dutch-guide-to-summarizing-evidence",
+      "title": "Summarize two sources in Dutch",
+      "summary": "Write a short summary that keeps a count, an observation, and an open question distinct.",
+      "minutes": 5,
+      "lesson": "path-practice-synthesize-a-decision-note",
+      "sections": [
+        [
+          "What the organizers recorded",
+          "The organizers recorded more books exchanged this time. They did not count the people who came just to look.",
+          "De organisatoren hebben deze keer meer geruilde boeken geregistreerd. Ze hebben de mensen die alleen kwamen kijken niet geteld."
+        ],
+        [
+          "What the volunteer observed",
+          "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time.",
+          "Een vrijwilligster zegt dat de nieuwe ruimte makkelijker te vinden was, maar dat sommige bezoekers het bord niet konden lezen. Ze stelt voor om de volgende keer een duidelijker bord te gebruiken."
+        ],
+        [
+          "Name the thing being counted",
+          "Write the unit of the first account and identify the group that was omitted. In a second column record the volunteer’s observations and suggestion. Mark which details can be attributed to one source only."
+        ],
+        [
+          "Write for someone deciding what to do",
+          "Draft two sentences that report the findings and one that recommends a reversible test. Keep the suggestion for a clearer sign distinct from what has already happened. Give one question for people who were left out of the records."
+        ]
+      ]
+    }
+  ],
+  "trainer": {
+    "language": "nl",
+    "subjectLabels": {
+      "1": "ik",
+      "2": "jij",
+      "3": "hij / zij / het",
+      "4": "wij",
+      "5": "jullie / zij (plural)"
+    },
+    "formLabels": {
+      "present": "Tegenwoordige tijd",
+      "past": "Voltooide tijd"
+    },
+    "characters": [
+      "é",
+      "ë",
+      "ï"
+    ],
+    "verbs": [
+      {
+        "infinitive": "hebben",
+        "conjugations": {
+          "present": {
+            "1": "heb",
+            "2": "hebt",
+            "3": "heeft",
+            "4": "hebben",
+            "5": "hebben"
+          },
+          "past": {
+            "1": "heb gehad",
+            "2": "hebt gehad",
+            "3": "heeft gehad",
+            "4": "hebben gehad",
+            "5": "hebben gehad"
+          }
+        }
+      },
+      {
+        "infinitive": "werken",
+        "conjugations": {
+          "present": {
+            "1": "werk",
+            "2": "werkt",
+            "3": "werkt",
+            "4": "werken",
+            "5": "werken"
+          },
+          "past": {
+            "1": "heb gewerkt",
+            "2": "hebt gewerkt",
+            "3": "heeft gewerkt",
+            "4": "hebben gewerkt",
+            "5": "hebben gewerkt"
+          }
+        }
+      },
+      {
+        "infinitive": "wonen",
+        "conjugations": {
+          "present": {
+            "1": "woon",
+            "2": "woont",
+            "3": "woont",
+            "4": "wonen",
+            "5": "wonen"
+          },
+          "past": {
+            "1": "heb gewoond",
+            "2": "hebt gewoond",
+            "3": "heeft gewoond",
+            "4": "hebben gewoond",
+            "5": "hebben gewoond"
+          }
+        }
+      },
+      {
+        "infinitive": "lezen",
+        "conjugations": {
+          "present": {
+            "1": "lees",
+            "2": "leest",
+            "3": "leest",
+            "4": "lezen",
+            "5": "lezen"
+          },
+          "past": {
+            "1": "heb gelezen",
+            "2": "hebt gelezen",
+            "3": "heeft gelezen",
+            "4": "hebben gelezen",
+            "5": "hebben gelezen"
+          }
+        }
+      },
+      {
+        "infinitive": "eten",
+        "conjugations": {
+          "present": {
+            "1": "eet",
+            "2": "eet",
+            "3": "eet",
+            "4": "eten",
+            "5": "eten"
+          },
+          "past": {
+            "1": "heb gegeten",
+            "2": "hebt gegeten",
+            "3": "heeft gegeten",
+            "4": "hebben gegeten",
+            "5": "hebben gegeten"
+          }
+        }
+      },
+      {
+        "infinitive": "drinken",
+        "conjugations": {
+          "present": {
+            "1": "drink",
+            "2": "drinkt",
+            "3": "drinkt",
+            "4": "drinken",
+            "5": "drinken"
+          },
+          "past": {
+            "1": "heb gedronken",
+            "2": "hebt gedronken",
+            "3": "heeft gedronken",
+            "4": "hebben gedronken",
+            "5": "hebben gedronken"
+          }
+        }
+      },
+      {
+        "infinitive": "maken",
+        "conjugations": {
+          "present": {
+            "1": "maak",
+            "2": "maakt",
+            "3": "maakt",
+            "4": "maken",
+            "5": "maken"
+          },
+          "past": {
+            "1": "heb gemaakt",
+            "2": "hebt gemaakt",
+            "3": "heeft gemaakt",
+            "4": "hebben gemaakt",
+            "5": "hebben gemaakt"
+          }
+        }
+      },
+      {
+        "infinitive": "zijn",
+        "conjugations": {
+          "present": {
+            "1": "ben",
+            "2": "bent",
+            "3": "is",
+            "4": "zijn",
+            "5": "zijn"
+          },
+          "past": {
+            "1": "ben geweest",
+            "2": "bent geweest",
+            "3": "is geweest",
+            "4": "zijn geweest",
+            "5": "zijn geweest"
+          }
+        }
+      },
+      {
+        "infinitive": "gaan",
+        "conjugations": {
+          "present": {
+            "1": "ga",
+            "2": "gaat",
+            "3": "gaat",
+            "4": "gaan",
+            "5": "gaan"
+          },
+          "past": {
+            "1": "ben gegaan",
+            "2": "bent gegaan",
+            "3": "is gegaan",
+            "4": "zijn gegaan",
+            "5": "zijn gegaan"
+          }
+        }
+      },
+      {
+        "infinitive": "komen",
+        "conjugations": {
+          "present": {
+            "1": "kom",
+            "2": "komt",
+            "3": "komt",
+            "4": "komen",
+            "5": "komen"
+          },
+          "past": {
+            "1": "ben gekomen",
+            "2": "bent gekomen",
+            "3": "is gekomen",
+            "4": "zijn gekomen",
+            "5": "zijn gekomen"
+          }
+        }
+      }
+    ]
+  }
+}

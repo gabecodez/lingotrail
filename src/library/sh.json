@@ -1,0 +1,1565 @@
+{
+  "units": [
+    {
+      "title": "Foundations",
+      "level": "A1",
+      "lessons": [
+        {
+          "id": "path-introductions",
+          "name": "Greet someone across the four standards",
+          "summary": "Start with widely shared polite phrases and named language varieties.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Dobar dan and zovem se are widely recognizable. Bosnian, Croatian, Montenegrin, and Serbian have distinct standard names and conventions. Many basic grammatical patterns are shared. The usual written model here is Latin script.",
+              "examples": [
+                [
+                  "Dobar dan, zovem se Ana.",
+                  "Good day, my name is Ana."
+                ],
+                [
+                  "Kako se zovete?",
+                  "What is your name? (polite or plural)"
+                ],
+                [
+                  "Drago mi je.",
+                  "Nice to meet you."
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which asks a name politely?",
+            "choices": [
+              "Kako se zovete?",
+              "Dobar dan.",
+              "Drago mi je."
+            ],
+            "answer": 0,
+            "explanation": "Zovete addresses a polite listener or a group."
+          },
+          "practice": "Introduce yourself formally and use Drago mi je at the end."
+        },
+        {
+          "id": "path-read-latin-and-serbian-cyrillic",
+          "name": "Recognize Serbian Cyrillic beside Latin spelling",
+          "summary": "Match a few Serbian letters and common digraphs.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Serbian uses both Cyrillic and Latin. In this comparison, Latin lj corresponds to љ, nj to њ, and dž to џ. Recognize the letters in familiar words before attempting whole sentences.",
+              "examples": [
+                [
+                  "Dobar dan / Добар дан",
+                  "Good day"
+                ],
+                [
+                  "ljudi / људи",
+                  "people"
+                ],
+                [
+                  "knjiga / књига",
+                  "book"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which Cyrillic letter represents Latin lj?",
+            "choices": [
+              "њ",
+              "љ",
+              "џ"
+            ],
+            "answer": 1,
+            "explanation": "Љ and љ correspond to Lj and lj."
+          },
+          "practice": "Copy both forms of knjiga and mark nj or њ."
+        },
+        {
+          "id": "path-recognize-regional-word-forms",
+          "name": "Recognize regional vocabulary and pronunciations",
+          "summary": "Compare mlijeko, mleko, and common words for train.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Ijekavian forms such as mlijeko appear in Bosnian, Croatian, Montenegrin, and Ijekavian Serbian. Ekavian mleko is common in Serbia. Vlak is a common Croatian word for train, while voz is common in the other standards.",
+              "examples": [
+                [
+                  "mlijeko / mleko",
+                  "milk, Ijekavian / Ekavian"
+                ],
+                [
+                  "vlak / voz",
+                  "train, common Croatian / common Bosnian, Montenegrin and Serbian"
+                ],
+                [
+                  "Gdje je stanica? / Gde je stanica?",
+                  "Where is the station? Ijekavian / Ekavian forms of “where”"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which is the Ekavian form for milk?",
+            "choices": [
+              "vlak",
+              "mlijeko",
+              "mleko"
+            ],
+            "answer": 2,
+            "explanation": "Mleko has e where mlijeko has ije."
+          },
+          "practice": "Make a travel phrase with vlak and one with voz, then label the model used."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "A1",
+      "lessons": [
+        {
+          "id": "path-practice-pack-three-everyday-items",
+          "name": "Recognize everyday items",
+          "summary": "Match common words to objects you could carry or use today.",
+          "sections": [
+            {
+              "title": "Vocabulary in this task",
+              "text": "Say each word while picturing its object. Look for accent marks or script features that let you recognize the word again. When there are alternatives, pick one for speaking practice.",
+              "examples": [
+                [
+                  "knjiga, књига",
+                  "book"
+                ],
+                [
+                  "hljeb, kruh, hleb, хлеб",
+                  "bread"
+                ],
+                [
+                  "voda, вода",
+                  "water"
+                ],
+                [
+                  "hrana, храна",
+                  "food"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which entry names bread?",
+            "choices": [
+              "knjiga, књига",
+              "hljeb, kruh, hleb, хлеб",
+              "voda, вода",
+              "hrana, храна"
+            ],
+            "answer": 1,
+            "explanation": "In this set, hljeb, kruh, hleb, хлеб corresponds to “bread.”"
+          },
+          "practice": "List three items for a study break, then recall each word from the English name. Use the dictionary to check its spelling."
+        },
+        {
+          "id": "path-practice-read-time-and-place-words",
+          "name": "Recognize time and place words",
+          "summary": "Distinguish words for when something happens from a question about its location.",
+          "sections": [
+            {
+              "title": "Vocabulary in this task",
+              "text": "Make a time column and a place column. Some languages use the same word for two days relative to today. In context, use the verb or the surrounding sentence to decide which time is meant.",
+              "examples": [
+                [
+                  "danas, данас",
+                  "today"
+                ],
+                [
+                  "sutra, сутра",
+                  "tomorrow"
+                ],
+                [
+                  "sada, сада",
+                  "now"
+                ],
+                [
+                  "gdje, gde, где",
+                  "where"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which entry asks a question about location?",
+            "choices": [
+              "danas, данас",
+              "sutra, сутра",
+              "sada, сада",
+              "gdje, gde, где"
+            ],
+            "answer": 3,
+            "explanation": "In this set, gdje, gde, где corresponds to “where.”"
+          },
+          "practice": "Use two time words with a familiar action. Then ask where that action takes place. Copy a question from the course as a model."
+        }
+      ]
+    },
+    {
+      "title": "Elementary",
+      "level": "A2",
+      "lessons": [
+        {
+          "id": "path-read-two-train-notices",
+          "name": "Read two versions of a train notice",
+          "summary": "Find the new platform in Croatian and Serbian models.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Vlak polazi s trećeg perona umjesto s drugog. Polazak je u 16 sati.",
+                  "The train leaves from platform three instead of two. It departs at 4 p.m. (Croatian model)"
+                ],
+                [
+                  "Воз полази са трећег перона уместо са другог. Полазак је у 16 часова.",
+                  "The train leaves from platform three instead of two. It departs at 4 p.m. (Serbian Ekavian, Cyrillic)"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Vlak and воз name the train. Umjesto and уместо mark the substituted platform. Both notices give identical travel details.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which platform should you use?",
+            "choices": [
+              "Platform two",
+              "Platform three",
+              "Platform sixteen"
+            ],
+            "answer": 1,
+            "explanation": "Trećeg and трећег mean third."
+          },
+          "practice": "Send someone the new time and platform in one of the two models."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "A2",
+      "lessons": [
+        {
+          "id": "path-practice-look-up-a-venue",
+          "name": "Find the right place on a notice",
+          "summary": "Tell public buildings apart and choose the right term for a destination.",
+          "sections": [
+            {
+              "title": "Vocabulary in this task",
+              "text": "Compare the meanings before you turn the nouns into destination phrases. If a form changes in a sentence, write that form next to the dictionary form.",
+              "examples": [
+                [
+                  "biblioteka, knjižnica, библиотека",
+                  "library"
+                ],
+                [
+                  "škola, школа",
+                  "school"
+                ],
+                [
+                  "tržnica, pijaca, пијаца",
+                  "market"
+                ],
+                [
+                  "kuća, кућа",
+                  "house"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which entry is the right destination for borrowing a book?",
+            "choices": [
+              "škola, школа",
+              "tržnica, pijaca, пијаца",
+              "kuća, кућа",
+              "biblioteka, knjižnica, библиотека"
+            ],
+            "answer": 3,
+            "explanation": "In this set, biblioteka, knjižnica, библиотека corresponds to “library.”"
+          },
+          "practice": "Make two short notices for the same event in different places. Give a place and time in each. Then give a friend only one notice and ask them to identify the destination."
+        },
+        {
+          "id": "path-practice-read-a-changed-venue",
+          "name": "Find the time and the new venue",
+          "summary": "Read a short notice and locate its time, place, and the reason for a closure.",
+          "sections": [
+            {
+              "title": "Event notice",
+              "text": "",
+              "examples": [
+                [
+                  "Razmjena knjiga održat će se u jedanaest sati u biblioteci. Mjesto sastanka na otvorenom zatvoreno je zbog kiše.",
+                  "The book exchange will take place at eleven at the library. The outdoor meeting place is closed because of the rain."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Copy the time and the destination from the first sentence. Use the second sentence to identify the place to avoid and the reason it is unavailable.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "U jedanaest sati gives the time. This workbook uses a Latin-script Ijekavian model.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Where and when should a visitor arrive?",
+            "choices": [
+              "At the library at eleven",
+              "Outside at eleven",
+              "At the library in the evening"
+            ],
+            "answer": 0,
+            "explanation": "The first sentence gives eleven at the library. The second sentence rules out the outdoor meeting spot."
+          },
+          "practice": "Write a one-line reminder. Then move the event to the afternoon and change its location. Keep the two versions as separate messages."
+        },
+        {
+          "id": "path-practice-ask-about-a-late-arrival",
+          "name": "Ask a practical follow-up question",
+          "summary": "Pick out a yes/no request in a short message about plans.",
+          "sections": [
+            {
+              "title": "Visitor message",
+              "text": "",
+              "examples": [
+                [
+                  "Mogu doći u jedanaest, ali moj prijatelj stiže kasnije. Možemo li nakon razmjene ostaviti naše knjige na pultu?",
+                  "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Find the two arrival times before you read the request. Read the question separately and find the action the writer wants permission to take.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What permission does the writer ask for?",
+            "choices": [
+              "To leave books at the desk after the exchange",
+              "To move the event outside",
+              "To delay the start until the friend arrives"
+            ],
+            "answer": 0,
+            "explanation": "The writer’s friend will arrive later, and the question asks what can happen to their books after the event."
+          },
+          "practice": "Keep the opening sentence. Ask whether your friend can pick up a book at the desk instead. Give one affirmative reply and one polite refusal."
+        },
+        {
+          "id": "path-practice-separate-information-from-a-request",
+          "name": "Separate information from a request",
+          "summary": "Work out which parts of a plan are confirmed and which still need an answer.",
+          "sections": [
+            {
+              "title": "Event notice",
+              "text": "",
+              "examples": [
+                [
+                  "Razmjena knjiga održat će se u jedanaest sati u biblioteci. Mjesto sastanka na otvorenom zatvoreno je zbog kiše.",
+                  "The book exchange will take place at eleven at the library. The outdoor meeting place is closed because of the rain."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Visitor message",
+              "text": "",
+              "examples": [
+                [
+                  "Mogu doći u jedanaest, ali moj prijatelj stiže kasnije. Možemo li nakon razmjene ostaviti naše knjige na pultu?",
+                  "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Label the sentences “schedule,” “reason,” “availability,” and “request.” A request can be understood without treating it as an agreed arrangement.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "U jedanaest sati gives the time. This workbook uses a Latin-script Ijekavian model.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which point still needs a reply?",
+            "choices": [
+              "Whether the books can be left at the desk",
+              "Whether it is raining",
+              "Where the exchange starts"
+            ],
+            "answer": 0,
+            "explanation": "The notice gives the venue and the reason for the change. The visitor’s question about the desk remains open."
+          },
+          "practice": "Send one sentence confirming the venue and a separate question about dropping off the books."
+        }
+      ]
+    },
+    {
+      "title": "Intermediate",
+      "level": "B1",
+      "lessons": [
+        {
+          "id": "path-retell-a-past-trip",
+          "name": "Retell a changed route",
+          "summary": "Use a past participle, a reason, and a decision.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Krenula sam na posao, ali autobus nije došao. Zato sam nazvala kolegicu i otišla do druge stanice. Na kraju sam stigla na vrijeme.",
+                  "I set off for work, but the bus did not come. So I called a colleague and went to another stop. In the end I arrived on time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Krenula, nazvala, and otišla agree here with the feminine speaker. Zato introduces the response to the missed bus. Na kraju sets up the outcome.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What was the outcome?",
+            "choices": [
+              "The speaker arrived on time.",
+              "The speaker never left home.",
+              "The colleague missed a train."
+            ],
+            "answer": 0,
+            "explanation": "Stigla na vrijeme means arrived on time."
+          },
+          "practice": "Retell the story for a speaker of a different gender and adjust three participles."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "B1",
+      "lessons": [
+        {
+          "id": "path-practice-retell-a-changed-plan",
+          "name": "Retell a change of plans",
+          "summary": "Connect a reason, a new arrangement, and a visitor’s next step.",
+          "sections": [
+            {
+              "title": "Event notice",
+              "text": "",
+              "examples": [
+                [
+                  "Razmjena knjiga održat će se u jedanaest sati u biblioteci. Mjesto sastanka na otvorenom zatvoreno je zbog kiše.",
+                  "The book exchange will take place at eleven at the library. The outdoor meeting place is closed because of the rain."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Visitor message",
+              "text": "",
+              "examples": [
+                [
+                  "Mogu doći u jedanaest, ali moj prijatelj stiže kasnije. Možemo li nakon razmjene ostaviti naše knjige na pultu?",
+                  "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Arrange the facts in order. Start with the outdoor spot becoming unavailable, move to the library arrangement, then add what the visitor needs to find out.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "U jedanaest sati gives the time. This workbook uses a Latin-script Ijekavian model.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which sequence preserves the two sources?",
+            "choices": [
+              "The drop-off is rejected, causing the site to move outside.",
+              "The friend arrives first and decides to close the library.",
+              "Rain closes the outdoor spot, the exchange is at the library, and a visitor asks about a late drop-off."
+            ],
+            "answer": 2,
+            "explanation": "The notice explains the venue and the visitor adds a practical question. Neither announces an answer to that question."
+          },
+          "practice": "Retell the change in three sentences, keeping the reason and the unresolved question. Then add a fourth sentence describing what you would do next."
+        },
+        {
+          "id": "path-practice-answer-with-an-alternative",
+          "name": "Offer an alternative in a reply",
+          "summary": "Write a practical response that acknowledges a difficulty and gives a next step.",
+          "sections": [
+            {
+              "title": "Visitor message",
+              "text": "",
+              "examples": [
+                [
+                  "Mogu doći u jedanaest, ali moj prijatelj stiže kasnije. Možemo li nakon razmjene ostaviti naše knjige na pultu?",
+                  "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Separate what you can confirm from what you need to propose. As a writing exercise, assume the desk closes after the exchange and a volunteer can meet the friend at the door.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Given the exercise assumptions, which reply is most helpful?",
+            "choices": [
+              "Yes, the desk is open all day.",
+              "The desk will be closed, so ask the friend to meet a volunteer at the door.",
+              "Thanks for letting us know."
+            ],
+            "answer": 1,
+            "explanation": "This reply answers the request, explains the limit, and offers the available alternative."
+          },
+          "practice": "Write the reply in the course language. Then make a second version in which the visitor is allowed to leave the books but needs to label them."
+        },
+        {
+          "id": "path-practice-recount-results-with-a-limit",
+          "name": "Report what happened and name the limit",
+          "summary": "Use a contrast to distinguish a recorded result from a missing observation.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Organizatori su ovaj put zabilježili više razmijenjenih knjiga. Nisu brojali ljude koji su došli samo pogledati.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Underline the result in the first sentence and the exclusion in the second. Write two connected clauses that give both facts.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Samo limits the uncounted group. Kaže da introduces the volunteer’s observations.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which contrast is supported?",
+            "choices": [
+              "Fewer books were exchanged, but visits increased.",
+              "More books were exchanged, but people who only looked were omitted from the count.",
+              "More people arrived, so more books were counted."
+            ],
+            "answer": 1,
+            "explanation": "The unit of the recorded result is books. This source also names a group missing from the record."
+          },
+          "practice": "Tell a friend what the organizers found. Use “but” or another natural contrast marker to name the excluded group."
+        },
+        {
+          "id": "path-practice-contrast-two-verb-forms",
+          "name": "Compare two verb prompts",
+          "summary": "Choose a form or sentence pattern from the speaker and situation in the prompt.",
+          "sections": [
+            {
+              "title": "Compare the prompt and the answer",
+              "text": "Read each prompt with its label. Say what changed between the first two answers. It may be a person, time, aspect, or the kind of sentence the prompt asks for.",
+              "examples": [
+                [
+                  "sam / jesam",
+                  "biti — ja (present)"
+                ],
+                [
+                  "su / jesu",
+                  "biti — oni / one (present)"
+                ],
+                [
+                  "imam",
+                  "imati — ja (present)"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which answer matches “biti — oni / one (present)”?",
+            "choices": [
+              "sam / jesam",
+              "su / jesu",
+              "imam"
+            ],
+            "answer": 1,
+            "explanation": "“biti — oni / one (present)” calls for su / jesu."
+          },
+          "practice": "Use the verb trainer to repeat both prompts. Then pick a new verb and write two sentences that make the reason for the change clear."
+        }
+      ]
+    },
+    {
+      "title": "Upper intermediate",
+      "level": "B2",
+      "lessons": [
+        {
+          "id": "path-compare-variants-in-a-proposal",
+          "name": "Compare conditions in a proposal",
+          "summary": "Recognize uvjet and uslov in an argument.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Dulje radno vrijeme može pomoći posjetiteljima, pod uvjetom da se osigura dovoljno osoblja. Prvo bi trebalo provesti probno razdoblje.",
+                  "Longer hours can help visitors provided sufficient staff are arranged. A trial should come first. (Croatian model)"
+                ],
+                [
+                  "Duže radno vreme može pomoći posetiocima, pod uslovom da se obezbedi dovoljno osoblja. Prvo bi trebalo sprovesti probni period.",
+                  "Longer hours can help visitors provided sufficient staff are arranged. A trial should come first. (Serbian Ekavian model)"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Uvjet and uslov express the same condition in these model registers. Drafter choices include vocabulary and Ekavian or Ijekavian vowels. The staffing requirement remains unchanged.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What does each version require?",
+            "choices": [
+              "Enough staff",
+              "A different building",
+              "Immediate permanent opening"
+            ],
+            "answer": 0,
+            "explanation": "The condition specifies enough staff."
+          },
+          "practice": "Write a follow-up recommendation in one model with an evaluation measure."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "B2",
+      "lessons": [
+        {
+          "id": "path-practice-compare-sign-and-location",
+          "name": "Balance a good location with clearer signs",
+          "summary": "Acknowledge what improved and recommend a proportionate change.",
+          "sections": [
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Volonterka kaže da je novu prostoriju bilo lakše pronaći, ali da neki posjetioci nisu mogli pročitati natpis. Predlaže jasniji natpis sljedeći put.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Separate convenience of the room from readability of the sign. State a recommendation that addresses the observed problem while preserving any benefit.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Samo limits the uncounted group. Kaže da introduces the volunteer’s observations.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which recommendation addresses both points?",
+            "choices": [
+              "Keep the easier-to-find room and test a clearer sign.",
+              "Move the exchange outdoors immediately.",
+              "Keep the sign exactly as it is."
+            ],
+            "answer": 0,
+            "explanation": "The room and the sign are separate parts of the visitor experience. Changing the sign can address the problem without giving up the room’s advantage."
+          },
+          "practice": "Make your recommendation in three sentences. Acknowledge the current sign’s purpose and explain what you would test."
+        },
+        {
+          "id": "path-practice-argue-for-a-better-count",
+          "name": "Argue for a better count",
+          "summary": "Propose a measurement that answers a different question from the original count.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Organizatori su ovaj put zabilježili više razmijenjenih knjiga. Nisu brojali ljude koji su došli samo pogledati.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Volonterka kaže da je novu prostoriju bilo lakše pronaći, ali da neki posjetioci nisu mogli pročitati natpis. Predlaže jasniji natpis sljedeći put.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "List two outcomes that the organizers might care about. The record counts exchanges, while the feedback suggests a reason some visitors may have had trouble navigating.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Samo limits the uncounted group. Kaže da introduces the volunteer’s observations.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which measurement would add information about who visited?",
+            "choices": [
+              "Count each book twice.",
+              "Ask staff to estimate the number of signs.",
+              "Count arrivals separately from book exchanges."
+            ],
+            "answer": 2,
+            "explanation": "A separate arrival count would cover people who came without exchanging a book."
+          },
+          "practice": "Write a short proposal for separate arrival and exchange counts. Include an objection about effort and a way to keep the task manageable."
+        },
+        {
+          "id": "path-practice-anticipate-a-counterargument",
+          "name": "Anticipate a counterargument",
+          "summary": "Answer an objection without overstating the evidence.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Organizatori su ovaj put zabilježili više razmijenjenih knjiga. Nisu brojali ljude koji su došli samo pogledati.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Volonterka kaže da je novu prostoriju bilo lakše pronaći, ali da neki posjetioci nisu mogli pročitati natpis. Predlaže jasniji natpis sljedeći put.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Imagine someone says a clearer sign is unnecessary because the exchange count rose. Test whether that evidence actually addresses readability.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Samo limits the uncounted group. Kaže da introduces the volunteer’s observations.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which reply deals with the objection?",
+            "choices": [
+              "The count proves fewer people could read the sign.",
+              "The count proves the room must be abandoned.",
+              "The exchange count increased, but it does not measure whether visitors could read the sign."
+            ],
+            "answer": 2,
+            "explanation": "Rising exchanges and difficulty reading the sign can coexist. The count measures a different outcome."
+          },
+          "practice": "Write a polite concession followed by a reason to run a small sign test. Say what result would make you change your mind."
+        },
+        {
+          "id": "path-practice-draft-an-accessible-notice",
+          "name": "Draft a notice readers can act on",
+          "summary": "Revise a public message in response to a report of confusion.",
+          "sections": [
+            {
+              "title": "Event notice",
+              "text": "",
+              "examples": [
+                [
+                  "Razmjena knjiga održat će se u jedanaest sati u biblioteci. Mjesto sastanka na otvorenom zatvoreno je zbog kiše.",
+                  "The book exchange will take place at eleven at the library. The outdoor meeting place is closed because of the rain."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Volonterka kaže da je novu prostoriju bilo lakše pronaći, ali da neki posjetioci nisu mogli pročitati natpis. Predlaže jasniji natpis sljedeći put.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Identify the details a newcomer must see first. Use the volunteer’s feedback to decide how to display those details, without inventing directions.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "U jedanaest sati gives the time. This workbook uses a Latin-script Ijekavian model.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which information belongs at the start of the revised notice?",
+            "choices": [
+              "A comparison of event totals",
+              "An explanation of the volunteer’s role",
+              "The event, eleven o’clock, and the library"
+            ],
+            "answer": 2,
+            "explanation": "A newcomer first needs to know what is happening and where and when to go."
+          },
+          "practice": "Write a sign with a short heading and two lines. Then read it aloud as an announcement for someone who cannot see the sign."
+        }
+      ]
+    },
+    {
+      "title": "Advanced",
+      "level": "C1",
+      "lessons": [
+        {
+          "id": "path-recognize-a-qualified-commitment",
+          "name": "Recognize a qualified commitment",
+          "summary": "Keep a trial separate from a promise of expansion.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Uprava ne isključuje produženje radnog vremena. Ipak, odluka zavisi od rezultata probe i od toga može li se osigurati dovoljno osoblja.",
+                  "Management does not rule out extending the hours. Still, the decision depends on the results of the trial and whether enough staff can be secured."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Ne isključuje leaves an option open. Ipak and zavisi od mark both dependencies. A fair briefing preserves how much has actually been promised.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What has management agreed to here?",
+            "choices": [
+              "An unconditional extension",
+              "A possibility subject to trial results and staffing",
+              "A permanent reduction in service"
+            ],
+            "answer": 1,
+            "explanation": "The phrasing withholds a firm decision."
+          },
+          "practice": "Rewrite the statement in plain language and retain both conditions."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "C1",
+      "lessons": [
+        {
+          "id": "path-practice-preserve-attribution",
+          "name": "Keep claims attached to their sources",
+          "summary": "Distinguish information in a record from a person’s observation.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Organizatori su ovaj put zabilježili više razmijenjenih knjiga. Nisu brojali ljude koji su došli samo pogledati.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Volonterka kaže da je novu prostoriju bilo lakše pronaći, ali da neki posjetioci nisu mogli pročitati natpis. Predlaže jasniji natpis sljedeći put.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Trace each claim to the organizers or the volunteer. Identify where the language formally introduces reported speech or uses a phrase equivalent to “according to.”",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Samo limits the uncounted group. Kaže da introduces the volunteer’s observations.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which claim is attributed to the volunteer?",
+            "choices": [
+              "More books were exchanged.",
+              "Some visitors could not read the sign.",
+              "Visitors who only looked were omitted from the count."
+            ],
+            "answer": 1,
+            "explanation": "The second source gives the volunteer’s observations. The organizers provide the count and its limit."
+          },
+          "practice": "Write a two-sentence briefing with a distinct attribution for each source. Then rewrite it as an email without changing who said what."
+        },
+        {
+          "id": "path-practice-detect-an-inference-gap",
+          "name": "Detect a gap between evidence and a claim",
+          "summary": "Identify the evidence required to say whether more people attended.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Organizatori su ovaj put zabilježili više razmijenjenih knjiga. Nisu brojali ljude koji su došli samo pogledati.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Volonterka kaže da je novu prostoriju bilo lakše pronaći, ali da neki posjetioci nisu mogli pročitati natpis. Predlaže jasniji natpis sljedeći put.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Separate the unit being counted from the population being discussed. Decide whether both the count and the testimony answer the question of overall attendance.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Samo limits the uncounted group. Kaže da introduces the volunteer’s observations.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What can the sources establish about overall attendance?",
+            "choices": [
+              "They give no complete attendance count.",
+              "They show that every visitor exchanged a book.",
+              "They prove that fewer people came than before."
+            ],
+            "answer": 0,
+            "explanation": "The count covers exchanged books, and the volunteer reports a problem with the sign. Neither gives total attendance."
+          },
+          "practice": "Draft a brief note that gives a supported result, an uncertain finding, and the evidence you would need to resolve it."
+        },
+        {
+          "id": "path-practice-edit-an-overstated-headline",
+          "name": "Edit an overstated headline",
+          "summary": "Make a headline accurate without burying the main result.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Organizatori su ovaj put zabilježili više razmijenjenih knjiga. Nisu brojali ljude koji su došli samo pogledati.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Test the headline “Record visitor turnout at the library” against the report. Look for the comparative phrase and the category it describes.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Samo limits the uncounted group. Kaže da introduces the volunteer’s observations.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which rewrite keeps the reported comparison?",
+            "choices": [
+              "More books exchanged at the library event",
+              "All library visitors took part",
+              "No attendance changes this time"
+            ],
+            "answer": 0,
+            "explanation": "The original comparison is between numbers of exchanged books. The headline can state that clearly without claiming a turnout record."
+          },
+          "practice": "Write an accurate headline and a one-sentence caption that identifies the count’s limitation. Then make a version suitable for the organizers’ newsletter."
+        },
+        {
+          "id": "path-practice-translate-scope-with-care",
+          "name": "Translate who is included and excluded",
+          "summary": "Preserve a quantifier and a restriction in a careful paraphrase.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Organizatori su ovaj put zabilježili više razmijenjenih knjiga. Nisu brojali ljude koji su došli samo pogledati.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Volonterka kaže da je novu prostoriju bilo lakše pronaći, ali da neki posjetioci nisu mogli pročitati natpis. Predlaže jasniji natpis sljedeći put.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Find the parts corresponding to “some visitors” and “only came to look.” Compare their effects before and after you change phrasing.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Samo limits the uncounted group. Kaže da introduces the volunteer’s observations.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which change would materially alter the first account?",
+            "choices": [
+              "Replacing “people who only came to look” with “everyone who looked.”",
+              "Using a close synonym for “recorded.”",
+              "Naming the organizers in the first sentence."
+            ],
+            "answer": 0,
+            "explanation": "People may both look and exchange books. The word “only” limits the excluded group to people who came just to look."
+          },
+          "practice": "Write two paraphrases, one in the course language and one in English. Mark which words preserve the quantifier and the excluded group in each."
+        }
+      ]
+    },
+    {
+      "title": "Proficiency",
+      "level": "C2",
+      "lessons": [
+        {
+          "id": "path-mediate-four-standards-in-a-public-brief",
+          "name": "Mediate a shared notice across standards",
+          "summary": "Separate shared information from the wording choices local readers expect.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Urednici žele zadržati riječi koje posjetitelji poznaju iz svojih redovnih obavijesti. Smatraju da lokalno izdanje može poštovati taj izbor, sve dok se vrijeme i mjesto događaja ne mijenjaju.",
+                  "The editors want to keep words visitors recognize from their regular notices. They think a local edition can respect that choice provided the event time and place stay the same."
+                ],
+                [
+                  "Координатори предлажу заједничко обавештење са јасно наведеним датумом и улазом. Ако се верзије штампају у различитим писмима, сваку треба проверити према истом распореду.",
+                  "Coordinators propose a shared notice with a clearly stated date and entrance. If versions are printed in different scripts, each should be checked against the same schedule."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Riječi and обавештење appear in different local and script models. Preserve the practical details exactly, and distinguish those invariants from vocabulary and script decisions.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What should the editors verify across versions?",
+            "choices": [
+              "That wording and scripts are always identical",
+              "That the date, place, and entrance agree",
+              "That regional preferences are erased"
+            ],
+            "answer": 1,
+            "explanation": "Both accounts make actionable details the shared criteria."
+          },
+          "practice": "Write a shared editorial brief and two short sample notices in distinct standards or scripts. Keep the date and entrance identical, and justify the audience choices."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "C2",
+      "lessons": [
+        {
+          "id": "path-practice-synthesize-a-decision-note",
+          "name": "Synthesize evidence for a decision",
+          "summary": "Write a recommendation with sources, limits, and a follow-up measure.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Organizatori su ovaj put zabilježili više razmijenjenih knjiga. Nisu brojali ljude koji su došli samo pogledati.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Volonterka kaže da je novu prostoriju bilo lakše pronaći, ali da neki posjetioci nisu mogli pročitati natpis. Predlaže jasniji natpis sljedeći put.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Start with what the count establishes, add the volunteer’s observations separately, then recommend a test. Make clear which decision can be taken before the next event and what would need later evidence.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Samo limits the uncounted group. Kaže da introduces the volunteer’s observations.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which brief supports a decision while respecting both sources?",
+            "choices": [
+              "Attendance rose because the new room was universally easier to find.",
+              "The exchange failed because nobody could read the sign.",
+              "More books were exchanged. Test clearer signs and count arrivals separately next time."
+            ],
+            "answer": 2,
+            "explanation": "A limited test can respond to the feedback. Counting arrivals separately would answer the attendance question."
+          },
+          "practice": "Write a decision note of 100–150 words for organizers. Include two pieces of evidence, one unresolved question, and one test with a success criterion."
+        },
+        {
+          "id": "path-practice-write-for-two-audiences",
+          "name": "Write for two audiences from the same record",
+          "summary": "Adapt register and detail while keeping the findings consistent.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Organizatori su ovaj put zabilježili više razmijenjenih knjiga. Nisu brojali ljude koji su došli samo pogledati.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Volonterka kaže da je novu prostoriju bilo lakše pronaći, ali da neki posjetioci nisu mogli pročitati natpis. Predlaže jasniji natpis sljedeći put.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Write separately for the event committee and for future visitors. The committee needs the evidence and its limits. Visitors need an action they can take or an expectation they can rely on.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Samo limits the uncounted group. Kaže da introduces the volunteer’s observations.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which point can appear accurately in both versions?",
+            "choices": [
+              "The new sign has already been installed.",
+              "The team received a suggestion for a clearer sign.",
+              "The report proves every visitor found the room."
+            ],
+            "answer": 1,
+            "explanation": "A clearer sign is proposed. Neither passage says it has been installed or confirms every visitor’s experience."
+          },
+          "practice": "Draft a formal committee note and a public message. Compare them line by line to check that every statement about what has happened remains consistent."
+        },
+        {
+          "id": "path-practice-revise-a-misleading-summary",
+          "name": "Revise a misleading summary",
+          "summary": "Edit a short summary that overstates both the numbers and the feedback.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Organizatori su ovaj put zabilježili više razmijenjenih knjiga. Nisu brojali ljude koji su došli samo pogledati.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Volonterka kaže da je novu prostoriju bilo lakše pronaći, ali da neki posjetioci nisu mogli pročitati natpis. Predlaže jasniji natpis sljedeći put.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Review this draft: “More people came, and everyone found the room easily.” Identify the two changes of scope, then determine which details can be retained in a translation.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Samo limits the uncounted group. Kaže da introduces the volunteer’s observations.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What are the two overstatements?",
+            "choices": [
+              "It gives too much detail about the weather and the start time.",
+              "The draft converts books into people and a volunteer’s observation into a claim about everyone.",
+              "It repeats the exact units and attribution of both sources."
+            ],
+            "answer": 1,
+            "explanation": "Neither passage supplies those broad visitor claims. The counts and the feedback should remain distinct."
+          },
+          "practice": "Rewrite the two claims as an accurate brief. Add a translator’s note explaining exactly which words in your draft make the scope clear."
+        },
+        {
+          "id": "path-practice-mediate-a-review-meeting",
+          "name": "Mediate a review meeting",
+          "summary": "Design questions that let different participants test the same proposal.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Organizatori su ovaj put zabilježili više razmijenjenih knjiga. Nisu brojali ljude koji su došli samo pogledati.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Volonterka kaže da je novu prostoriju bilo lakše pronaći, ali da neki posjetioci nisu mogli pročitati natpis. Predlaže jasniji natpis sljedeći put.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Give the organizers and the volunteer each one question tied to what they observed. Then add an open question for visitors whose experiences may be missing from both accounts.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Samo limits the uncounted group. Kaže da introduces the volunteer’s observations.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which question would fill an important gap?",
+            "choices": [
+              "Why did everyone prefer the room?",
+              "What made it difficult to find or use the room, even if you did not exchange a book?",
+              "How many signs did all visitors read correctly?"
+            ],
+            "answer": 1,
+            "explanation": "The open question can capture barriers without assuming respondents liked the room or successfully read the sign."
+          },
+          "practice": "Write a meeting agenda with three questions, a neutral opening summary, and one condition for recommending a permanent change."
+        }
+      ]
+    }
+  ],
+  "study": [
+    {
+      "id": "guide-bcms-guide-to-reading-a-notice",
+      "title": "Read a short notice in Bosnian, Croatian, Montenegrin, and Serbian",
+      "summary": "Find the time, place, and exception before checking the full translation.",
+      "minutes": 5,
+      "lesson": "path-practice-read-a-changed-venue",
+      "sections": [
+        [
+          "Find the detail you came for",
+          "Hide the English line below and skim the notice. Write the time and destination as separate notes. Underline the phrase that explains why the other meeting spot is closed."
+        ],
+        [
+          "Notice to annotate",
+          "The book exchange will take place at eleven at the library. The outdoor meeting place is closed because of the rain.",
+          "Razmjena knjiga održat će se u jedanaest sati u biblioteci. Mjesto sastanka na otvorenom zatvoreno je zbog kiše."
+        ],
+        [
+          "Check one word in context",
+          "Look up “biblioteka, knjižnica, библиотека” and compare its entry with the way it appears in the notice. Record the complete place phrase. If the form differs, copy both forms onto the same card."
+        ],
+        [
+          "Test yourself with a new plan",
+          "Change the hour and the place. Write your own notice and give it to a partner. Ask them when and where to go and which place to avoid. Check whether they can answer without translating everything."
+        ]
+      ]
+    },
+    {
+      "id": "guide-bcms-guide-to-giving-a-useful-reply",
+      "title": "Write a useful reply in Bosnian, Croatian, Montenegrin, and Serbian",
+      "summary": "Practice answering a request while preserving its timing and practical details.",
+      "minutes": 5,
+      "lesson": "path-practice-ask-about-a-late-arrival",
+      "sections": [
+        [
+          "Read the visitor’s message",
+          "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?",
+          "Mogu doći u jedanaest, ali moj prijatelj stiže kasnije. Možemo li nakon razmjene ostaviti naše knjige na pultu?"
+        ],
+        [
+          "Split the message into two jobs",
+          "Circle what the visitor has already told you about the two arrivals. Underline the question about leaving books. Read it as a request for permission. Plan a reply that directly answers it."
+        ],
+        [
+          "Change how you address the reader",
+          "Write an affirmative response to a friend and a polite refusal from the front desk. Give a brief reason and an alternative in the refusal. Keep the timing consistent in both answers."
+        ],
+        [
+          "Check with a new reader",
+          "Remove the original message and give someone just your reply. Ask them what action they should take. If their answer is uncertain, revise the instruction or the time reference."
+        ]
+      ]
+    },
+    {
+      "id": "guide-bcms-guide-to-verb-retrieval",
+      "title": "Retrieve verb forms in Bosnian, Croatian, Montenegrin, and Serbian",
+      "summary": "Learn a contrast from the trainer, then use both forms in short sentences.",
+      "minutes": 5,
+      "lesson": "path-practice-contrast-two-verb-forms",
+      "sections": [
+        [
+          "Start with a single verb",
+          "Filter the trainer to “biti.” Begin with “ja (present),” then switch to “oni / one (present).” Read the full prompt each time. Say who or what the form represents before answering."
+        ],
+        [
+          "Put the forms side by side",
+          "Use “sam” for “biti” in the first prompt and “su” for “biti” in the second. Underline the part that changes. If the main verb stays the same, identify the subject, marker, or auxiliary that supplies the difference."
+        ],
+        [
+          "Try the contrast in context",
+          "Write two short sentences that make the contrast useful. Ask someone to read one English gloss and try to say or write the course-language version from memory. Check it against the trainer before switching verbs."
+        ]
+      ]
+    },
+    {
+      "id": "guide-bcms-guide-to-summarizing-evidence",
+      "title": "Summarize two sources in Bosnian, Croatian, Montenegrin, and Serbian",
+      "summary": "Write a short summary that keeps a count, an observation, and an open question distinct.",
+      "minutes": 5,
+      "lesson": "path-practice-synthesize-a-decision-note",
+      "sections": [
+        [
+          "What the organizers recorded",
+          "The organizers recorded more books exchanged this time. They did not count the people who came just to look.",
+          "Organizatori su ovaj put zabilježili više razmijenjenih knjiga. Nisu brojali ljude koji su došli samo pogledati."
+        ],
+        [
+          "What the volunteer observed",
+          "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time.",
+          "Volonterka kaže da je novu prostoriju bilo lakše pronaći, ali da neki posjetioci nisu mogli pročitati natpis. Predlaže jasniji natpis sljedeći put."
+        ],
+        [
+          "Name the thing being counted",
+          "Write the unit of the first account and identify the group that was omitted. In a second column record the volunteer’s observations and suggestion. Mark which details can be attributed to one source only."
+        ],
+        [
+          "Write for someone deciding what to do",
+          "Draft two sentences that report the findings and one that recommends a reversible test. Keep the suggestion for a clearer sign distinct from what has already happened. Give one question for people who were left out of the records."
+        ]
+      ]
+    }
+  ],
+  "trainer": {
+    "language": "sh",
+    "subjectLabels": {
+      "1": ""
+    },
+    "formLabels": {
+      "first": "ja (present)",
+      "plural": "oni / one (present)"
+    },
+    "characters": [
+      "č",
+      "ć",
+      "đ",
+      "š",
+      "ž"
+    ],
+    "verbs": [
+      {
+        "infinitive": "biti",
+        "conjugations": {
+          "first": {
+            "1": [
+              "sam",
+              "jesam"
+            ]
+          },
+          "plural": {
+            "1": [
+              "su",
+              "jesu"
+            ]
+          }
+        }
+      },
+      {
+        "infinitive": "imati",
+        "conjugations": {
+          "first": {
+            "1": "imam"
+          },
+          "plural": {
+            "1": "imaju"
+          }
+        }
+      },
+      {
+        "infinitive": "pisati",
+        "conjugations": {
+          "first": {
+            "1": "pišem"
+          },
+          "plural": {
+            "1": "pišu"
+          }
+        }
+      },
+      {
+        "infinitive": "čitati",
+        "conjugations": {
+          "first": {
+            "1": "čitam"
+          },
+          "plural": {
+            "1": "čitaju"
+          }
+        }
+      },
+      {
+        "infinitive": "raditi",
+        "conjugations": {
+          "first": {
+            "1": "radim"
+          },
+          "plural": {
+            "1": "rade"
+          }
+        }
+      },
+      {
+        "infinitive": "govoriti",
+        "conjugations": {
+          "first": {
+            "1": "govorim"
+          },
+          "plural": {
+            "1": "govore"
+          }
+        }
+      },
+      {
+        "infinitive": "ići",
+        "conjugations": {
+          "first": {
+            "1": "idem"
+          },
+          "plural": {
+            "1": "idu"
+          }
+        }
+      },
+      {
+        "infinitive": "piti",
+        "conjugations": {
+          "first": {
+            "1": "pijem"
+          },
+          "plural": {
+            "1": "piju"
+          }
+        }
+      }
+    ],
+    "description": "Enter a shared Latin-script present form. These examples practice grammar common to the four standards."
+  }
+}

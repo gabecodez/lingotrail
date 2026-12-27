@@ -1,0 +1,324 @@
+{
+  "catalog": {
+    "de": {
+      "name": "German",
+      "native": "Deutsch",
+      "locale": "de",
+      "flag": "de"
+    },
+    "fr": {
+      "name": "French",
+      "native": "Français",
+      "locale": "fr",
+      "flag": "fr"
+    },
+    "es": {
+      "name": "Spanish",
+      "native": "Español",
+      "locale": "es",
+      "flag": "es"
+    },
+    "it": {
+      "name": "Italian",
+      "native": "Italiano",
+      "locale": "it",
+      "flag": "it"
+    },
+    "pt-BR": {
+      "name": "Brazilian Portuguese",
+      "native": "Português do Brasil",
+      "locale": "pt-BR",
+      "flag": "br"
+    },
+    "nl": {
+      "name": "Dutch",
+      "native": "Nederlands",
+      "locale": "nl",
+      "flag": "nl"
+    },
+    "pl": {
+      "name": "Polish",
+      "native": "Polski",
+      "locale": "pl",
+      "flag": "pl"
+    },
+    "sv": {
+      "name": "Swedish",
+      "native": "Svenska",
+      "locale": "sv",
+      "flag": "se"
+    },
+    "ja": {
+      "name": "Japanese",
+      "native": "日本語",
+      "locale": "ja",
+      "flag": "jp"
+    },
+    "ko": {
+      "name": "Korean",
+      "native": "한국어",
+      "locale": "ko",
+      "flag": "kr"
+    },
+    "bar": {
+      "name": "Bavarian",
+      "native": "Boarisch",
+      "locale": "bar",
+      "flag": null
+    },
+    "swg": {
+      "name": "Swabian",
+      "native": "Schwäbisch",
+      "locale": "swg",
+      "flag": null
+    },
+    "gsw": {
+      "name": "Swiss German",
+      "native": "Züritüütsch",
+      "locale": "gsw",
+      "flag": "ch"
+    },
+    "fr-x-africa": {
+      "name": "African French",
+      "native": "Français en Afrique",
+      "locale": "fr",
+      "flag": null
+    },
+    "zh-Hans": {
+      "name": "Mandarin Chinese",
+      "native": "普通话",
+      "locale": "zh-Hans",
+      "flag": "cn"
+    },
+    "vi": {
+      "name": "Vietnamese",
+      "native": "Tiếng Việt",
+      "locale": "vi",
+      "flag": "vn"
+    },
+    "eo": {
+      "name": "Esperanto",
+      "native": "Esperanto",
+      "locale": "eo",
+      "flag": "eo"
+    },
+    "tok": {
+      "name": "Toki Pona",
+      "native": "toki pona",
+      "locale": "tok",
+      "flag": null
+    },
+    "ru": {
+      "name": "Russian",
+      "native": "Русский язык",
+      "locale": "ru",
+      "flag": "ru"
+    },
+    "uk": {
+      "name": "Ukrainian",
+      "native": "Українська мова",
+      "locale": "uk",
+      "flag": "ua"
+    },
+    "cs": {
+      "name": "Czech",
+      "native": "Čeština",
+      "locale": "cs",
+      "flag": "cz"
+    },
+    "es-MX": {
+      "name": "Mexican Spanish",
+      "native": "Español de México",
+      "locale": "es-MX",
+      "flag": "mx"
+    },
+    "la": {
+      "name": "Classical and Ecclesiastical Latin",
+      "native": "Lingua Latina",
+      "locale": "la",
+      "flag": null
+    },
+    "pt-PT": {
+      "name": "European Portuguese",
+      "native": "Português de Portugal",
+      "locale": "pt-PT",
+      "flag": "pt"
+    },
+    "hi": {
+      "name": "Hindi",
+      "native": "हिन्दी",
+      "locale": "hi",
+      "flag": "in"
+    },
+    "ur": {
+      "name": "Urdu",
+      "native": "اردو",
+      "locale": "ur",
+      "flag": "pk"
+    },
+    "ne": {
+      "name": "Nepali",
+      "native": "नेपाली",
+      "locale": "ne",
+      "flag": "np"
+    },
+    "hu": {
+      "name": "Hungarian",
+      "native": "Magyar",
+      "locale": "hu",
+      "flag": "hu"
+    },
+    "nb": {
+      "name": "Norwegian Bokmål",
+      "native": "Norsk bokmål",
+      "locale": "nb",
+      "flag": "no"
+    },
+    "nl-BE": {
+      "name": "Belgian Dutch (Flemish)",
+      "native": "Belgisch-Nederlands",
+      "locale": "nl-BE",
+      "flag": "be"
+    },
+    "es-ES": {
+      "name": "Spanish from Spain",
+      "native": "Español de España",
+      "locale": "es-ES",
+      "flag": "es"
+    },
+    "da": {
+      "name": "Danish",
+      "native": "Dansk",
+      "locale": "da",
+      "flag": "dk"
+    },
+    "rm": {
+      "name": "Swiss Romansh",
+      "native": "Rumantsch Grischun",
+      "locale": "rm",
+      "flag": "ch"
+    },
+    "ro": {
+      "name": "Romanian",
+      "native": "Română",
+      "locale": "ro",
+      "flag": "ro"
+    },
+    "el": {
+      "name": "Modern Greek",
+      "native": "Νέα ελληνικά",
+      "locale": "el",
+      "flag": "gr"
+    },
+    "sh": {
+      "name": "Bosnian, Croatian, Montenegrin, and Serbian",
+      "native": "Bosanski, hrvatski, crnogorski i srpski",
+      "locale": "sh",
+      "flag": null
+    },
+    "ar": {
+      "name": "Modern Standard Arabic",
+      "native": "العربية الفصحى",
+      "locale": "ar",
+      "flag": null
+    },
+    "fa": {
+      "name": "Persian (Iran)",
+      "native": "فارسی",
+      "locale": "fa",
+      "flag": "ir"
+    },
+    "tr": {
+      "name": "Turkish",
+      "native": "Türkçe",
+      "locale": "tr",
+      "flag": "tr"
+    },
+    "id": {
+      "name": "Indonesian",
+      "native": "Bahasa Indonesia",
+      "locale": "id",
+      "flag": "id"
+    },
+    "fi": {
+      "name": "Finnish",
+      "native": "Suomi",
+      "locale": "fi",
+      "flag": "fi"
+    },
+    "is": {
+      "name": "Icelandic",
+      "native": "Íslenska",
+      "locale": "is",
+      "flag": "is"
+    },
+    "ca": {
+      "name": "Catalan",
+      "native": "Català",
+      "locale": "ca",
+      "flag": "es-ct"
+    },
+    "gl": {
+      "name": "Galician",
+      "native": "Galego",
+      "locale": "gl",
+      "flag": "es-ga"
+    },
+    "eu": {
+      "name": "Basque (Euskara Batua)",
+      "native": "Euskara",
+      "locale": "eu",
+      "flag": "es-pv"
+    },
+    "ga": {
+      "name": "Irish (Gaeilge)",
+      "native": "Gaeilge",
+      "locale": "ga",
+      "flag": "ie"
+    },
+    "cy": {
+      "name": "Welsh",
+      "native": "Cymraeg",
+      "locale": "cy",
+      "flag": "gb-wls"
+    },
+    "ka": {
+      "name": "Georgian",
+      "native": "ქართული",
+      "locale": "ka",
+      "flag": "ge"
+    }
+  },
+  "levels": [
+    [
+      "A1",
+      "Beginner",
+      "Start with familiar phrases, core forms, and everyday exchanges."
+    ],
+    [
+      "A2",
+      "Elementary",
+      "Read short everyday messages and give practical replies."
+    ],
+    [
+      "B1",
+      "Intermediate",
+      "Connect events, explain reasons, and describe a next step."
+    ],
+    [
+      "B2",
+      "Upper intermediate",
+      "Make a case, weigh alternatives, and address objections."
+    ],
+    [
+      "C1",
+      "Advanced",
+      "Interpret implied meaning and qualify claims precisely."
+    ],
+    [
+      "C2",
+      "Proficiency",
+      "Synthesize different perspectives and fine-tune wording for an audience."
+    ]
+  ]
+}

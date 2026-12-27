@@ -1,0 +1,1553 @@
+{
+  "units": [
+    {
+      "title": "Foundations",
+      "level": "A1",
+      "lessons": [
+        {
+          "id": "path-introductions",
+          "name": "Greet a group and address it directly",
+          "summary": "Use vosotros or vosotras in a familiar group in much of Spain.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Vosotros or vosotras commonly addresses a familiar group in much of mainland Spain. Ustedes with third-person plural forms is a polite option and is widely used for all plural address in several parts of Spain, including the Canary Islands.",
+              "examples": [
+                [
+                  "Hola, soy Ana. ¿Cómo os llamáis?",
+                  "Hi, I’m Ana. What are your names? (familiar group)"
+                ],
+                [
+                  "¿De dónde sois?",
+                  "Where are you all from?"
+                ],
+                [
+                  "¿De dónde son ustedes?",
+                  "Where are you all from? (ustedes form)"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which verb form matches familiar vosotros?",
+            "choices": [
+              "sois",
+              "son",
+              "soy"
+            ],
+            "answer": 0,
+            "explanation": "Sois is the vosotros form of ser."
+          },
+          "practice": "Ask one person and then a familiar group where they are from."
+        },
+        {
+          "id": "path-recognize-spain-vocabulary",
+          "name": "Recognize common vocabulary in Spain",
+          "summary": "Use móvil, ordenador, and billete in simple questions.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Móvil commonly means a mobile phone, ordenador a computer, and billete a transport ticket in Spain. Words vary across the Spanish-speaking world, so use the setting to recognize the intended meaning.",
+              "examples": [
+                [
+                  "¿Dónde está mi móvil?",
+                  "Where is my phone?"
+                ],
+                [
+                  "Necesito un ordenador.",
+                  "I need a computer."
+                ],
+                [
+                  "¿Dónde compro un billete?",
+                  "Where do I buy a ticket?"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which word refers to a train ticket here?",
+            "choices": [
+              "móvil",
+              "ordenador",
+              "billete"
+            ],
+            "answer": 2,
+            "explanation": "Billete is the transport ticket."
+          },
+          "practice": "Ask where to buy two train tickets and where you can use a computer."
+        },
+        {
+          "id": "path-present-perfect-with-today",
+          "name": "Read recent actions with he and habéis",
+          "summary": "Recognize a present perfect in a current time frame.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "In much of Spain, the present perfect with haber and a participle is common when events are located within a current period, such as hoy. Usage varies by region and context.",
+              "examples": [
+                [
+                  "Hoy he leído el mensaje.",
+                  "I read the message today."
+                ],
+                [
+                  "¿Habéis comido ya?",
+                  "Have you all eaten yet?"
+                ],
+                [
+                  "Ayer leí el mensaje.",
+                  "I read the message yesterday."
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which has a present perfect form for vosotros?",
+            "choices": [
+              "he leído",
+              "habéis comido",
+              "leí"
+            ],
+            "answer": 1,
+            "explanation": "Habéis is the vosotros form of haber."
+          },
+          "practice": "Ask a familiar group what they have done today, then say what you did yesterday."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "A1",
+      "lessons": [
+        {
+          "id": "path-practice-pack-three-everyday-items",
+          "name": "Recognize everyday items",
+          "summary": "Match common words to objects you could carry or use today.",
+          "sections": [
+            {
+              "title": "Vocabulary in this task",
+              "text": "Say each word while picturing its object. Look for accent marks or script features that let you recognize the word again. When there are alternatives, pick one for speaking practice.",
+              "examples": [
+                [
+                  "libro",
+                  "book"
+                ],
+                [
+                  "pan",
+                  "bread"
+                ],
+                [
+                  "agua",
+                  "water"
+                ],
+                [
+                  "comida",
+                  "food"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which entry names bread?",
+            "choices": [
+              "pan",
+              "libro",
+              "agua",
+              "comida"
+            ],
+            "answer": 0,
+            "explanation": "In this set, pan corresponds to “bread.”"
+          },
+          "practice": "List three items for a study break, then recall each word from the English name. Use the dictionary to check its spelling."
+        },
+        {
+          "id": "path-practice-read-time-and-place-words",
+          "name": "Recognize time and place words",
+          "summary": "Distinguish words for when something happens from a question about its location.",
+          "sections": [
+            {
+              "title": "Vocabulary in this task",
+              "text": "Make a time column and a place column. Some languages use the same word for two days relative to today. In context, use the verb or the surrounding sentence to decide which time is meant.",
+              "examples": [
+                [
+                  "hoy",
+                  "today"
+                ],
+                [
+                  "mañana",
+                  "tomorrow"
+                ],
+                [
+                  "ahora",
+                  "now"
+                ],
+                [
+                  "dónde",
+                  "where"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which entry asks a question about location?",
+            "choices": [
+              "hoy",
+              "mañana",
+              "dónde",
+              "ahora"
+            ],
+            "answer": 2,
+            "explanation": "In this set, dónde corresponds to “where.”"
+          },
+          "practice": "Use two time words with a familiar action. Then ask where that action takes place. Copy a question from the course as a model."
+        }
+      ]
+    },
+    {
+      "title": "Elementary",
+      "level": "A2",
+      "lessons": [
+        {
+          "id": "path-read-a-train-platform-in-spain",
+          "name": "Read a train platform notice",
+          "summary": "Confirm a new platform and departure time.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "El tren a Valencia saldrá del andén cuatro, no del dos. Si ya tenéis billete, podéis pasar directamente.",
+                  "The train to Valencia will leave from platform four instead of two. If you already have tickets, you can go straight through."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Andén means platform. Tenéis and podéis address the familiar group in this message.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Where should the group go?",
+            "choices": [
+              "Platform two",
+              "Platform four",
+              "Another station"
+            ],
+            "answer": 1,
+            "explanation": "Andén cuatro is the new platform."
+          },
+          "practice": "Tell a familiar group the platform and what to do with their tickets."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "A2",
+      "lessons": [
+        {
+          "id": "path-practice-look-up-a-venue",
+          "name": "Find the right place on a notice",
+          "summary": "Tell public buildings apart and choose the right term for a destination.",
+          "sections": [
+            {
+              "title": "Vocabulary in this task",
+              "text": "Compare the meanings before you turn the nouns into destination phrases. If a form changes in a sentence, write that form next to the dictionary form.",
+              "examples": [
+                [
+                  "biblioteca",
+                  "library"
+                ],
+                [
+                  "escuela",
+                  "school"
+                ],
+                [
+                  "mercado",
+                  "market"
+                ],
+                [
+                  "casa",
+                  "house"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which entry is the right destination for borrowing a book?",
+            "choices": [
+              "escuela",
+              "mercado",
+              "biblioteca",
+              "casa"
+            ],
+            "answer": 2,
+            "explanation": "In this set, biblioteca corresponds to “library.”"
+          },
+          "practice": "Make two short notices for the same event in different places. Give a place and time in each. Then give a friend only one notice and ask them to identify the destination."
+        },
+        {
+          "id": "path-practice-read-a-changed-venue",
+          "name": "Find the time and the new venue",
+          "summary": "Read a short notice and locate its time, place, and the reason for a closure.",
+          "sections": [
+            {
+              "title": "Event notice",
+              "text": "",
+              "examples": [
+                [
+                  "El intercambio de libros tendrá lugar a las once en la biblioteca. El punto de encuentro al aire libre está cerrado por la lluvia.",
+                  "The book exchange will take place at eleven at the library. The outdoor meeting place is closed because of the rain."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Copy the time and the destination from the first sentence. Use the second sentence to identify the place to avoid and the reason it is unavailable.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Tendrá lugar gives the event as a future arrangement. Notice a las before the hour.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Where and when should a visitor arrive?",
+            "choices": [
+              "Outside at eleven",
+              "At the library at eleven",
+              "At the library in the evening"
+            ],
+            "answer": 1,
+            "explanation": "The first sentence gives eleven at the library. The second sentence rules out the outdoor meeting spot."
+          },
+          "practice": "Write a one-line reminder. Then move the event to the afternoon and change its location. Keep the two versions as separate messages."
+        },
+        {
+          "id": "path-practice-ask-about-a-late-arrival",
+          "name": "Ask a practical follow-up question",
+          "summary": "Pick out a yes/no request in a short message about plans.",
+          "sections": [
+            {
+              "title": "Visitor message",
+              "text": "",
+              "examples": [
+                [
+                  "Puedo ir a las once, pero mi amigo llegará más tarde. ¿Podemos dejar nuestros libros en el mostrador después del intercambio?",
+                  "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Find the two arrival times before you read the request. Read the question separately and find the action the writer wants permission to take.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What permission does the writer ask for?",
+            "choices": [
+              "To move the event outside",
+              "To leave books at the desk after the exchange",
+              "To delay the start until the friend arrives"
+            ],
+            "answer": 1,
+            "explanation": "The writer’s friend will arrive later, and the question asks what can happen to their books after the event."
+          },
+          "practice": "Keep the opening sentence. Ask whether your friend can pick up a book at the desk instead. Give one affirmative reply and one polite refusal."
+        },
+        {
+          "id": "path-practice-separate-information-from-a-request",
+          "name": "Separate information from a request",
+          "summary": "Work out which parts of a plan are confirmed and which still need an answer.",
+          "sections": [
+            {
+              "title": "Event notice",
+              "text": "",
+              "examples": [
+                [
+                  "El intercambio de libros tendrá lugar a las once en la biblioteca. El punto de encuentro al aire libre está cerrado por la lluvia.",
+                  "The book exchange will take place at eleven at the library. The outdoor meeting place is closed because of the rain."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Visitor message",
+              "text": "",
+              "examples": [
+                [
+                  "Puedo ir a las once, pero mi amigo llegará más tarde. ¿Podemos dejar nuestros libros en el mostrador después del intercambio?",
+                  "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Label the sentences “schedule,” “reason,” “availability,” and “request.” A request can be understood without treating it as an agreed arrangement.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Tendrá lugar gives the event as a future arrangement. Notice a las before the hour.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which point still needs a reply?",
+            "choices": [
+              "Whether it is raining",
+              "Whether the books can be left at the desk",
+              "Where the exchange starts"
+            ],
+            "answer": 1,
+            "explanation": "The notice gives the venue and the reason for the change. The visitor’s question about the desk remains open."
+          },
+          "practice": "Send one sentence confirming the venue and a separate question about dropping off the books."
+        }
+      ]
+    },
+    {
+      "title": "Intermediate",
+      "level": "B1",
+      "lessons": [
+        {
+          "id": "path-recount-a-planned-trip",
+          "name": "Recount a disrupted plan",
+          "summary": "Use background and completed events to tell a clear story.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Íbamos a salir después de comer, pero se nos hizo tarde. Cuando llegamos a la estación, el tren ya había salido. Compramos otro billete y llamamos al alojamiento.",
+                  "We were going to leave after lunch, but we ran late. By the time we reached the station, the train had already left. We bought another ticket and called our accommodation."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Íbamos a sets up the plan. Había salido places the departure before llegamos. The preterite moves the story forward afterward.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What happened before they reached the station?",
+            "choices": [
+              "The train left.",
+              "They called the accommodation.",
+              "They bought a replacement ticket."
+            ],
+            "answer": 0,
+            "explanation": "Ya había salido precedes the arrival."
+          },
+          "practice": "Write a similar short account with one event that had already happened by the time you arrived."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "B1",
+      "lessons": [
+        {
+          "id": "path-practice-retell-a-changed-plan",
+          "name": "Retell a change of plans",
+          "summary": "Connect a reason, a new arrangement, and a visitor’s next step.",
+          "sections": [
+            {
+              "title": "Event notice",
+              "text": "",
+              "examples": [
+                [
+                  "El intercambio de libros tendrá lugar a las once en la biblioteca. El punto de encuentro al aire libre está cerrado por la lluvia.",
+                  "The book exchange will take place at eleven at the library. The outdoor meeting place is closed because of the rain."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Visitor message",
+              "text": "",
+              "examples": [
+                [
+                  "Puedo ir a las once, pero mi amigo llegará más tarde. ¿Podemos dejar nuestros libros en el mostrador después del intercambio?",
+                  "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Arrange the facts in order. Start with the outdoor spot becoming unavailable, move to the library arrangement, then add what the visitor needs to find out.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Tendrá lugar gives the event as a future arrangement. Notice a las before the hour.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which sequence preserves the two sources?",
+            "choices": [
+              "Rain closes the outdoor spot, the exchange is at the library, and a visitor asks about a late drop-off.",
+              "The drop-off is rejected, causing the site to move outside.",
+              "The friend arrives first and decides to close the library."
+            ],
+            "answer": 0,
+            "explanation": "The notice explains the venue and the visitor adds a practical question. Neither announces an answer to that question."
+          },
+          "practice": "Retell the change in three sentences, keeping the reason and the unresolved question. Then add a fourth sentence describing what you would do next."
+        },
+        {
+          "id": "path-practice-answer-with-an-alternative",
+          "name": "Offer an alternative in a reply",
+          "summary": "Write a practical response that acknowledges a difficulty and gives a next step.",
+          "sections": [
+            {
+              "title": "Visitor message",
+              "text": "",
+              "examples": [
+                [
+                  "Puedo ir a las once, pero mi amigo llegará más tarde. ¿Podemos dejar nuestros libros en el mostrador después del intercambio?",
+                  "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Separate what you can confirm from what you need to propose. As a writing exercise, assume the desk closes after the exchange and a volunteer can meet the friend at the door.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Given the exercise assumptions, which reply is most helpful?",
+            "choices": [
+              "Yes, the desk is open all day.",
+              "Thanks for letting us know.",
+              "The desk will be closed, so ask the friend to meet a volunteer at the door."
+            ],
+            "answer": 2,
+            "explanation": "This reply answers the request, explains the limit, and offers the available alternative."
+          },
+          "practice": "Write the reply in the course language. Then make a second version in which the visitor is allowed to leave the books but needs to label them."
+        },
+        {
+          "id": "path-practice-recount-results-with-a-limit",
+          "name": "Report what happened and name the limit",
+          "summary": "Use a contrast to distinguish a recorded result from a missing observation.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Los organizadores han registrado más libros intercambiados esta vez. No han contado a quienes solo han venido a mirar.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Underline the result in the first sentence and the exclusion in the second. Write two connected clauses that give both facts.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "The present perfect han registrado presents the completed count as relevant now. Only the group named after a quienes is excluded.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which contrast is supported?",
+            "choices": [
+              "Fewer books were exchanged, but visits increased.",
+              "More people arrived, so more books were counted.",
+              "More books were exchanged, but people who only looked were omitted from the count."
+            ],
+            "answer": 2,
+            "explanation": "The unit of the recorded result is books. This source also names a group missing from the record."
+          },
+          "practice": "Tell a friend what the organizers found. Use “but” or another natural contrast marker to name the excluded group."
+        },
+        {
+          "id": "path-practice-contrast-two-verb-forms",
+          "name": "Compare two verb prompts",
+          "summary": "Choose a form or sentence pattern from the speaker and situation in the prompt.",
+          "sections": [
+            {
+              "title": "Compare the prompt and the answer",
+              "text": "Read each prompt with its label. Say what changed between the first two answers. It may be a person, time, aspect, or the kind of sentence the prompt asks for.",
+              "examples": [
+                [
+                  "sois",
+                  "ser — Vosotros (present)"
+                ],
+                [
+                  "habéis sido",
+                  "ser — Vosotros (present perfect)"
+                ],
+                [
+                  "estáis",
+                  "estar — Vosotros (present)"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which answer matches “ser — Vosotros (present perfect)”?",
+            "choices": [
+              "sois",
+              "estáis",
+              "habéis sido"
+            ],
+            "answer": 2,
+            "explanation": "“ser — Vosotros (present perfect)” calls for habéis sido."
+          },
+          "practice": "Use the verb trainer to repeat both prompts. Then pick a new verb and write two sentences that make the reason for the change clear."
+        }
+      ]
+    },
+    {
+      "title": "Upper intermediate",
+      "level": "B2",
+      "lessons": [
+        {
+          "id": "path-negotiate-an-event-invitation",
+          "name": "Negotiate an event itinerary",
+          "summary": "Use a condition when inviting a familiar group.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Podéis venir antes para ver la exposición, siempre que no se cierre el acceso durante el montaje. Si no os viene bien, quedamos directamente a la hora del concierto.",
+                  "You can come earlier to see the exhibition, provided access does not close during setup. If that does not suit you, we can just meet at concert time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Siempre que introduces the condition and takes subjunctive here. Os viene bien addresses the familiar group. Directamente marks the simpler alternative.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What could prevent the early visit?",
+            "choices": [
+              "Access might close during setup.",
+              "The concert starts the day before.",
+              "The group must learn a new language."
+            ],
+            "answer": 0,
+            "explanation": "The condition is about access while the display is being set up."
+          },
+          "practice": "Write a reply to a familiar group with a different time, one condition, and one fallback."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "B2",
+      "lessons": [
+        {
+          "id": "path-practice-compare-sign-and-location",
+          "name": "Balance a good location with clearer signs",
+          "summary": "Acknowledge what improved and recommend a proportionate change.",
+          "sections": [
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Una voluntaria dice que la sala nueva era más fácil de encontrar, pero que algunos visitantes no han podido leer el cartel. Sugiere poner un cartel más claro la próxima vez.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Separate convenience of the room from readability of the sign. State a recommendation that addresses the observed problem while preserving any benefit.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "The present perfect han registrado presents the completed count as relevant now. Only the group named after a quienes is excluded.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which recommendation addresses both points?",
+            "choices": [
+              "Move the exchange outdoors immediately.",
+              "Keep the easier-to-find room and test a clearer sign.",
+              "Keep the sign exactly as it is."
+            ],
+            "answer": 1,
+            "explanation": "The room and the sign are separate parts of the visitor experience. Changing the sign can address the problem without giving up the room’s advantage."
+          },
+          "practice": "Make your recommendation in three sentences. Acknowledge the current sign’s purpose and explain what you would test."
+        },
+        {
+          "id": "path-practice-argue-for-a-better-count",
+          "name": "Argue for a better count",
+          "summary": "Propose a measurement that answers a different question from the original count.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Los organizadores han registrado más libros intercambiados esta vez. No han contado a quienes solo han venido a mirar.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Una voluntaria dice que la sala nueva era más fácil de encontrar, pero que algunos visitantes no han podido leer el cartel. Sugiere poner un cartel más claro la próxima vez.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "List two outcomes that the organizers might care about. The record counts exchanges, while the feedback suggests a reason some visitors may have had trouble navigating.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "The present perfect han registrado presents the completed count as relevant now. Only the group named after a quienes is excluded.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which measurement would add information about who visited?",
+            "choices": [
+              "Count arrivals separately from book exchanges.",
+              "Count each book twice.",
+              "Ask staff to estimate the number of signs."
+            ],
+            "answer": 0,
+            "explanation": "A separate arrival count would cover people who came without exchanging a book."
+          },
+          "practice": "Write a short proposal for separate arrival and exchange counts. Include an objection about effort and a way to keep the task manageable."
+        },
+        {
+          "id": "path-practice-anticipate-a-counterargument",
+          "name": "Anticipate a counterargument",
+          "summary": "Answer an objection without overstating the evidence.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Los organizadores han registrado más libros intercambiados esta vez. No han contado a quienes solo han venido a mirar.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Una voluntaria dice que la sala nueva era más fácil de encontrar, pero que algunos visitantes no han podido leer el cartel. Sugiere poner un cartel más claro la próxima vez.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Imagine someone says a clearer sign is unnecessary because the exchange count rose. Test whether that evidence actually addresses readability.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "The present perfect han registrado presents the completed count as relevant now. Only the group named after a quienes is excluded.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which reply deals with the objection?",
+            "choices": [
+              "The exchange count increased, but it does not measure whether visitors could read the sign.",
+              "The count proves fewer people could read the sign.",
+              "The count proves the room must be abandoned."
+            ],
+            "answer": 0,
+            "explanation": "Rising exchanges and difficulty reading the sign can coexist. The count measures a different outcome."
+          },
+          "practice": "Write a polite concession followed by a reason to run a small sign test. Say what result would make you change your mind."
+        },
+        {
+          "id": "path-practice-draft-an-accessible-notice",
+          "name": "Draft a notice readers can act on",
+          "summary": "Revise a public message in response to a report of confusion.",
+          "sections": [
+            {
+              "title": "Event notice",
+              "text": "",
+              "examples": [
+                [
+                  "El intercambio de libros tendrá lugar a las once en la biblioteca. El punto de encuentro al aire libre está cerrado por la lluvia.",
+                  "The book exchange will take place at eleven at the library. The outdoor meeting place is closed because of the rain."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Una voluntaria dice que la sala nueva era más fácil de encontrar, pero que algunos visitantes no han podido leer el cartel. Sugiere poner un cartel más claro la próxima vez.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Identify the details a newcomer must see first. Use the volunteer’s feedback to decide how to display those details, without inventing directions.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Tendrá lugar gives the event as a future arrangement. Notice a las before the hour.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which information belongs at the start of the revised notice?",
+            "choices": [
+              "The event, eleven o’clock, and the library",
+              "A comparison of event totals",
+              "An explanation of the volunteer’s role"
+            ],
+            "answer": 0,
+            "explanation": "A newcomer first needs to know what is happening and where and when to go."
+          },
+          "practice": "Write a sign with a short heading and two lines. Then read it aloud as an announcement for someone who cannot see the sign."
+        }
+      ]
+    },
+    {
+      "title": "Advanced",
+      "level": "C1",
+      "lessons": [
+        {
+          "id": "path-interpret-a-qualified-announcement",
+          "name": "Interpret a qualified institutional announcement",
+          "summary": "Distinguish a proposal from a confirmed decision.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "El ayuntamiento estudia ampliar el horario del centro. La medida, de aprobarse, se aplicaría primero en dos barrios, pendiente de contar con personal suficiente.",
+                  "The town council is considering extending the center’s hours. If approved, the measure would first be implemented in two districts, subject to sufficient staffing."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Estudia shows the proposal is under consideration. De aprobarse gives a condition, and se aplicaría shows that the rollout is hypothetical.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which description preserves the official announcement?",
+            "choices": [
+              "Extended hours have been guaranteed.",
+              "A proposed trial depends on approval and staffing.",
+              "The center has closed permanently."
+            ],
+            "answer": 1,
+            "explanation": "Both approval and staffing remain open."
+          },
+          "practice": "Rewrite the notice in direct, plain Spanish and keep the two conditions explicit."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "C1",
+      "lessons": [
+        {
+          "id": "path-practice-preserve-attribution",
+          "name": "Keep claims attached to their sources",
+          "summary": "Distinguish information in a record from a person’s observation.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Los organizadores han registrado más libros intercambiados esta vez. No han contado a quienes solo han venido a mirar.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Una voluntaria dice que la sala nueva era más fácil de encontrar, pero que algunos visitantes no han podido leer el cartel. Sugiere poner un cartel más claro la próxima vez.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Trace each claim to the organizers or the volunteer. Identify where the language formally introduces reported speech or uses a phrase equivalent to “according to.”",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "The present perfect han registrado presents the completed count as relevant now. Only the group named after a quienes is excluded.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which claim is attributed to the volunteer?",
+            "choices": [
+              "More books were exchanged.",
+              "Visitors who only looked were omitted from the count.",
+              "Some visitors could not read the sign."
+            ],
+            "answer": 2,
+            "explanation": "The second source gives the volunteer’s observations. The organizers provide the count and its limit."
+          },
+          "practice": "Write a two-sentence briefing with a distinct attribution for each source. Then rewrite it as an email without changing who said what."
+        },
+        {
+          "id": "path-practice-detect-an-inference-gap",
+          "name": "Detect a gap between evidence and a claim",
+          "summary": "Identify the evidence required to say whether more people attended.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Los organizadores han registrado más libros intercambiados esta vez. No han contado a quienes solo han venido a mirar.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Una voluntaria dice que la sala nueva era más fácil de encontrar, pero que algunos visitantes no han podido leer el cartel. Sugiere poner un cartel más claro la próxima vez.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Separate the unit being counted from the population being discussed. Decide whether both the count and the testimony answer the question of overall attendance.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "The present perfect han registrado presents the completed count as relevant now. Only the group named after a quienes is excluded.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What can the sources establish about overall attendance?",
+            "choices": [
+              "They show that every visitor exchanged a book.",
+              "They give no complete attendance count.",
+              "They prove that fewer people came than before."
+            ],
+            "answer": 1,
+            "explanation": "The count covers exchanged books, and the volunteer reports a problem with the sign. Neither gives total attendance."
+          },
+          "practice": "Draft a brief note that gives a supported result, an uncertain finding, and the evidence you would need to resolve it."
+        },
+        {
+          "id": "path-practice-edit-an-overstated-headline",
+          "name": "Edit an overstated headline",
+          "summary": "Make a headline accurate without burying the main result.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Los organizadores han registrado más libros intercambiados esta vez. No han contado a quienes solo han venido a mirar.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Test the headline “Record visitor turnout at the library” against the report. Look for the comparative phrase and the category it describes.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "The present perfect han registrado presents the completed count as relevant now. Only the group named after a quienes is excluded.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which rewrite keeps the reported comparison?",
+            "choices": [
+              "All library visitors took part",
+              "More books exchanged at the library event",
+              "No attendance changes this time"
+            ],
+            "answer": 1,
+            "explanation": "The original comparison is between numbers of exchanged books. The headline can state that clearly without claiming a turnout record."
+          },
+          "practice": "Write an accurate headline and a one-sentence caption that identifies the count’s limitation. Then make a version suitable for the organizers’ newsletter."
+        },
+        {
+          "id": "path-practice-translate-scope-with-care",
+          "name": "Translate who is included and excluded",
+          "summary": "Preserve a quantifier and a restriction in a careful paraphrase.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Los organizadores han registrado más libros intercambiados esta vez. No han contado a quienes solo han venido a mirar.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Una voluntaria dice que la sala nueva era más fácil de encontrar, pero que algunos visitantes no han podido leer el cartel. Sugiere poner un cartel más claro la próxima vez.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Find the parts corresponding to “some visitors” and “only came to look.” Compare their effects before and after you change phrasing.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "The present perfect han registrado presents the completed count as relevant now. Only the group named after a quienes is excluded.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which change would materially alter the first account?",
+            "choices": [
+              "Using a close synonym for “recorded.”",
+              "Replacing “people who only came to look” with “everyone who looked.”",
+              "Naming the organizers in the first sentence."
+            ],
+            "answer": 1,
+            "explanation": "People may both look and exchange books. The word “only” limits the excluded group to people who came just to look."
+          },
+          "practice": "Write two paraphrases, one in the course language and one in English. Mark which words preserve the quantifier and the excluded group in each."
+        }
+      ]
+    },
+    {
+      "title": "Proficiency",
+      "level": "C2",
+      "lessons": [
+        {
+          "id": "path-rewrite-a-regional-public-notice",
+          "name": "Rewrite a regional notice for mixed audiences",
+          "summary": "Preserve a shared decision while adapting address and terminology.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "El equipo local propone tutear al público y usar «os esperamos», como en las invitaciones anteriores. También recuerda que los horarios del montaje pueden cambiar y deben publicarse por separado.",
+                  "The local team suggests using familiar address and “we look forward to seeing you all,” as in earlier invitations. It also notes that setup times can change and should be published separately."
+                ],
+                [
+                  "La coordinación mantiene el tono cercano, pero prefiere una versión fácil de entender para visitantes que no conocen el recinto. Pide indicar el acceso con un plano y señalar qué horas están confirmadas.",
+                  "The organizers want to retain the warm tone but prefer a version easy to understand for visitors unfamiliar with the venue. They ask for a map showing access and for the confirmed times to be marked."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Separate familiarity from clarity. Os esperamos signals a local address choice, while a map and confirmed times solve different practical problems.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which rewrite meets both priorities?",
+            "choices": [
+              "A warm invitation with a map and only confirmed public times.",
+              "An invitation that lists setup times as guaranteed events.",
+              "A formally worded text without access instructions."
+            ],
+            "answer": 0,
+            "explanation": "A familiar tone can coexist with clear access and timing information."
+          },
+          "practice": "Write a locally addressed invitation and a broader visitor notice. Preserve both the uncertain setup schedule and the confirmed public hours."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "C2",
+      "lessons": [
+        {
+          "id": "path-practice-synthesize-a-decision-note",
+          "name": "Synthesize evidence for a decision",
+          "summary": "Write a recommendation with sources, limits, and a follow-up measure.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Los organizadores han registrado más libros intercambiados esta vez. No han contado a quienes solo han venido a mirar.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Una voluntaria dice que la sala nueva era más fácil de encontrar, pero que algunos visitantes no han podido leer el cartel. Sugiere poner un cartel más claro la próxima vez.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Start with what the count establishes, add the volunteer’s observations separately, then recommend a test. Make clear which decision can be taken before the next event and what would need later evidence.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "The present perfect han registrado presents the completed count as relevant now. Only the group named after a quienes is excluded.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which brief supports a decision while respecting both sources?",
+            "choices": [
+              "More books were exchanged. Test clearer signs and count arrivals separately next time.",
+              "Attendance rose because the new room was universally easier to find.",
+              "The exchange failed because nobody could read the sign."
+            ],
+            "answer": 0,
+            "explanation": "A limited test can respond to the feedback. Counting arrivals separately would answer the attendance question."
+          },
+          "practice": "Write a decision note of 100–150 words for organizers. Include two pieces of evidence, one unresolved question, and one test with a success criterion."
+        },
+        {
+          "id": "path-practice-write-for-two-audiences",
+          "name": "Write for two audiences from the same record",
+          "summary": "Adapt register and detail while keeping the findings consistent.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Los organizadores han registrado más libros intercambiados esta vez. No han contado a quienes solo han venido a mirar.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Una voluntaria dice que la sala nueva era más fácil de encontrar, pero que algunos visitantes no han podido leer el cartel. Sugiere poner un cartel más claro la próxima vez.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Write separately for the event committee and for future visitors. The committee needs the evidence and its limits. Visitors need an action they can take or an expectation they can rely on.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "The present perfect han registrado presents the completed count as relevant now. Only the group named after a quienes is excluded.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which point can appear accurately in both versions?",
+            "choices": [
+              "The new sign has already been installed.",
+              "The report proves every visitor found the room.",
+              "The team received a suggestion for a clearer sign."
+            ],
+            "answer": 2,
+            "explanation": "A clearer sign is proposed. Neither passage says it has been installed or confirms every visitor’s experience."
+          },
+          "practice": "Draft a formal committee note and a public message. Compare them line by line to check that every statement about what has happened remains consistent."
+        },
+        {
+          "id": "path-practice-revise-a-misleading-summary",
+          "name": "Revise a misleading summary",
+          "summary": "Edit a short summary that overstates both the numbers and the feedback.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Los organizadores han registrado más libros intercambiados esta vez. No han contado a quienes solo han venido a mirar.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Una voluntaria dice que la sala nueva era más fácil de encontrar, pero que algunos visitantes no han podido leer el cartel. Sugiere poner un cartel más claro la próxima vez.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Review this draft: “More people came, and everyone found the room easily.” Identify the two changes of scope, then determine which details can be retained in a translation.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "The present perfect han registrado presents the completed count as relevant now. Only the group named after a quienes is excluded.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What are the two overstatements?",
+            "choices": [
+              "It gives too much detail about the weather and the start time.",
+              "It repeats the exact units and attribution of both sources.",
+              "The draft converts books into people and a volunteer’s observation into a claim about everyone."
+            ],
+            "answer": 2,
+            "explanation": "Neither passage supplies those broad visitor claims. The counts and the feedback should remain distinct."
+          },
+          "practice": "Rewrite the two claims as an accurate brief. Add a translator’s note explaining exactly which words in your draft make the scope clear."
+        },
+        {
+          "id": "path-practice-mediate-a-review-meeting",
+          "name": "Mediate a review meeting",
+          "summary": "Design questions that let different participants test the same proposal.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Los organizadores han registrado más libros intercambiados esta vez. No han contado a quienes solo han venido a mirar.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Una voluntaria dice que la sala nueva era más fácil de encontrar, pero que algunos visitantes no han podido leer el cartel. Sugiere poner un cartel más claro la próxima vez.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Give the organizers and the volunteer each one question tied to what they observed. Then add an open question for visitors whose experiences may be missing from both accounts.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "The present perfect han registrado presents the completed count as relevant now. Only the group named after a quienes is excluded.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which question would fill an important gap?",
+            "choices": [
+              "Why did everyone prefer the room?",
+              "How many signs did all visitors read correctly?",
+              "What made it difficult to find or use the room, even if you did not exchange a book?"
+            ],
+            "answer": 2,
+            "explanation": "The open question can capture barriers without assuming respondents liked the room or successfully read the sign."
+          },
+          "practice": "Write a meeting agenda with three questions, a neutral opening summary, and one condition for recommending a permanent change."
+        }
+      ]
+    }
+  ],
+  "study": [
+    {
+      "id": "guide-spain-spanish-guide-to-reading-a-notice",
+      "title": "Read a short notice in Spanish from Spain",
+      "summary": "Find the time, place, and exception before checking the full translation.",
+      "minutes": 5,
+      "lesson": "path-practice-read-a-changed-venue",
+      "sections": [
+        [
+          "Find the detail you came for",
+          "Hide the English line below and skim the notice. Write the time and destination as separate notes. Underline the phrase that explains why the other meeting spot is closed."
+        ],
+        [
+          "Notice to annotate",
+          "The book exchange will take place at eleven at the library. The outdoor meeting place is closed because of the rain.",
+          "El intercambio de libros tendrá lugar a las once en la biblioteca. El punto de encuentro al aire libre está cerrado por la lluvia."
+        ],
+        [
+          "Check one word in context",
+          "Look up “biblioteca” and compare its entry with the way it appears in the notice. Record the complete place phrase. If the form differs, copy both forms onto the same card."
+        ],
+        [
+          "Test yourself with a new plan",
+          "Change the hour and the place. Write your own notice and give it to a partner. Ask them when and where to go and which place to avoid. Check whether they can answer without translating everything."
+        ]
+      ]
+    },
+    {
+      "id": "guide-spain-spanish-guide-to-giving-a-useful-reply",
+      "title": "Write a useful reply in Spanish from Spain",
+      "summary": "Practice answering a request while preserving its timing and practical details.",
+      "minutes": 5,
+      "lesson": "path-practice-ask-about-a-late-arrival",
+      "sections": [
+        [
+          "Read the visitor’s message",
+          "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?",
+          "Puedo ir a las once, pero mi amigo llegará más tarde. ¿Podemos dejar nuestros libros en el mostrador después del intercambio?"
+        ],
+        [
+          "Split the message into two jobs",
+          "Circle what the visitor has already told you about the two arrivals. Underline the question about leaving books. Read it as a request for permission. Plan a reply that directly answers it."
+        ],
+        [
+          "Change how you address the reader",
+          "Write an affirmative response to a friend and a polite refusal from the front desk. Give a brief reason and an alternative in the refusal. Keep the timing consistent in both answers."
+        ],
+        [
+          "Check with a new reader",
+          "Remove the original message and give someone just your reply. Ask them what action they should take. If their answer is uncertain, revise the instruction or the time reference."
+        ]
+      ]
+    },
+    {
+      "id": "guide-spain-spanish-guide-to-verb-retrieval",
+      "title": "Retrieve verb forms in Spanish from Spain",
+      "summary": "Learn a contrast from the trainer, then use both forms in short sentences.",
+      "minutes": 5,
+      "lesson": "path-practice-contrast-two-verb-forms",
+      "sections": [
+        [
+          "Start with a single verb",
+          "Filter the trainer to “ser.” Begin with “Vosotros (present),” then switch to “Vosotros (present perfect).” Read the full prompt each time. Say who or what the form represents before answering."
+        ],
+        [
+          "Put the forms side by side",
+          "Use “sois” for “ser” in the first prompt and “habéis sido” for “ser” in the second. Underline the part that changes. If the main verb stays the same, identify the subject, marker, or auxiliary that supplies the difference."
+        ],
+        [
+          "Try the contrast in context",
+          "Write two short sentences that make the contrast useful. Ask someone to read one English gloss and try to say or write the course-language version from memory. Check it against the trainer before switching verbs."
+        ]
+      ]
+    },
+    {
+      "id": "guide-spain-spanish-guide-to-summarizing-evidence",
+      "title": "Summarize two sources in Spanish from Spain",
+      "summary": "Write a short summary that keeps a count, an observation, and an open question distinct.",
+      "minutes": 5,
+      "lesson": "path-practice-synthesize-a-decision-note",
+      "sections": [
+        [
+          "What the organizers recorded",
+          "The organizers recorded more books exchanged this time. They did not count the people who came just to look.",
+          "Los organizadores han registrado más libros intercambiados esta vez. No han contado a quienes solo han venido a mirar."
+        ],
+        [
+          "What the volunteer observed",
+          "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time.",
+          "Una voluntaria dice que la sala nueva era más fácil de encontrar, pero que algunos visitantes no han podido leer el cartel. Sugiere poner un cartel más claro la próxima vez."
+        ],
+        [
+          "Name the thing being counted",
+          "Write the unit of the first account and identify the group that was omitted. In a second column record the volunteer’s observations and suggestion. Mark which details can be attributed to one source only."
+        ],
+        [
+          "Write for someone deciding what to do",
+          "Draft two sentences that report the findings and one that recommends a reversible test. Keep the suggestion for a clearer sign distinct from what has already happened. Give one question for people who were left out of the records."
+        ]
+      ]
+    }
+  ],
+  "trainer": {
+    "language": "es-ES",
+    "subjectLabels": {
+      "1": ""
+    },
+    "formLabels": {
+      "present": "Vosotros (present)",
+      "perfect": "Vosotros (present perfect)"
+    },
+    "characters": [
+      "á",
+      "é",
+      "í",
+      "ó",
+      "ú",
+      "ñ",
+      "ü"
+    ],
+    "verbs": [
+      {
+        "infinitive": "ser",
+        "conjugations": {
+          "present": {
+            "1": "sois"
+          },
+          "perfect": {
+            "1": "habéis sido"
+          }
+        }
+      },
+      {
+        "infinitive": "estar",
+        "conjugations": {
+          "present": {
+            "1": "estáis"
+          },
+          "perfect": {
+            "1": "habéis estado"
+          }
+        }
+      },
+      {
+        "infinitive": "hablar",
+        "conjugations": {
+          "present": {
+            "1": "habláis"
+          },
+          "perfect": {
+            "1": "habéis hablado"
+          }
+        }
+      },
+      {
+        "infinitive": "comer",
+        "conjugations": {
+          "present": {
+            "1": "coméis"
+          },
+          "perfect": {
+            "1": "habéis comido"
+          }
+        }
+      },
+      {
+        "infinitive": "vivir",
+        "conjugations": {
+          "present": {
+            "1": "vivís"
+          },
+          "perfect": {
+            "1": "habéis vivido"
+          }
+        }
+      },
+      {
+        "infinitive": "ir",
+        "conjugations": {
+          "present": {
+            "1": "vais"
+          },
+          "perfect": {
+            "1": "habéis ido"
+          }
+        }
+      },
+      {
+        "infinitive": "hacer",
+        "conjugations": {
+          "present": {
+            "1": "hacéis"
+          },
+          "perfect": {
+            "1": "habéis hecho"
+          }
+        }
+      },
+      {
+        "infinitive": "leer",
+        "conjugations": {
+          "present": {
+            "1": "leéis"
+          },
+          "perfect": {
+            "1": "habéis leído"
+          }
+        }
+      }
+    ],
+    "description": "Practice familiar plural vosotros or vosotras. Include habéis when the present perfect is requested."
+  }
+}

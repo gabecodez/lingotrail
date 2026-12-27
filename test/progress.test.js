@@ -1,3 +1,6 @@
+import { getLessons, loadCourse, makeQuestions } from '../src/courses.js';
+import { stories } from '../src/stories.js';
+import { grammar as guides } from '../src/grammar.js';
 import assert from 'node:assert/strict';
 import { spawn } from 'node:child_process';
 import { once } from 'node:events';
@@ -91,6 +94,32 @@ test('lessons, cloze scores, stories and grammar persist per browser profile', {
     assert.deepEqual(restored.grammarCompleted, ['introductions']);
     assert.equal(restored.todayLessons, 1);
     assert.equal(restored.streak, 1);
+
+    const course = 'ja';
+    const pack = await loadCourse(course);
+    await request('settings', { ...settings, course });
+    const path = getLessons(pack).filter(l => l.level === 'B2');
+    const attempt = index => request('attempt', {
+      course, lesson: path[index].id, answers: makeQuestions(path[index], false).map(q => q.answer),
+      mode: 'lesson', attemptId: randomUUID(), questionSet: 2,
+    });
+    assert.equal((await attempt(1)).status, 409);
+    assert.deepEqual((await attempt(0)).data.result, { score: 4, xp: 15 });
+    assert.equal((await attempt(0)).data.result.xp, 10);
+    assert.equal((await request('bookmark', { word: 'こんにちは', saved: true })).status, 200);
+    const guide = guides.ja[0];
+    const reading = stories.ja[0];
+    await request('grammar', { course, lesson: guide.id, answers: guide.checks.map(q => q[2]) });
+    await request('reading', { course, story: reading.id });
+    await server.stop();
+    server = await launch(dataDir);
+    const resumed = (await request('state')).data;
+    assert.deepEqual(resumed.paths.ja, { last: path[0].id, completed: 1 });
+    assert.deepEqual(resumed.paths.es, { last: '1-1', completed: 1 });
+    assert.deepEqual(resumed.bookmarks, ['こんにちは']);
+    assert.deepEqual(resumed.readStories, [reading.id]);
+    assert.deepEqual(resumed.grammarCompleted, [guide.id]);
+    assert.equal((await attempt(1)).data.result.xp, 15);
 
     cookie = '';
     const separate = (await request('state')).data;

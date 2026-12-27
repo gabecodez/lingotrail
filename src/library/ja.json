@@ -1,0 +1,4351 @@
+{
+  "units": [
+    {
+      "title": "Greetings and the writing systems",
+      "level": "A1",
+      "lessons": [
+        {
+          "id": "path-introductions",
+          "name": "Greet someone and give your name",
+          "summary": "Start a short, polite introduction in Japanese.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Use こんにちは during the day. はじめまして opens a first introduction. Give your name before です to make a polite statement. Read 私 as わたし and the topic particle は as わ.",
+              "examples": [
+                [
+                  "こんにちは。",
+                  "Hello."
+                ],
+                [
+                  "はじめまして。",
+                  "Nice to meet you."
+                ],
+                [
+                  "私はミナです。",
+                  "I’m Mina.",
+                  "わたしは ミナです。"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Mina is introducing herself. Which line gives her name?",
+            "choices": [
+              "私はミナです。",
+              "こんにちは。",
+              "ありがとうございます。"
+            ],
+            "answer": 0,
+            "explanation": "ミナ is the name and です completes the polite statement."
+          },
+          "practice": "Say hello, introduce yourself after はじめまして, and substitute your own name for ミナ."
+        },
+        {
+          "id": "path-hiragana",
+          "name": "Read your first hiragana",
+          "summary": "Combine the vowel signs with consonant-and-vowel signs.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Hiragana represents units of sound. Start with あ, い, う, え, お, then add the k row か, き, く, け, こ. The k row keeps the same vowel order. A word can combine signs from several rows.",
+              "examples": [
+                [
+                  "あ・い・う・え・お",
+                  "a, i, u, e, o"
+                ],
+                [
+                  "か・き・く・け・こ",
+                  "ka, ki, ku, ke, ko"
+                ],
+                [
+                  "あき",
+                  "aki, autumn"
+                ],
+                [
+                  "いけ",
+                  "ike, pond"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which spelling reads aki?",
+            "choices": [
+              "あく",
+              "あき",
+              "おき"
+            ],
+            "answer": 1,
+            "explanation": "あ represents a and き represents ki."
+          },
+          "practice": "Copy the vowel and k rows once, hide the model, and write あき and いけ from memory."
+        },
+        {
+          "id": "path-katakana",
+          "name": "Recognize katakana in borrowed words",
+          "summary": "Read common loanwords and the long-vowel mark.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Katakana represents the same sound system as hiragana and often appears in borrowed words and foreign names. In a katakana word, ー lengthens the preceding vowel. Loanwords often sound different from the words they came from.",
+              "examples": [
+                [
+                  "コーヒー",
+                  "coffee"
+                ],
+                [
+                  "タクシー",
+                  "taxi"
+                ],
+                [
+                  "テレビ",
+                  "television"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "What does ー do in コーヒー?",
+            "choices": [
+              "Marks a word ending",
+              "Doubles the next consonant",
+              "Lengthens the preceding vowel"
+            ],
+            "answer": 2,
+            "explanation": "Both long marks in コーヒー extend the vowels before them."
+          },
+          "practice": "Find the long mark in タクシー. Then copy テレビ and say it once per sign."
+        },
+        {
+          "id": "path-kanji-and-kana",
+          "name": "Read kanji alongside kana",
+          "summary": "Recognize common written words and their readings.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Japanese sentences mix kanji and kana. Kanji can have different readings depending on the word. Learn a whole word with its reading, such as 食べる and たべる. The kana that follow 食 show part of the verb ending.",
+              "examples": [
+                [
+                  "水",
+                  "water",
+                  "みず"
+                ],
+                [
+                  "駅",
+                  "station",
+                  "えき"
+                ],
+                [
+                  "食べる",
+                  "to eat",
+                  "たべる"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which is the reading shown for 駅?",
+            "choices": [
+              "えき",
+              "みず",
+              "たべる"
+            ],
+            "answer": 0,
+            "explanation": "駅 is read えき when it means a station."
+          },
+          "practice": "Write 水 and 駅 on separate cards with their readings. Recall each direction before looking."
+        }
+      ]
+    },
+    {
+      "title": "Particles and polite verbs",
+      "level": "A1",
+      "lessons": [
+        {
+          "id": "path-objects",
+          "name": "Mark a direct object with を",
+          "summary": "Say what you eat, drink, or read.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Place を after the object of an action. The verb normally follows the object in a simple sentence. In modern standard Japanese, this particle is pronounced like お.",
+              "examples": [
+                [
+                  "水を飲みます。",
+                  "I drink water.",
+                  "みずを のみます。"
+                ],
+                [
+                  "本を読みます。",
+                  "I read a book.",
+                  "ほんを よみます。"
+                ],
+                [
+                  "すしを食べます。",
+                  "I eat sushi.",
+                  "すしを たべます。"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Complete “本___読みます” to say “I read a book.”",
+            "choices": [
+              "を",
+              "か",
+              "で"
+            ],
+            "answer": 0,
+            "explanation": "を marks 本 as the object of 読みます."
+          },
+          "practice": "Say you drink coffee and read a book. Use コーヒー or 本 before を."
+        },
+        {
+          "id": "path-polite-present",
+          "name": "Use the polite ます form",
+          "summary": "Talk about habits and future actions politely.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Learn the dictionary form with its ます form. For many verbs, change the final sound to its i-row counterpart before ます, as in 書く → 書きます. For 食べる and 見る, drop る. する and 来る have irregular stems.",
+              "examples": [
+                [
+                  "毎日、本を読みます。",
+                  "I read books every day.",
+                  "まいにち、ほんを よみます。"
+                ],
+                [
+                  "明日、映画を見ます。",
+                  "I’ll watch a film tomorrow.",
+                  "あした、えいがを みます。"
+                ],
+                [
+                  "日本語を勉強します。",
+                  "I study Japanese.",
+                  "にほんごを べんきょうします。"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Choose the polite nonpast form of 食べる.",
+            "choices": [
+              "食べて",
+              "食べます",
+              "食べました"
+            ],
+            "answer": 1,
+            "explanation": "食べる drops る and takes ます."
+          },
+          "practice": "In the trainer, practice 書く, 食べる, and する with the ます form selected."
+        },
+        {
+          "id": "path-questions-negation",
+          "name": "Ask and answer a polite question",
+          "summary": "Use か for a question and ません for a polite negative.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Add か after a polite verb form to ask a yes/no question. To give a polite negative in the nonpast, use the same stem with ません. Japanese often leaves the subject unstated when the context supplies it.",
+              "examples": [
+                [
+                  "コーヒーを飲みますか。",
+                  "Do you drink coffee?",
+                  "コーヒーを のみますか。"
+                ],
+                [
+                  "はい、飲みます。",
+                  "Yes, I do.",
+                  "はい、のみます。"
+                ],
+                [
+                  "いいえ、飲みません。",
+                  "No, I don’t.",
+                  "いいえ、のみません。"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which is the polite nonpast negative of 行きます?",
+            "choices": [
+              "行きますか",
+              "行きました",
+              "行きません"
+            ],
+            "answer": 2,
+            "explanation": "Keep the stem 行き and replace ます with ません."
+          },
+          "practice": "Ask whether someone reads books. Give a positive answer and then a negative answer."
+        },
+        {
+          "id": "path-time-and-place",
+          "name": "Say when and where something happens",
+          "summary": "Use に for destinations and specific times, and で for the place of an activity.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Use に after a destination with verbs such as 行く. に can also mark a clock time. Use で for the place where an activity happens, such as reading at a library.",
+              "examples": [
+                [
+                  "七時に起きます。",
+                  "I get up at seven.",
+                  "しちじに おきます。"
+                ],
+                [
+                  "駅に行きます。",
+                  "I go to the station.",
+                  "えきに いきます。"
+                ],
+                [
+                  "図書館で本を読みます。",
+                  "I read a book at the library.",
+                  "としょかんで ほんを よみます。"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Complete “図書館___本を読みます” for the place where you read.",
+            "choices": [
+              "に",
+              "か",
+              "で"
+            ],
+            "answer": 2,
+            "explanation": "で marks the location of reading."
+          },
+          "practice": "Give a clock time, a destination, and one activity you do there."
+        }
+      ]
+    },
+    {
+      "title": "Past events and everyday requests",
+      "level": "A1",
+      "lessons": [
+        {
+          "id": "path-past-events",
+          "name": "Tell someone what you did yesterday",
+          "summary": "Use ました and ませんでした for polite past forms.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Use the stem from the polite ます form, then add ました for an affirmative past event or ませんでした for a negative one. Add 昨日 (きのう) to set the time when it helps.",
+              "examples": [
+                [
+                  "昨日、本を読みました。",
+                  "I read a book yesterday.",
+                  "きのう、ほんを よみました。"
+                ],
+                [
+                  "映画を見ましたか。",
+                  "Did you watch the film?",
+                  "えいがを みましたか。"
+                ],
+                [
+                  "いいえ、見ませんでした。",
+                  "No, I didn’t watch it.",
+                  "いいえ、みませんでした。"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Choose the polite past affirmative of 買う.",
+            "choices": [
+              "買いませんでした",
+              "買いました",
+              "買います"
+            ],
+            "answer": 1,
+            "explanation": "買いました combines the stem 買い with the affirmative past ending ました."
+          },
+          "practice": "Say one thing you did yesterday and one thing you did not do. Try the ました filter afterward."
+        },
+        {
+          "id": "path-te-form",
+          "name": "Make a request with the て-form",
+          "summary": "Use a て-form before ください.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "A て-form followed by ください makes a polite request. Endings depend on the verb group. 食べる becomes 食べて, 読む becomes 読んで, and 行く is an exception that becomes 行って.",
+              "examples": [
+                [
+                  "ここに書いてください。",
+                  "Please write it here.",
+                  "ここに かいてください。"
+                ],
+                [
+                  "ゆっくり話してください。",
+                  "Please speak slowly.",
+                  "ゆっくり はなしてください。"
+                ],
+                [
+                  "駅に行ってください。",
+                  "Please go to the station.",
+                  "えきに いってください。"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which is the て-form of 行く?",
+            "choices": [
+              "行いて",
+              "行きて",
+              "行って"
+            ],
+            "answer": 2,
+            "explanation": "行く is an exception among verbs ending in く and takes 行って."
+          },
+          "practice": "Write two requests using verbs from the trainer. Try 聞く and 読む."
+        },
+        {
+          "id": "path-at-a-cafe",
+          "name": "Order food and drinks",
+          "summary": "Ask for an item and say whether it is to go.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Say the item name followed by をください to request it. 持ち帰り means takeout. For two items, join the names with と before をください.",
+              "examples": [
+                [
+                  "コーヒーをください。",
+                  "A coffee, please."
+                ],
+                [
+                  "お茶とケーキをください。",
+                  "Tea and cake, please.",
+                  "おちゃと ケーキを ください。"
+                ],
+                [
+                  "持ち帰りでお願いします。",
+                  "To go, please.",
+                  "もちかえりで おねがいします。"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which line orders coffee?",
+            "choices": [
+              "コーヒーをください。",
+              "コーヒーですか。",
+              "コーヒーを飲みません。"
+            ],
+            "answer": 0,
+            "explanation": "The item plus をください makes the request."
+          },
+          "practice": "Order two items, then say that you want them to go."
+        },
+        {
+          "id": "path-directions",
+          "name": "Ask for the station",
+          "summary": "Use どこ to ask where something is and recognize basic directions.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Start with すみません and ask where a place is with はどこですか. Listen for まっすぐ, straight ahead, and for 右 (みぎ) and 左 (ひだり) when someone names a turn.",
+              "examples": [
+                [
+                  "すみません、駅はどこですか。",
+                  "Excuse me, where is the station?",
+                  "すみません、えきは どこですか。"
+                ],
+                [
+                  "まっすぐ行ってください。",
+                  "Please go straight.",
+                  "まっすぐ いってください。"
+                ],
+                [
+                  "次の角を左に曲がってください。",
+                  "Turn left at the next corner, please.",
+                  "つぎの かどを ひだりに まがってください。"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which word means “left”?",
+            "choices": [
+              "みぎ",
+              "ひだり",
+              "まっすぐ"
+            ],
+            "answer": 1,
+            "explanation": "左 is read ひだり and means left."
+          },
+          "practice": "Ask for the station and give two directions back as if you were answering your own question."
+        }
+      ]
+    },
+    {
+      "title": "Elementary",
+      "level": "A2",
+      "lessons": [
+        {
+          "id": "path-reply-to-a-schedule-change",
+          "name": "Reply to a schedule change",
+          "summary": "Read a message about a meeting and arrange a new time.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "明日の打ち合わせは午後二時に変更になりました。都合が悪ければ、午前中に連絡してください。資料は当日で大丈夫です。",
+                  "Tomorrow’s meeting has been changed to 2 p.m. If that is inconvenient, please get in touch in the morning. Bringing the materials on the day is fine.",
+                  "あしたの うちあわせは ごご にじに へんこうに なりました。つごうが わるければ、ごぜんちゅうに れんらくしてください。しりょうは とうじつで だいじょうぶです。"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "変更になりました reports the changed time. 都合が悪ければ states what to do if the new plan does not work. 当日で大丈夫です reassures the recipient about timing.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What should a recipient do if 2 p.m. does not work?",
+            "choices": [
+              "Send the materials first.",
+              "Get in touch in the morning.",
+              "Wait until after the meeting."
+            ],
+            "answer": 1,
+            "explanation": "午前中に連絡してください gives the instruction."
+          },
+          "practice": "Write a polite reply accepting the meeting time. Then write a different reply proposing another time."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "A2",
+      "lessons": [
+        {
+          "id": "path-practice-look-up-a-venue",
+          "name": "Find the right place on a notice",
+          "summary": "Tell public buildings apart and choose the right term for a destination.",
+          "sections": [
+            {
+              "title": "Vocabulary in this task",
+              "text": "Compare the meanings before you turn the nouns into destination phrases. If a form changes in a sentence, write that form next to the dictionary form.",
+              "examples": [
+                [
+                  "図書館, としょかん",
+                  "library"
+                ],
+                [
+                  "学校, がっこう",
+                  "school"
+                ],
+                [
+                  "市場, いちば",
+                  "market"
+                ],
+                [
+                  "家, いえ",
+                  "house"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which entry is the right destination for borrowing a book?",
+            "choices": [
+              "学校, がっこう",
+              "図書館, としょかん",
+              "市場, いちば",
+              "家, いえ"
+            ],
+            "answer": 1,
+            "explanation": "In this set, 図書館, としょかん corresponds to “library.”"
+          },
+          "practice": "Make two short notices for the same event in different places. Give a place and time in each. Then give a friend only one notice and ask them to identify the destination."
+        },
+        {
+          "id": "path-practice-read-a-changed-venue",
+          "name": "Find the time and the new venue",
+          "summary": "Read a short notice and locate its time, place, and the reason for a closure.",
+          "sections": [
+            {
+              "title": "Event notice",
+              "text": "",
+              "examples": [
+                [
+                  "本の交換会は11時に図書館で行われます。雨のため、屋外の集合場所は閉鎖されています。",
+                  "The book exchange will take place at eleven at the library. The outdoor meeting place is closed because of the rain."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Copy the time and the destination from the first sentence. Use the second sentence to identify the place to avoid and the reason it is unavailable.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "11時に gives the time and 図書館で marks the place of the event. 雨のため gives the reason.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Where and when should a visitor arrive?",
+            "choices": [
+              "At the library at eleven",
+              "Outside at eleven",
+              "At the library in the evening"
+            ],
+            "answer": 0,
+            "explanation": "The first sentence gives eleven at the library. The second sentence rules out the outdoor meeting spot."
+          },
+          "practice": "Write a one-line reminder. Then move the event to the afternoon and change its location. Keep the two versions as separate messages."
+        },
+        {
+          "id": "path-practice-ask-about-a-late-arrival",
+          "name": "Ask a practical follow-up question",
+          "summary": "Pick out a yes/no request in a short message about plans.",
+          "sections": [
+            {
+              "title": "Visitor message",
+              "text": "",
+              "examples": [
+                [
+                  "11時には行けますが、友人はもう少し遅れて着きます。交換会のあと、受付に本を預けてもいいですか。",
+                  "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Find the two arrival times before you read the request. Read the question separately and find the action the writer wants permission to take.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What permission does the writer ask for?",
+            "choices": [
+              "To move the event outside",
+              "To delay the start until the friend arrives",
+              "To leave books at the desk after the exchange"
+            ],
+            "answer": 2,
+            "explanation": "The writer’s friend will arrive later, and the question asks what can happen to their books after the event."
+          },
+          "practice": "Keep the opening sentence. Ask whether your friend can pick up a book at the desk instead. Give one affirmative reply and one polite refusal."
+        }
+      ]
+    },
+    {
+      "title": "Intermediate",
+      "level": "B1",
+      "lessons": [
+        {
+          "id": "path-explain-a-travel-disruption",
+          "name": "Explain a travel disruption",
+          "summary": "Connect events with background, cause, and what happened next.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "駅に向かっている途中で、電車が止まっていると知りました。約束の時間に間に合いそうになかったので、先に友達に連絡しました。そのあと、別の路線を使って、予定より三十分遅れて着きました。",
+                  "On my way to the station, I found out trains were stopped. Since I wasn’t likely to make the appointment time, I contacted my friend first. I then took a different line and arrived thirty minutes later than planned.",
+                  "えきに むかっている とちゅうで、でんしゃが とまっていると しりました。やくそくの じかんに まにあいそうに なかったので、さきに ともだちに れんらくしました。そのあと、べつの ろせんを つかって、よていより さんじゅっぷん おくれて つきました。"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "途中で sets the point in an ongoing action. ので gives a reason, and そのあと moves the account forward. Use そうになかった to report what seemed unlikely at the time.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Why did the writer contact the friend?",
+            "choices": [
+              "They wanted station directions.",
+              "They thought they would be late.",
+              "They had already reached the meeting."
+            ],
+            "answer": 1,
+            "explanation": "The part before ので says that arriving in time looked unlikely."
+          },
+          "practice": "Write a connected account of a disrupted plan in Japanese. Explain what you were doing, what changed, what you decided, and what resulted."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "B1",
+      "lessons": [
+        {
+          "id": "path-practice-retell-a-changed-plan",
+          "name": "Retell a change of plans",
+          "summary": "Connect a reason, a new arrangement, and a visitor’s next step.",
+          "sections": [
+            {
+              "title": "Event notice",
+              "text": "",
+              "examples": [
+                [
+                  "本の交換会は11時に図書館で行われます。雨のため、屋外の集合場所は閉鎖されています。",
+                  "The book exchange will take place at eleven at the library. The outdoor meeting place is closed because of the rain."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Visitor message",
+              "text": "",
+              "examples": [
+                [
+                  "11時には行けますが、友人はもう少し遅れて着きます。交換会のあと、受付に本を預けてもいいですか。",
+                  "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Arrange the facts in order. Start with the outdoor spot becoming unavailable, move to the library arrangement, then add what the visitor needs to find out.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "11時に gives the time and 図書館で marks the place of the event. 雨のため gives the reason.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which sequence preserves the two sources?",
+            "choices": [
+              "The drop-off is rejected, causing the site to move outside.",
+              "The friend arrives first and decides to close the library.",
+              "Rain closes the outdoor spot, the exchange is at the library, and a visitor asks about a late drop-off."
+            ],
+            "answer": 2,
+            "explanation": "The notice explains the venue and the visitor adds a practical question. Neither announces an answer to that question."
+          },
+          "practice": "Retell the change in three sentences, keeping the reason and the unresolved question. Then add a fourth sentence describing what you would do next."
+        },
+        {
+          "id": "path-practice-answer-with-an-alternative",
+          "name": "Offer an alternative in a reply",
+          "summary": "Write a practical response that acknowledges a difficulty and gives a next step.",
+          "sections": [
+            {
+              "title": "Visitor message",
+              "text": "",
+              "examples": [
+                [
+                  "11時には行けますが、友人はもう少し遅れて着きます。交換会のあと、受付に本を預けてもいいですか。",
+                  "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Separate what you can confirm from what you need to propose. As a writing exercise, assume the desk closes after the exchange and a volunteer can meet the friend at the door.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Given the exercise assumptions, which reply is most helpful?",
+            "choices": [
+              "Yes, the desk is open all day.",
+              "The desk will be closed, so ask the friend to meet a volunteer at the door.",
+              "Thanks for letting us know."
+            ],
+            "answer": 1,
+            "explanation": "This reply answers the request, explains the limit, and offers the available alternative."
+          },
+          "practice": "Write the reply in the course language. Then make a second version in which the visitor is allowed to leave the books but needs to label them."
+        },
+        {
+          "id": "path-practice-recount-results-with-a-limit",
+          "name": "Report what happened and name the limit",
+          "summary": "Use a contrast to distinguish a recorded result from a missing observation.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "主催者は、今回は交換された本の数が増えたと記録しました。見に来ただけの人は数えていません。",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Underline the result in the first sentence and the exclusion in the second. Write two connected clauses that give both facts.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "だけ limits the uncounted group. The phrase と言っています marks reported speech in the feedback.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which contrast is supported?",
+            "choices": [
+              "More books were exchanged, but people who only looked were omitted from the count.",
+              "Fewer books were exchanged, but visits increased.",
+              "More people arrived, so more books were counted."
+            ],
+            "answer": 0,
+            "explanation": "The unit of the recorded result is books. This source also names a group missing from the record."
+          },
+          "practice": "Tell a friend what the organizers found. Use “but” or another natural contrast marker to name the excluded group."
+        }
+      ]
+    },
+    {
+      "title": "Upper intermediate",
+      "level": "B2",
+      "lessons": [
+        {
+          "id": "path-propose-a-reversible-trial",
+          "name": "Propose a reversible trial",
+          "summary": "Acknowledge an objection and give conditions for testing an idea.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "開館時間を延ばせば、仕事帰りにも来館しやすくなる。一方で、職員の負担が増えるという指摘ももっともだ。まずは週に一度だけ試し、利用者数と残業時間を比べたうえで、継続するかどうかを決めたい。",
+                  "Longer opening hours would make it easier to visit after work. At the same time, the concern about increasing staff workloads is reasonable. I’d like to test this just once a week, compare visitor numbers and overtime hours, then decide whether to continue."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "一方で shifts to the other side of the argument. という指摘 acknowledges an attributed objection. ～たうえで makes collecting evidence a step that comes before the decision.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What evidence does the proposal ask to compare?",
+            "choices": [
+              "Staff overtime and visitor numbers",
+              "Admission fees only",
+              "Weekend and weekday ticket prices"
+            ],
+            "answer": 0,
+            "explanation": "利用者数 and 残業時間 are both named as measures."
+          },
+          "practice": "Draft a short reply proposing a different trial schedule. Concede a cost, set two measurements, and explain when to make the final decision."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "B2",
+      "lessons": [
+        {
+          "id": "path-practice-compare-sign-and-location",
+          "name": "Balance a good location with clearer signs",
+          "summary": "Acknowledge what improved and recommend a proportionate change.",
+          "sections": [
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "ボランティアの一人は、新しい部屋は見つけやすかったが、案内板が読めなかった来場者もいたと言っています。次回はもっと分かりやすい案内板を使うことを提案しています。",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Separate convenience of the room from readability of the sign. State a recommendation that addresses the observed problem while preserving any benefit.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "だけ limits the uncounted group. The phrase と言っています marks reported speech in the feedback.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which recommendation addresses both points?",
+            "choices": [
+              "Keep the easier-to-find room and test a clearer sign.",
+              "Move the exchange outdoors immediately.",
+              "Keep the sign exactly as it is."
+            ],
+            "answer": 0,
+            "explanation": "The room and the sign are separate parts of the visitor experience. Changing the sign can address the problem without giving up the room’s advantage."
+          },
+          "practice": "Make your recommendation in three sentences. Acknowledge the current sign’s purpose and explain what you would test."
+        },
+        {
+          "id": "path-practice-argue-for-a-better-count",
+          "name": "Argue for a better count",
+          "summary": "Propose a measurement that answers a different question from the original count.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "主催者は、今回は交換された本の数が増えたと記録しました。見に来ただけの人は数えていません。",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "ボランティアの一人は、新しい部屋は見つけやすかったが、案内板が読めなかった来場者もいたと言っています。次回はもっと分かりやすい案内板を使うことを提案しています。",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "List two outcomes that the organizers might care about. The record counts exchanges, while the feedback suggests a reason some visitors may have had trouble navigating.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "だけ limits the uncounted group. The phrase と言っています marks reported speech in the feedback.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which measurement would add information about who visited?",
+            "choices": [
+              "Count each book twice.",
+              "Ask staff to estimate the number of signs.",
+              "Count arrivals separately from book exchanges."
+            ],
+            "answer": 2,
+            "explanation": "A separate arrival count would cover people who came without exchanging a book."
+          },
+          "practice": "Write a short proposal for separate arrival and exchange counts. Include an objection about effort and a way to keep the task manageable."
+        },
+        {
+          "id": "path-practice-anticipate-a-counterargument",
+          "name": "Anticipate a counterargument",
+          "summary": "Answer an objection without overstating the evidence.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "主催者は、今回は交換された本の数が増えたと記録しました。見に来ただけの人は数えていません。",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "ボランティアの一人は、新しい部屋は見つけやすかったが、案内板が読めなかった来場者もいたと言っています。次回はもっと分かりやすい案内板を使うことを提案しています。",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Imagine someone says a clearer sign is unnecessary because the exchange count rose. Test whether that evidence actually addresses readability.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "だけ limits the uncounted group. The phrase と言っています marks reported speech in the feedback.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which reply deals with the objection?",
+            "choices": [
+              "The count proves fewer people could read the sign.",
+              "The exchange count increased, but it does not measure whether visitors could read the sign.",
+              "The count proves the room must be abandoned."
+            ],
+            "answer": 1,
+            "explanation": "Rising exchanges and difficulty reading the sign can coexist. The count measures a different outcome."
+          },
+          "practice": "Write a polite concession followed by a reason to run a small sign test. Say what result would make you change your mind."
+        }
+      ]
+    },
+    {
+      "title": "Advanced",
+      "level": "C1",
+      "lessons": [
+        {
+          "id": "path-interpret-a-measured-claim",
+          "name": "Interpret a measured claim",
+          "summary": "Identify the limits of an inference in a formal report.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "新制度の導入後、相談件数は増加した。ただし、この増加を制度の効果とみなすには慎重であるべきだ。同時期に相談窓口の広報も強化されており、現段階では両者の影響を切り分けることが難しい。少なくとも、相談への関心が高まったことはうかがえる。",
+                  "Consultations increased after the new system was introduced. However, caution is warranted in taking that increase as an effect of the system. Outreach about the service was also intensified during the same period, making it difficult at this stage to separate the two effects. At minimum, the figures suggest greater interest in consultations."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "The first sentence states an observation. ～とみなすには慎重であるべき limits the causal reading, and 現段階では makes that reservation provisional. うかがえる marks an inference, weaker than 確認された.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which inference matches the strength of the Japanese?",
+            "choices": [
+              "The new system alone caused the increase.",
+              "The figures suggest greater interest, and the causes have yet to be separated.",
+              "The publicity had no effect."
+            ],
+            "answer": 1,
+            "explanation": "少なくとも and うかがえる set a cautious lower-bound interpretation."
+          },
+          "practice": "Write a formal summary using ただし and 現段階では. Separate observed results, plausible explanations, and a method that could distinguish them."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "C1",
+      "lessons": [
+        {
+          "id": "path-practice-preserve-attribution",
+          "name": "Keep claims attached to their sources",
+          "summary": "Distinguish information in a record from a person’s observation.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "主催者は、今回は交換された本の数が増えたと記録しました。見に来ただけの人は数えていません。",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "ボランティアの一人は、新しい部屋は見つけやすかったが、案内板が読めなかった来場者もいたと言っています。次回はもっと分かりやすい案内板を使うことを提案しています。",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Trace each claim to the organizers or the volunteer. Identify where the language formally introduces reported speech or uses a phrase equivalent to “according to.”",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "だけ limits the uncounted group. The phrase と言っています marks reported speech in the feedback.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which claim is attributed to the volunteer?",
+            "choices": [
+              "More books were exchanged.",
+              "Some visitors could not read the sign.",
+              "Visitors who only looked were omitted from the count."
+            ],
+            "answer": 1,
+            "explanation": "The second source gives the volunteer’s observations. The organizers provide the count and its limit."
+          },
+          "practice": "Write a two-sentence briefing with a distinct attribution for each source. Then rewrite it as an email without changing who said what."
+        },
+        {
+          "id": "path-practice-detect-an-inference-gap",
+          "name": "Detect a gap between evidence and a claim",
+          "summary": "Identify the evidence required to say whether more people attended.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "主催者は、今回は交換された本の数が増えたと記録しました。見に来ただけの人は数えていません。",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "ボランティアの一人は、新しい部屋は見つけやすかったが、案内板が読めなかった来場者もいたと言っています。次回はもっと分かりやすい案内板を使うことを提案しています。",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Separate the unit being counted from the population being discussed. Decide whether both the count and the testimony answer the question of overall attendance.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "だけ limits the uncounted group. The phrase と言っています marks reported speech in the feedback.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What can the sources establish about overall attendance?",
+            "choices": [
+              "They give no complete attendance count.",
+              "They show that every visitor exchanged a book.",
+              "They prove that fewer people came than before."
+            ],
+            "answer": 0,
+            "explanation": "The count covers exchanged books, and the volunteer reports a problem with the sign. Neither gives total attendance."
+          },
+          "practice": "Draft a brief note that gives a supported result, an uncertain finding, and the evidence you would need to resolve it."
+        }
+      ]
+    },
+    {
+      "title": "Proficiency",
+      "level": "C2",
+      "lessons": [
+        {
+          "id": "path-synthesize-two-definitions-of-access",
+          "name": "Synthesize two definitions of public access",
+          "summary": "Preserve implicit qualifications while shifting from a policy memo to public language.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "住民団体は、事前予約を原則とする限り、閲覧室は「開かれている」とは言いがたいと訴える。予約手続きを知っている人だけが恩恵を受けるのであれば、開館日数を増やしても、利用機会の偏りは残るという。",
+                  "The residents’ organization argues that as long as advance booking is the default, the reading room can hardly be called “open.” It says that even with more opening days, unequal access persists if only people familiar with booking procedures benefit."
+                ],
+                [
+                  "資料館側は予約そのものに固執しているわけではない。貴重な資料を安全に扱う人員を確保できるなら、当日受付の枠を設ける余地はある。ただ、制度変更の周知が不十分なままでは、新たな枠も一部の利用者に偏りかねないと指摘する。",
+                  "The archive is not committed to reservations in themselves. If it can secure enough staff to handle rare documents safely, it sees room for same-day slots. It notes, however, that without adequate publicity, the new slots could also disproportionately benefit some users."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "とは言いがたい is a qualified challenge to the description, not a denial that the room opens. ～わけではない rejects an attributed motive without promising a replacement. ～かねない signals a feared outcome. Preserve the staffing condition and the shared concern about who actually benefits.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which synthesis is most faithful?",
+            "choices": [
+              "The archive refuses same-day access in principle.",
+              "Adding open days alone addresses both concerns.",
+              "Same-day access may help if staffing and communication prevent the same users from capturing the new slots."
+            ],
+            "answer": 2,
+            "explanation": "The synthesis keeps the archive’s conditions and the residents’ concern about unequal access."
+          },
+          "practice": "Write a 300–450-character Japanese policy brief and a shorter notice for first-time visitors. Keep both positions attributed in the brief, then make the practical access rules clear in the notice without promising unapproved hours."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "C2",
+      "lessons": [
+        {
+          "id": "path-practice-synthesize-a-decision-note",
+          "name": "Synthesize evidence for a decision",
+          "summary": "Write a recommendation with sources, limits, and a follow-up measure.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "主催者は、今回は交換された本の数が増えたと記録しました。見に来ただけの人は数えていません。",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "ボランティアの一人は、新しい部屋は見つけやすかったが、案内板が読めなかった来場者もいたと言っています。次回はもっと分かりやすい案内板を使うことを提案しています。",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Start with what the count establishes, add the volunteer’s observations separately, then recommend a test. Make clear which decision can be taken before the next event and what would need later evidence.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "だけ limits the uncounted group. The phrase と言っています marks reported speech in the feedback.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which brief supports a decision while respecting both sources?",
+            "choices": [
+              "Attendance rose because the new room was universally easier to find.",
+              "The exchange failed because nobody could read the sign.",
+              "More books were exchanged. Test clearer signs and count arrivals separately next time."
+            ],
+            "answer": 2,
+            "explanation": "A limited test can respond to the feedback. Counting arrivals separately would answer the attendance question."
+          },
+          "practice": "Write a decision note of 100–150 words for organizers. Include two pieces of evidence, one unresolved question, and one test with a success criterion."
+        },
+        {
+          "id": "path-practice-write-for-two-audiences",
+          "name": "Write for two audiences from the same record",
+          "summary": "Adapt register and detail while keeping the findings consistent.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "主催者は、今回は交換された本の数が増えたと記録しました。見に来ただけの人は数えていません。",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "ボランティアの一人は、新しい部屋は見つけやすかったが、案内板が読めなかった来場者もいたと言っています。次回はもっと分かりやすい案内板を使うことを提案しています。",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Write separately for the event committee and for future visitors. The committee needs the evidence and its limits. Visitors need an action they can take or an expectation they can rely on.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "だけ limits the uncounted group. The phrase と言っています marks reported speech in the feedback.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which point can appear accurately in both versions?",
+            "choices": [
+              "The new sign has already been installed.",
+              "The team received a suggestion for a clearer sign.",
+              "The report proves every visitor found the room."
+            ],
+            "answer": 1,
+            "explanation": "A clearer sign is proposed. Neither passage says it has been installed or confirms every visitor’s experience."
+          },
+          "practice": "Draft a formal committee note and a public message. Compare them line by line to check that every statement about what has happened remains consistent."
+        }
+      ]
+    }
+  ],
+  "study": [
+    {
+      "id": "guide-find-the-right-example-for-read",
+      "title": "Find a sentence that fits the sense you need",
+      "summary": "Use contextual lookup to tell an action, an event, and its object apart.",
+      "minutes": 5,
+      "lesson": "path-introductions",
+      "sections": [
+        [
+          "Start from both directions",
+          "Set English as the source and Japanese as the target, and search for read. Compare 読む with the examples and their English translations. Then search Japanese to English for 読む. The headword is a stable reference even when many lesson sentences use a different form."
+        ],
+        [
+          "Search for a concrete phrase",
+          "Try book as a separate search and read the lines around it. Look for one example that states what someone reads and one that tells when they read. Write the noun and the verb together on your own practice card."
+        ],
+        [
+          "Make one controlled change",
+          "Choose a short sentence and replace the thing being read with one you know. Keep its time expression and politeness level. Then change the time and check whether the verb form should change too."
+        ]
+      ]
+    },
+    {
+      "id": "guide-japanese-guide-to-giving-a-useful-reply",
+      "title": "Write a useful reply in Japanese",
+      "summary": "Practice answering a request while preserving its timing and practical details.",
+      "minutes": 5,
+      "lesson": "path-practice-ask-about-a-late-arrival",
+      "sections": [
+        [
+          "Read the visitor’s message",
+          "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?",
+          "11時には行けますが、友人はもう少し遅れて着きます。交換会のあと、受付に本を預けてもいいですか。"
+        ],
+        [
+          "Split the message into two jobs",
+          "Circle what the visitor has already told you about the two arrivals. Underline the question about leaving books. Read it as a request for permission. Plan a reply that directly answers it."
+        ],
+        [
+          "Change how you address the reader",
+          "Write an affirmative response to a friend and a polite refusal from the front desk. Give a brief reason and an alternative in the refusal. Keep the timing consistent in both answers."
+        ],
+        [
+          "Check with a new reader",
+          "Remove the original message and give someone just your reply. Ask them what action they should take. If their answer is uncertain, revise the instruction or the time reference."
+        ]
+      ]
+    },
+    {
+      "id": "guide-japanese-guide-to-verb-retrieval",
+      "title": "Retrieve verb forms in Japanese",
+      "summary": "Learn a contrast from the trainer, then use both forms in short sentences.",
+      "minutes": 5,
+      "lesson": "path-explain-a-travel-disruption",
+      "sections": [
+        [
+          "Start with a single verb",
+          "Filter the trainer to “書く（かく）.” Begin with “ます (polite nonpast),” then switch to “ません (polite negative).” Read the full prompt each time. Say who or what the form represents before answering."
+        ],
+        [
+          "Put the forms side by side",
+          "Use “書きます” for “書く（かく）” in the first prompt and “書きません” for “書く（かく）” in the second. Underline the part that changes. If the main verb stays the same, identify the subject, marker, or auxiliary that supplies the difference."
+        ],
+        [
+          "Try the contrast in context",
+          "Write two short sentences that make the contrast useful. Ask someone to read one English gloss and try to say or write the course-language version from memory. Check it against the trainer before switching verbs."
+        ]
+      ]
+    },
+    {
+      "id": "guide-japanese-guide-to-summarizing-evidence",
+      "title": "Summarize two sources in Japanese",
+      "summary": "Write a short summary that keeps a count, an observation, and an open question distinct.",
+      "minutes": 5,
+      "lesson": "path-practice-synthesize-a-decision-note",
+      "sections": [
+        [
+          "What the organizers recorded",
+          "The organizers recorded more books exchanged this time. They did not count the people who came just to look.",
+          "主催者は、今回は交換された本の数が増えたと記録しました。見に来ただけの人は数えていません。"
+        ],
+        [
+          "What the volunteer observed",
+          "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time.",
+          "ボランティアの一人は、新しい部屋は見つけやすかったが、案内板が読めなかった来場者もいたと言っています。次回はもっと分かりやすい案内板を使うことを提案しています。"
+        ],
+        [
+          "Name the thing being counted",
+          "Write the unit of the first account and identify the group that was omitted. In a second column record the volunteer’s observations and suggestion. Mark which details can be attributed to one source only."
+        ],
+        [
+          "Write for someone deciding what to do",
+          "Draft two sentences that report the findings and one that recommends a reversible test. Keep the suggestion for a clearer sign distinct from what has already happened. Give one question for people who were left out of the records."
+        ]
+      ]
+    }
+  ],
+  "trainer": {
+    "language": "ja",
+    "subjectLabels": {
+      "1": ""
+    },
+    "formLabels": {
+      "present": "ます (polite nonpast)",
+      "negative": "ません (polite negative)",
+      "past": "ました (polite past)",
+      "te": "て形 (te-form)"
+    },
+    "characters": [
+      "い",
+      "え",
+      "か",
+      "き",
+      "し",
+      "す",
+      "せ",
+      "た",
+      "っ",
+      "て",
+      "で",
+      "な",
+      "の",
+      "は",
+      "べ",
+      "ま",
+      "み",
+      "よ",
+      "り",
+      "ん"
+    ],
+    "verbs": [
+      {
+        "infinitive": "書く（かく）",
+        "conjugations": {
+          "present": {
+            "1": [
+              "書きます",
+              "かきます"
+            ]
+          },
+          "negative": {
+            "1": [
+              "書きません",
+              "かきません"
+            ]
+          },
+          "past": {
+            "1": [
+              "書きました",
+              "かきました"
+            ]
+          },
+          "te": {
+            "1": [
+              "書いて",
+              "かいて"
+            ]
+          }
+        }
+      },
+      {
+        "infinitive": "読む（よむ）",
+        "conjugations": {
+          "present": {
+            "1": [
+              "読みます",
+              "よみます"
+            ]
+          },
+          "negative": {
+            "1": [
+              "読みません",
+              "よみません"
+            ]
+          },
+          "past": {
+            "1": [
+              "読みました",
+              "よみました"
+            ]
+          },
+          "te": {
+            "1": [
+              "読んで",
+              "よんで"
+            ]
+          }
+        }
+      },
+      {
+        "infinitive": "食べる（たべる）",
+        "conjugations": {
+          "present": {
+            "1": [
+              "食べます",
+              "たべます"
+            ]
+          },
+          "negative": {
+            "1": [
+              "食べません",
+              "たべません"
+            ]
+          },
+          "past": {
+            "1": [
+              "食べました",
+              "たべました"
+            ]
+          },
+          "te": {
+            "1": [
+              "食べて",
+              "たべて"
+            ]
+          }
+        }
+      },
+      {
+        "infinitive": "飲む（のむ）",
+        "conjugations": {
+          "present": {
+            "1": [
+              "飲みます",
+              "のみます"
+            ]
+          },
+          "negative": {
+            "1": [
+              "飲みません",
+              "のみません"
+            ]
+          },
+          "past": {
+            "1": [
+              "飲みました",
+              "のみました"
+            ]
+          },
+          "te": {
+            "1": [
+              "飲んで",
+              "のんで"
+            ]
+          }
+        }
+      },
+      {
+        "infinitive": "行く（いく）",
+        "conjugations": {
+          "present": {
+            "1": [
+              "行きます",
+              "いきます"
+            ]
+          },
+          "negative": {
+            "1": [
+              "行きません",
+              "いきません"
+            ]
+          },
+          "past": {
+            "1": [
+              "行きました",
+              "いきました"
+            ]
+          },
+          "te": {
+            "1": [
+              "行って",
+              "いって"
+            ]
+          }
+        }
+      },
+      {
+        "infinitive": "来る（くる）",
+        "conjugations": {
+          "present": {
+            "1": [
+              "来ます",
+              "きます"
+            ]
+          },
+          "negative": {
+            "1": [
+              "来ません",
+              "きません"
+            ]
+          },
+          "past": {
+            "1": [
+              "来ました",
+              "きました"
+            ]
+          },
+          "te": {
+            "1": [
+              "来て",
+              "きて"
+            ]
+          }
+        }
+      },
+      {
+        "infinitive": "見る（みる）",
+        "conjugations": {
+          "present": {
+            "1": [
+              "見ます",
+              "みます"
+            ]
+          },
+          "negative": {
+            "1": [
+              "見ません",
+              "みません"
+            ]
+          },
+          "past": {
+            "1": [
+              "見ました",
+              "みました"
+            ]
+          },
+          "te": {
+            "1": [
+              "見て",
+              "みて"
+            ]
+          }
+        }
+      },
+      {
+        "infinitive": "聞く（きく）",
+        "conjugations": {
+          "present": {
+            "1": [
+              "聞きます",
+              "ききます"
+            ]
+          },
+          "negative": {
+            "1": [
+              "聞きません",
+              "ききません"
+            ]
+          },
+          "past": {
+            "1": [
+              "聞きました",
+              "ききました"
+            ]
+          },
+          "te": {
+            "1": [
+              "聞いて",
+              "きいて"
+            ]
+          }
+        }
+      },
+      {
+        "infinitive": "買う（かう）",
+        "conjugations": {
+          "present": {
+            "1": [
+              "買います",
+              "かいます"
+            ]
+          },
+          "negative": {
+            "1": [
+              "買いません",
+              "かいません"
+            ]
+          },
+          "past": {
+            "1": [
+              "買いました",
+              "かいました"
+            ]
+          },
+          "te": {
+            "1": [
+              "買って",
+              "かって"
+            ]
+          }
+        }
+      },
+      {
+        "infinitive": "話す（はなす）",
+        "conjugations": {
+          "present": {
+            "1": [
+              "話します",
+              "はなします"
+            ]
+          },
+          "negative": {
+            "1": [
+              "話しません",
+              "はなしません"
+            ]
+          },
+          "past": {
+            "1": [
+              "話しました",
+              "はなしました"
+            ]
+          },
+          "te": {
+            "1": [
+              "話して",
+              "はなして"
+            ]
+          }
+        }
+      },
+      {
+        "infinitive": "帰る（かえる）",
+        "conjugations": {
+          "present": {
+            "1": [
+              "帰ります",
+              "かえります"
+            ]
+          },
+          "negative": {
+            "1": [
+              "帰りません",
+              "かえりません"
+            ]
+          },
+          "past": {
+            "1": [
+              "帰りました",
+              "かえりました"
+            ]
+          },
+          "te": {
+            "1": [
+              "帰って",
+              "かえって"
+            ]
+          }
+        }
+      },
+      {
+        "infinitive": "する",
+        "conjugations": {
+          "present": {
+            "1": "します"
+          },
+          "negative": {
+            "1": "しません"
+          },
+          "past": {
+            "1": "しました"
+          },
+          "te": {
+            "1": "して"
+          }
+        }
+      }
+    ],
+    "onScreenKeyboard": true
+  },
+  "segments": {
+    "こんにちは。": [
+      [
+        0,
+        "こんにちは"
+      ]
+    ],
+    "はじめまして。": [
+      [
+        0,
+        "はじめまして"
+      ]
+    ],
+    "私はミナです。": [
+      [
+        0,
+        "私"
+      ],
+      [
+        1,
+        "は"
+      ],
+      [
+        2,
+        "ミナ"
+      ],
+      [
+        4,
+        "です"
+      ]
+    ],
+    "あ・い・う・え・お": [
+      [
+        0,
+        "あ"
+      ],
+      [
+        2,
+        "い"
+      ],
+      [
+        4,
+        "う"
+      ],
+      [
+        6,
+        "え"
+      ],
+      [
+        8,
+        "お"
+      ]
+    ],
+    "か・き・く・け・こ": [
+      [
+        0,
+        "か"
+      ],
+      [
+        2,
+        "き"
+      ],
+      [
+        4,
+        "く"
+      ],
+      [
+        6,
+        "け"
+      ],
+      [
+        8,
+        "こ"
+      ]
+    ],
+    "あき": [
+      [
+        0,
+        "あき"
+      ]
+    ],
+    "いけ": [
+      [
+        0,
+        "い"
+      ],
+      [
+        1,
+        "け"
+      ]
+    ],
+    "コーヒー": [
+      [
+        0,
+        "コーヒー"
+      ]
+    ],
+    "タクシー": [
+      [
+        0,
+        "タクシー"
+      ]
+    ],
+    "テレビ": [
+      [
+        0,
+        "テレビ"
+      ]
+    ],
+    "水": [
+      [
+        0,
+        "水"
+      ]
+    ],
+    "駅": [
+      [
+        0,
+        "駅"
+      ]
+    ],
+    "食べる": [
+      [
+        0,
+        "食べる"
+      ]
+    ],
+    "水を飲みます。": [
+      [
+        0,
+        "水"
+      ],
+      [
+        1,
+        "を"
+      ],
+      [
+        2,
+        "飲"
+      ],
+      [
+        3,
+        "み"
+      ],
+      [
+        4,
+        "ます"
+      ]
+    ],
+    "本を読みます。": [
+      [
+        0,
+        "本"
+      ],
+      [
+        1,
+        "を"
+      ],
+      [
+        2,
+        "読み"
+      ],
+      [
+        4,
+        "ます"
+      ]
+    ],
+    "すしを食べます。": [
+      [
+        0,
+        "すし"
+      ],
+      [
+        2,
+        "を"
+      ],
+      [
+        3,
+        "食"
+      ],
+      [
+        4,
+        "べ"
+      ],
+      [
+        5,
+        "ます"
+      ]
+    ],
+    "毎日、本を読みます。": [
+      [
+        0,
+        "毎日"
+      ],
+      [
+        3,
+        "本"
+      ],
+      [
+        4,
+        "を"
+      ],
+      [
+        5,
+        "読み"
+      ],
+      [
+        7,
+        "ます"
+      ]
+    ],
+    "明日、映画を見ます。": [
+      [
+        0,
+        "明日"
+      ],
+      [
+        3,
+        "映画"
+      ],
+      [
+        5,
+        "を"
+      ],
+      [
+        6,
+        "見"
+      ],
+      [
+        7,
+        "ます"
+      ]
+    ],
+    "日本語を勉強します。": [
+      [
+        0,
+        "日本語"
+      ],
+      [
+        3,
+        "を"
+      ],
+      [
+        4,
+        "勉強"
+      ],
+      [
+        6,
+        "し"
+      ],
+      [
+        7,
+        "ます"
+      ]
+    ],
+    "コーヒーを飲みますか。": [
+      [
+        0,
+        "コーヒー"
+      ],
+      [
+        4,
+        "を"
+      ],
+      [
+        5,
+        "飲"
+      ],
+      [
+        6,
+        "み"
+      ],
+      [
+        7,
+        "ます"
+      ],
+      [
+        9,
+        "か"
+      ]
+    ],
+    "はい、飲みます。": [
+      [
+        0,
+        "はい"
+      ],
+      [
+        3,
+        "飲"
+      ],
+      [
+        4,
+        "み"
+      ],
+      [
+        5,
+        "ます"
+      ]
+    ],
+    "いいえ、飲みません。": [
+      [
+        0,
+        "いいえ"
+      ],
+      [
+        4,
+        "飲"
+      ],
+      [
+        5,
+        "み"
+      ],
+      [
+        6,
+        "ま"
+      ],
+      [
+        7,
+        "せん"
+      ]
+    ],
+    "七時に起きます。": [
+      [
+        0,
+        "七"
+      ],
+      [
+        1,
+        "時に"
+      ],
+      [
+        3,
+        "起"
+      ],
+      [
+        4,
+        "き"
+      ],
+      [
+        5,
+        "ます"
+      ]
+    ],
+    "駅に行きます。": [
+      [
+        0,
+        "駅"
+      ],
+      [
+        1,
+        "に"
+      ],
+      [
+        2,
+        "行き"
+      ],
+      [
+        4,
+        "ます"
+      ]
+    ],
+    "図書館で本を読みます。": [
+      [
+        0,
+        "図書館"
+      ],
+      [
+        3,
+        "で"
+      ],
+      [
+        4,
+        "本"
+      ],
+      [
+        5,
+        "を"
+      ],
+      [
+        6,
+        "読み"
+      ],
+      [
+        8,
+        "ます"
+      ]
+    ],
+    "昨日、本を読みました。": [
+      [
+        0,
+        "昨日"
+      ],
+      [
+        3,
+        "本"
+      ],
+      [
+        4,
+        "を"
+      ],
+      [
+        5,
+        "読み"
+      ],
+      [
+        7,
+        "ま"
+      ],
+      [
+        8,
+        "した"
+      ]
+    ],
+    "映画を見ましたか。": [
+      [
+        0,
+        "映画"
+      ],
+      [
+        2,
+        "を"
+      ],
+      [
+        3,
+        "見"
+      ],
+      [
+        4,
+        "ま"
+      ],
+      [
+        5,
+        "した"
+      ],
+      [
+        7,
+        "か"
+      ]
+    ],
+    "いいえ、見ませんでした。": [
+      [
+        0,
+        "いいえ"
+      ],
+      [
+        4,
+        "見"
+      ],
+      [
+        5,
+        "ま"
+      ],
+      [
+        6,
+        "せん"
+      ],
+      [
+        8,
+        "で"
+      ],
+      [
+        9,
+        "した"
+      ]
+    ],
+    "ここに書いてください。": [
+      [
+        0,
+        "ここ"
+      ],
+      [
+        2,
+        "に"
+      ],
+      [
+        3,
+        "書"
+      ],
+      [
+        4,
+        "い"
+      ],
+      [
+        5,
+        "て"
+      ],
+      [
+        6,
+        "くだ"
+      ],
+      [
+        8,
+        "さい"
+      ]
+    ],
+    "ゆっくり話してください。": [
+      [
+        0,
+        "ゆっくり"
+      ],
+      [
+        4,
+        "話"
+      ],
+      [
+        5,
+        "し"
+      ],
+      [
+        6,
+        "て"
+      ],
+      [
+        7,
+        "くだ"
+      ],
+      [
+        9,
+        "さい"
+      ]
+    ],
+    "駅に行ってください。": [
+      [
+        0,
+        "駅"
+      ],
+      [
+        1,
+        "に"
+      ],
+      [
+        2,
+        "行"
+      ],
+      [
+        3,
+        "って"
+      ],
+      [
+        5,
+        "くだ"
+      ],
+      [
+        7,
+        "さい"
+      ]
+    ],
+    "コーヒーをください。": [
+      [
+        0,
+        "コーヒー"
+      ],
+      [
+        4,
+        "を"
+      ],
+      [
+        5,
+        "くだ"
+      ],
+      [
+        7,
+        "さい"
+      ]
+    ],
+    "お茶とケーキをください。": [
+      [
+        0,
+        "お茶"
+      ],
+      [
+        2,
+        "と"
+      ],
+      [
+        3,
+        "ケーキ"
+      ],
+      [
+        6,
+        "を"
+      ],
+      [
+        7,
+        "くだ"
+      ],
+      [
+        9,
+        "さい"
+      ]
+    ],
+    "持ち帰りでお願いします。": [
+      [
+        0,
+        "持ち帰り"
+      ],
+      [
+        4,
+        "で"
+      ],
+      [
+        5,
+        "お願い"
+      ],
+      [
+        8,
+        "し"
+      ],
+      [
+        9,
+        "ます"
+      ]
+    ],
+    "すみません、駅はどこですか。": [
+      [
+        0,
+        "すみません"
+      ],
+      [
+        6,
+        "駅"
+      ],
+      [
+        7,
+        "は"
+      ],
+      [
+        8,
+        "どこ"
+      ],
+      [
+        10,
+        "です"
+      ],
+      [
+        12,
+        "か"
+      ]
+    ],
+    "まっすぐ行ってください。": [
+      [
+        0,
+        "まっすぐ"
+      ],
+      [
+        4,
+        "行"
+      ],
+      [
+        5,
+        "って"
+      ],
+      [
+        7,
+        "くだ"
+      ],
+      [
+        9,
+        "さい"
+      ]
+    ],
+    "次の角を左に曲がってください。": [
+      [
+        0,
+        "次"
+      ],
+      [
+        1,
+        "の"
+      ],
+      [
+        2,
+        "角"
+      ],
+      [
+        3,
+        "を"
+      ],
+      [
+        4,
+        "左"
+      ],
+      [
+        5,
+        "に"
+      ],
+      [
+        6,
+        "曲"
+      ],
+      [
+        7,
+        "が"
+      ],
+      [
+        8,
+        "って"
+      ],
+      [
+        10,
+        "くだ"
+      ],
+      [
+        12,
+        "さい"
+      ]
+    ],
+    "明日の打ち合わせは午後二時に変更になりました。都合が悪ければ、午前中に連絡してください。資料は当日で大丈夫です。": [
+      [
+        0,
+        "明日"
+      ],
+      [
+        2,
+        "の"
+      ],
+      [
+        3,
+        "打ち合わせ"
+      ],
+      [
+        8,
+        "は"
+      ],
+      [
+        9,
+        "午後"
+      ],
+      [
+        11,
+        "二"
+      ],
+      [
+        12,
+        "時に"
+      ],
+      [
+        14,
+        "変更"
+      ],
+      [
+        16,
+        "に"
+      ],
+      [
+        17,
+        "なり"
+      ],
+      [
+        19,
+        "ま"
+      ],
+      [
+        20,
+        "した"
+      ],
+      [
+        23,
+        "都合"
+      ],
+      [
+        25,
+        "が"
+      ],
+      [
+        26,
+        "悪"
+      ],
+      [
+        27,
+        "け"
+      ],
+      [
+        28,
+        "れ"
+      ],
+      [
+        29,
+        "ば"
+      ],
+      [
+        31,
+        "午前"
+      ],
+      [
+        33,
+        "中"
+      ],
+      [
+        34,
+        "に"
+      ],
+      [
+        35,
+        "連絡"
+      ],
+      [
+        37,
+        "し"
+      ],
+      [
+        38,
+        "て"
+      ],
+      [
+        39,
+        "くだ"
+      ],
+      [
+        41,
+        "さい"
+      ],
+      [
+        44,
+        "資料"
+      ],
+      [
+        46,
+        "は"
+      ],
+      [
+        47,
+        "当日"
+      ],
+      [
+        49,
+        "で"
+      ],
+      [
+        50,
+        "大丈夫"
+      ],
+      [
+        53,
+        "です"
+      ]
+    ],
+    "図書館, としょかん": [
+      [
+        0,
+        "図書館"
+      ],
+      [
+        5,
+        "と"
+      ],
+      [
+        6,
+        "しょ"
+      ],
+      [
+        8,
+        "かん"
+      ]
+    ],
+    "学校, がっこう": [
+      [
+        0,
+        "学校"
+      ],
+      [
+        4,
+        "が"
+      ],
+      [
+        5,
+        "っ"
+      ],
+      [
+        6,
+        "こう"
+      ]
+    ],
+    "市場, いちば": [
+      [
+        0,
+        "市場"
+      ],
+      [
+        4,
+        "いち"
+      ],
+      [
+        6,
+        "ば"
+      ]
+    ],
+    "家, いえ": [
+      [
+        0,
+        "家"
+      ],
+      [
+        3,
+        "いえ"
+      ]
+    ],
+    "本の交換会は11時に図書館で行われます。雨のため、屋外の集合場所は閉鎖されています。": [
+      [
+        0,
+        "本"
+      ],
+      [
+        1,
+        "の"
+      ],
+      [
+        2,
+        "交換"
+      ],
+      [
+        4,
+        "会"
+      ],
+      [
+        5,
+        "は"
+      ],
+      [
+        6,
+        "11"
+      ],
+      [
+        8,
+        "時に"
+      ],
+      [
+        10,
+        "図書館"
+      ],
+      [
+        13,
+        "で"
+      ],
+      [
+        14,
+        "行"
+      ],
+      [
+        15,
+        "われ"
+      ],
+      [
+        17,
+        "ます"
+      ],
+      [
+        20,
+        "雨"
+      ],
+      [
+        21,
+        "の"
+      ],
+      [
+        22,
+        "ため"
+      ],
+      [
+        25,
+        "屋外"
+      ],
+      [
+        27,
+        "の"
+      ],
+      [
+        28,
+        "集合"
+      ],
+      [
+        30,
+        "場所"
+      ],
+      [
+        32,
+        "は"
+      ],
+      [
+        33,
+        "閉鎖"
+      ],
+      [
+        35,
+        "さ"
+      ],
+      [
+        36,
+        "れ"
+      ],
+      [
+        37,
+        "てい"
+      ],
+      [
+        39,
+        "ます"
+      ]
+    ],
+    "11時には行けますが、友人はもう少し遅れて着きます。交換会のあと、受付に本を預けてもいいですか。": [
+      [
+        0,
+        "11"
+      ],
+      [
+        2,
+        "時には"
+      ],
+      [
+        5,
+        "行"
+      ],
+      [
+        6,
+        "け"
+      ],
+      [
+        7,
+        "ます"
+      ],
+      [
+        9,
+        "が"
+      ],
+      [
+        11,
+        "友人"
+      ],
+      [
+        13,
+        "は"
+      ],
+      [
+        14,
+        "もう少し"
+      ],
+      [
+        18,
+        "遅れ"
+      ],
+      [
+        20,
+        "て"
+      ],
+      [
+        21,
+        "着"
+      ],
+      [
+        22,
+        "き"
+      ],
+      [
+        23,
+        "ます"
+      ],
+      [
+        26,
+        "交換"
+      ],
+      [
+        28,
+        "会"
+      ],
+      [
+        29,
+        "の"
+      ],
+      [
+        30,
+        "あと"
+      ],
+      [
+        33,
+        "受付"
+      ],
+      [
+        35,
+        "に"
+      ],
+      [
+        36,
+        "本"
+      ],
+      [
+        37,
+        "を"
+      ],
+      [
+        38,
+        "預け"
+      ],
+      [
+        40,
+        "て"
+      ],
+      [
+        41,
+        "も"
+      ],
+      [
+        42,
+        "いい"
+      ],
+      [
+        44,
+        "です"
+      ],
+      [
+        46,
+        "か"
+      ]
+    ],
+    "駅に向かっている途中で、電車が止まっていると知りました。約束の時間に間に合いそうになかったので、先に友達に連絡しました。そのあと、別の路線を使って、予定より三十分遅れて着きました。": [
+      [
+        0,
+        "駅"
+      ],
+      [
+        1,
+        "に"
+      ],
+      [
+        2,
+        "向"
+      ],
+      [
+        3,
+        "かって"
+      ],
+      [
+        6,
+        "いる"
+      ],
+      [
+        8,
+        "途中"
+      ],
+      [
+        10,
+        "で"
+      ],
+      [
+        12,
+        "電車"
+      ],
+      [
+        14,
+        "が"
+      ],
+      [
+        15,
+        "止"
+      ],
+      [
+        16,
+        "ま"
+      ],
+      [
+        17,
+        "って"
+      ],
+      [
+        19,
+        "いる"
+      ],
+      [
+        21,
+        "と"
+      ],
+      [
+        22,
+        "知"
+      ],
+      [
+        23,
+        "り"
+      ],
+      [
+        24,
+        "ま"
+      ],
+      [
+        25,
+        "した"
+      ],
+      [
+        28,
+        "約束"
+      ],
+      [
+        30,
+        "の"
+      ],
+      [
+        31,
+        "時間"
+      ],
+      [
+        33,
+        "に"
+      ],
+      [
+        34,
+        "間"
+      ],
+      [
+        35,
+        "に"
+      ],
+      [
+        36,
+        "合"
+      ],
+      [
+        37,
+        "い"
+      ],
+      [
+        38,
+        "そう"
+      ],
+      [
+        40,
+        "に"
+      ],
+      [
+        41,
+        "なか"
+      ],
+      [
+        43,
+        "っ"
+      ],
+      [
+        44,
+        "た"
+      ],
+      [
+        45,
+        "ので"
+      ],
+      [
+        48,
+        "先に"
+      ],
+      [
+        50,
+        "友達"
+      ],
+      [
+        52,
+        "に"
+      ],
+      [
+        53,
+        "連絡"
+      ],
+      [
+        55,
+        "しま"
+      ],
+      [
+        57,
+        "した"
+      ],
+      [
+        60,
+        "その"
+      ],
+      [
+        62,
+        "あと"
+      ],
+      [
+        65,
+        "別"
+      ],
+      [
+        66,
+        "の"
+      ],
+      [
+        67,
+        "路線"
+      ],
+      [
+        69,
+        "を"
+      ],
+      [
+        70,
+        "使"
+      ],
+      [
+        71,
+        "って"
+      ],
+      [
+        74,
+        "予定"
+      ],
+      [
+        76,
+        "より"
+      ],
+      [
+        78,
+        "三"
+      ],
+      [
+        79,
+        "十分"
+      ],
+      [
+        81,
+        "遅れ"
+      ],
+      [
+        83,
+        "て"
+      ],
+      [
+        84,
+        "着"
+      ],
+      [
+        85,
+        "き"
+      ],
+      [
+        86,
+        "ま"
+      ],
+      [
+        87,
+        "した"
+      ]
+    ],
+    "主催者は、今回は交換された本の数が増えたと記録しました。見に来ただけの人は数えていません。": [
+      [
+        0,
+        "主催"
+      ],
+      [
+        2,
+        "者"
+      ],
+      [
+        3,
+        "は"
+      ],
+      [
+        5,
+        "今回"
+      ],
+      [
+        7,
+        "は"
+      ],
+      [
+        8,
+        "交換"
+      ],
+      [
+        10,
+        "さ"
+      ],
+      [
+        11,
+        "れ"
+      ],
+      [
+        12,
+        "た"
+      ],
+      [
+        13,
+        "本"
+      ],
+      [
+        14,
+        "の"
+      ],
+      [
+        15,
+        "数"
+      ],
+      [
+        16,
+        "が"
+      ],
+      [
+        17,
+        "増え"
+      ],
+      [
+        19,
+        "た"
+      ],
+      [
+        20,
+        "と"
+      ],
+      [
+        21,
+        "記録"
+      ],
+      [
+        23,
+        "しま"
+      ],
+      [
+        25,
+        "した"
+      ],
+      [
+        28,
+        "見"
+      ],
+      [
+        29,
+        "に"
+      ],
+      [
+        30,
+        "来"
+      ],
+      [
+        31,
+        "た"
+      ],
+      [
+        32,
+        "だけ"
+      ],
+      [
+        34,
+        "の"
+      ],
+      [
+        35,
+        "人"
+      ],
+      [
+        36,
+        "は"
+      ],
+      [
+        37,
+        "数"
+      ],
+      [
+        38,
+        "えて"
+      ],
+      [
+        40,
+        "いま"
+      ],
+      [
+        42,
+        "せん"
+      ]
+    ],
+    "開館時間を延ばせば、仕事帰りにも来館しやすくなる。一方で、職員の負担が増えるという指摘ももっともだ。まずは週に一度だけ試し、利用者数と残業時間を比べたうえで、継続するかどうかを決めたい。": [
+      [
+        0,
+        "開館"
+      ],
+      [
+        2,
+        "時間"
+      ],
+      [
+        4,
+        "を"
+      ],
+      [
+        5,
+        "延"
+      ],
+      [
+        6,
+        "ば"
+      ],
+      [
+        7,
+        "せ"
+      ],
+      [
+        8,
+        "ば"
+      ],
+      [
+        10,
+        "仕事"
+      ],
+      [
+        12,
+        "帰り"
+      ],
+      [
+        14,
+        "に"
+      ],
+      [
+        15,
+        "も"
+      ],
+      [
+        16,
+        "来館"
+      ],
+      [
+        18,
+        "し"
+      ],
+      [
+        19,
+        "や"
+      ],
+      [
+        20,
+        "すく"
+      ],
+      [
+        22,
+        "なる"
+      ],
+      [
+        25,
+        "一方で"
+      ],
+      [
+        29,
+        "職員"
+      ],
+      [
+        31,
+        "の"
+      ],
+      [
+        32,
+        "負担"
+      ],
+      [
+        34,
+        "が"
+      ],
+      [
+        35,
+        "増える"
+      ],
+      [
+        38,
+        "という"
+      ],
+      [
+        41,
+        "指摘"
+      ],
+      [
+        43,
+        "も"
+      ],
+      [
+        44,
+        "もっとも"
+      ],
+      [
+        48,
+        "だ"
+      ],
+      [
+        50,
+        "まずは"
+      ],
+      [
+        53,
+        "週"
+      ],
+      [
+        54,
+        "に"
+      ],
+      [
+        55,
+        "一度"
+      ],
+      [
+        57,
+        "だけ"
+      ],
+      [
+        59,
+        "試し"
+      ],
+      [
+        62,
+        "利用"
+      ],
+      [
+        64,
+        "者"
+      ],
+      [
+        65,
+        "数"
+      ],
+      [
+        66,
+        "と"
+      ],
+      [
+        67,
+        "残業"
+      ],
+      [
+        69,
+        "時間"
+      ],
+      [
+        71,
+        "を"
+      ],
+      [
+        72,
+        "比べ"
+      ],
+      [
+        74,
+        "た"
+      ],
+      [
+        75,
+        "うえ"
+      ],
+      [
+        77,
+        "で"
+      ],
+      [
+        79,
+        "継続"
+      ],
+      [
+        81,
+        "する"
+      ],
+      [
+        83,
+        "か"
+      ],
+      [
+        84,
+        "どうか"
+      ],
+      [
+        87,
+        "を"
+      ],
+      [
+        88,
+        "決め"
+      ],
+      [
+        90,
+        "たい"
+      ]
+    ],
+    "ボランティアの一人は、新しい部屋は見つけやすかったが、案内板が読めなかった来場者もいたと言っています。次回はもっと分かりやすい案内板を使うことを提案しています。": [
+      [
+        0,
+        "ボランティア"
+      ],
+      [
+        6,
+        "の"
+      ],
+      [
+        7,
+        "一人"
+      ],
+      [
+        9,
+        "は"
+      ],
+      [
+        11,
+        "新しい"
+      ],
+      [
+        14,
+        "部屋"
+      ],
+      [
+        16,
+        "は"
+      ],
+      [
+        17,
+        "見"
+      ],
+      [
+        18,
+        "つけ"
+      ],
+      [
+        20,
+        "や"
+      ],
+      [
+        21,
+        "すか"
+      ],
+      [
+        23,
+        "っ"
+      ],
+      [
+        24,
+        "た"
+      ],
+      [
+        25,
+        "が"
+      ],
+      [
+        27,
+        "案内"
+      ],
+      [
+        29,
+        "板"
+      ],
+      [
+        30,
+        "が"
+      ],
+      [
+        31,
+        "読"
+      ],
+      [
+        32,
+        "め"
+      ],
+      [
+        33,
+        "なか"
+      ],
+      [
+        35,
+        "っ"
+      ],
+      [
+        36,
+        "た"
+      ],
+      [
+        37,
+        "来場"
+      ],
+      [
+        39,
+        "者"
+      ],
+      [
+        40,
+        "も"
+      ],
+      [
+        41,
+        "い"
+      ],
+      [
+        42,
+        "た"
+      ],
+      [
+        43,
+        "と"
+      ],
+      [
+        44,
+        "言"
+      ],
+      [
+        45,
+        "って"
+      ],
+      [
+        47,
+        "い"
+      ],
+      [
+        48,
+        "ます"
+      ],
+      [
+        51,
+        "次回"
+      ],
+      [
+        53,
+        "は"
+      ],
+      [
+        54,
+        "もっと"
+      ],
+      [
+        57,
+        "分"
+      ],
+      [
+        58,
+        "か"
+      ],
+      [
+        59,
+        "り"
+      ],
+      [
+        60,
+        "やすい"
+      ],
+      [
+        63,
+        "案内"
+      ],
+      [
+        65,
+        "板"
+      ],
+      [
+        66,
+        "を"
+      ],
+      [
+        67,
+        "使う"
+      ],
+      [
+        69,
+        "こと"
+      ],
+      [
+        71,
+        "を"
+      ],
+      [
+        72,
+        "提案"
+      ],
+      [
+        74,
+        "し"
+      ],
+      [
+        75,
+        "てい"
+      ],
+      [
+        77,
+        "ます"
+      ]
+    ],
+    "新制度の導入後、相談件数は増加した。ただし、この増加を制度の効果とみなすには慎重であるべきだ。同時期に相談窓口の広報も強化されており、現段階では両者の影響を切り分けることが難しい。少なくとも、相談への関心が高まったことはうかがえる。": [
+      [
+        0,
+        "新"
+      ],
+      [
+        1,
+        "制度"
+      ],
+      [
+        3,
+        "の"
+      ],
+      [
+        4,
+        "導入"
+      ],
+      [
+        6,
+        "後"
+      ],
+      [
+        8,
+        "相談"
+      ],
+      [
+        10,
+        "件数"
+      ],
+      [
+        12,
+        "は"
+      ],
+      [
+        13,
+        "増加"
+      ],
+      [
+        15,
+        "した"
+      ],
+      [
+        18,
+        "ただし"
+      ],
+      [
+        22,
+        "この"
+      ],
+      [
+        24,
+        "増加"
+      ],
+      [
+        26,
+        "を"
+      ],
+      [
+        27,
+        "制度"
+      ],
+      [
+        29,
+        "の"
+      ],
+      [
+        30,
+        "効果"
+      ],
+      [
+        32,
+        "と"
+      ],
+      [
+        33,
+        "みなす"
+      ],
+      [
+        36,
+        "に"
+      ],
+      [
+        37,
+        "は"
+      ],
+      [
+        38,
+        "慎重"
+      ],
+      [
+        40,
+        "で"
+      ],
+      [
+        41,
+        "ある"
+      ],
+      [
+        43,
+        "べ"
+      ],
+      [
+        44,
+        "きだ"
+      ],
+      [
+        47,
+        "同"
+      ],
+      [
+        48,
+        "時期"
+      ],
+      [
+        50,
+        "に"
+      ],
+      [
+        51,
+        "相談"
+      ],
+      [
+        53,
+        "窓口"
+      ],
+      [
+        55,
+        "の"
+      ],
+      [
+        56,
+        "広報"
+      ],
+      [
+        58,
+        "も"
+      ],
+      [
+        59,
+        "強化"
+      ],
+      [
+        61,
+        "さ"
+      ],
+      [
+        62,
+        "れ"
+      ],
+      [
+        63,
+        "て"
+      ],
+      [
+        64,
+        "おり"
+      ],
+      [
+        67,
+        "現"
+      ],
+      [
+        68,
+        "段階"
+      ],
+      [
+        70,
+        "では"
+      ],
+      [
+        72,
+        "両者"
+      ],
+      [
+        74,
+        "の"
+      ],
+      [
+        75,
+        "影響"
+      ],
+      [
+        77,
+        "を"
+      ],
+      [
+        78,
+        "切り分ける"
+      ],
+      [
+        83,
+        "こと"
+      ],
+      [
+        85,
+        "が"
+      ],
+      [
+        86,
+        "難しい"
+      ],
+      [
+        90,
+        "少なくとも"
+      ],
+      [
+        96,
+        "相談"
+      ],
+      [
+        98,
+        "へ"
+      ],
+      [
+        99,
+        "の"
+      ],
+      [
+        100,
+        "関心"
+      ],
+      [
+        102,
+        "が"
+      ],
+      [
+        103,
+        "高"
+      ],
+      [
+        104,
+        "まっ"
+      ],
+      [
+        106,
+        "た"
+      ],
+      [
+        107,
+        "こと"
+      ],
+      [
+        109,
+        "は"
+      ],
+      [
+        110,
+        "うかがえる"
+      ]
+    ],
+    "住民団体は、事前予約を原則とする限り、閲覧室は「開かれている」とは言いがたいと訴える。予約手続きを知っている人だけが恩恵を受けるのであれば、開館日数を増やしても、利用機会の偏りは残るという。": [
+      [
+        0,
+        "住民"
+      ],
+      [
+        2,
+        "団体"
+      ],
+      [
+        4,
+        "は"
+      ],
+      [
+        6,
+        "事前"
+      ],
+      [
+        8,
+        "予約"
+      ],
+      [
+        10,
+        "を"
+      ],
+      [
+        11,
+        "原則"
+      ],
+      [
+        13,
+        "と"
+      ],
+      [
+        14,
+        "する"
+      ],
+      [
+        16,
+        "限り"
+      ],
+      [
+        19,
+        "閲覧"
+      ],
+      [
+        21,
+        "室"
+      ],
+      [
+        22,
+        "は"
+      ],
+      [
+        24,
+        "開"
+      ],
+      [
+        25,
+        "か"
+      ],
+      [
+        26,
+        "れ"
+      ],
+      [
+        27,
+        "て"
+      ],
+      [
+        28,
+        "いる"
+      ],
+      [
+        31,
+        "と"
+      ],
+      [
+        32,
+        "は"
+      ],
+      [
+        33,
+        "言"
+      ],
+      [
+        34,
+        "い"
+      ],
+      [
+        35,
+        "が"
+      ],
+      [
+        36,
+        "たい"
+      ],
+      [
+        38,
+        "と"
+      ],
+      [
+        39,
+        "訴える"
+      ],
+      [
+        43,
+        "予約"
+      ],
+      [
+        45,
+        "手続き"
+      ],
+      [
+        48,
+        "を"
+      ],
+      [
+        49,
+        "知"
+      ],
+      [
+        50,
+        "って"
+      ],
+      [
+        52,
+        "いる"
+      ],
+      [
+        54,
+        "人"
+      ],
+      [
+        55,
+        "だけ"
+      ],
+      [
+        57,
+        "が"
+      ],
+      [
+        58,
+        "恩恵"
+      ],
+      [
+        60,
+        "を"
+      ],
+      [
+        61,
+        "受ける"
+      ],
+      [
+        64,
+        "ので"
+      ],
+      [
+        66,
+        "あれ"
+      ],
+      [
+        68,
+        "ば"
+      ],
+      [
+        70,
+        "開館"
+      ],
+      [
+        72,
+        "日数"
+      ],
+      [
+        74,
+        "を"
+      ],
+      [
+        75,
+        "増"
+      ],
+      [
+        76,
+        "や"
+      ],
+      [
+        77,
+        "し"
+      ],
+      [
+        78,
+        "て"
+      ],
+      [
+        79,
+        "も"
+      ],
+      [
+        81,
+        "利用"
+      ],
+      [
+        83,
+        "機会"
+      ],
+      [
+        85,
+        "の"
+      ],
+      [
+        86,
+        "偏り"
+      ],
+      [
+        88,
+        "は"
+      ],
+      [
+        89,
+        "残る"
+      ],
+      [
+        91,
+        "という"
+      ]
+    ],
+    "資料館側は予約そのものに固執しているわけではない。貴重な資料を安全に扱う人員を確保できるなら、当日受付の枠を設ける余地はある。ただ、制度変更の周知が不十分なままでは、新たな枠も一部の利用者に偏りかねないと指摘する。": [
+      [
+        0,
+        "資料館"
+      ],
+      [
+        3,
+        "側"
+      ],
+      [
+        4,
+        "は"
+      ],
+      [
+        5,
+        "予約"
+      ],
+      [
+        7,
+        "そのもの"
+      ],
+      [
+        11,
+        "に"
+      ],
+      [
+        12,
+        "固執"
+      ],
+      [
+        14,
+        "し"
+      ],
+      [
+        15,
+        "て"
+      ],
+      [
+        16,
+        "いる"
+      ],
+      [
+        18,
+        "わけ"
+      ],
+      [
+        20,
+        "では"
+      ],
+      [
+        22,
+        "ない"
+      ],
+      [
+        25,
+        "貴重"
+      ],
+      [
+        27,
+        "な"
+      ],
+      [
+        28,
+        "資料"
+      ],
+      [
+        30,
+        "を"
+      ],
+      [
+        31,
+        "安全"
+      ],
+      [
+        33,
+        "に"
+      ],
+      [
+        34,
+        "扱う"
+      ],
+      [
+        36,
+        "人員"
+      ],
+      [
+        38,
+        "を"
+      ],
+      [
+        39,
+        "確保"
+      ],
+      [
+        41,
+        "できる"
+      ],
+      [
+        44,
+        "なら"
+      ],
+      [
+        47,
+        "当日"
+      ],
+      [
+        49,
+        "受付"
+      ],
+      [
+        51,
+        "の"
+      ],
+      [
+        52,
+        "枠"
+      ],
+      [
+        53,
+        "を"
+      ],
+      [
+        54,
+        "設ける"
+      ],
+      [
+        57,
+        "余地"
+      ],
+      [
+        59,
+        "は"
+      ],
+      [
+        60,
+        "ある"
+      ],
+      [
+        63,
+        "ただ"
+      ],
+      [
+        66,
+        "制度"
+      ],
+      [
+        68,
+        "変更"
+      ],
+      [
+        70,
+        "の"
+      ],
+      [
+        71,
+        "周知"
+      ],
+      [
+        73,
+        "が"
+      ],
+      [
+        74,
+        "不十分"
+      ],
+      [
+        77,
+        "な"
+      ],
+      [
+        78,
+        "まま"
+      ],
+      [
+        80,
+        "では"
+      ],
+      [
+        83,
+        "新た"
+      ],
+      [
+        85,
+        "な"
+      ],
+      [
+        86,
+        "枠"
+      ],
+      [
+        87,
+        "も"
+      ],
+      [
+        88,
+        "一部"
+      ],
+      [
+        90,
+        "の"
+      ],
+      [
+        91,
+        "利用"
+      ],
+      [
+        93,
+        "者"
+      ],
+      [
+        94,
+        "に"
+      ],
+      [
+        95,
+        "偏り"
+      ],
+      [
+        97,
+        "かね"
+      ],
+      [
+        99,
+        "ない"
+      ],
+      [
+        101,
+        "と"
+      ],
+      [
+        102,
+        "指摘"
+      ],
+      [
+        104,
+        "する"
+      ]
+    ]
+  }
+}

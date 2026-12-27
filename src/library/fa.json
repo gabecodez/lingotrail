@@ -1,0 +1,1587 @@
+{
+  "units": [
+    {
+      "title": "Foundations",
+      "level": "A1",
+      "lessons": [
+        {
+          "id": "path-introductions",
+          "name": "Say hello and introduce yourself",
+          "summary": "Recognize a familiar greeting and give your name.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "سلام works as a general greeting. In من سارا هستم, the verb هستم comes at the end and already identifies the speaker as first person.",
+              "examples": [
+                [
+                  "سلام، من سارا هستم.",
+                  "Hello, I’m Sara.",
+                  "salām, man Sārā hastam"
+                ],
+                [
+                  "اسم شما چیست؟",
+                  "What is your name?",
+                  "esm-e šomā čist?"
+                ],
+                [
+                  "ممنون.",
+                  "Thank you.",
+                  "mamnun"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which expression means “thank you”?",
+            "choices": [
+              "سلام",
+              "ممنون",
+              "چیست"
+            ],
+            "answer": 1,
+            "explanation": "ممنون expresses thanks."
+          },
+          "practice": "Write one introduction and ask a partner for their name."
+        },
+        {
+          "id": "path-read-ezafe",
+          "name": "Hear and supply ezāfe",
+          "summary": "Connect a noun to a modifier or possessor.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "The vowel -e commonly connects a noun to a following modifier or possessor. After certain vowels the linker is pronounced -ye. Ordinary writing often leaves the short -e unwritten.",
+              "examples": [
+                [
+                  "کتابِ نو",
+                  "A new book",
+                  "ketāb-e now"
+                ],
+                [
+                  "خانهٔ من",
+                  "My house",
+                  "xāne-ye man"
+                ],
+                [
+                  "کتابِ سارا",
+                  "Sara’s book",
+                  "ketāb-e Sārā"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "What does the -e in ketāb-e Sārā connect?",
+            "choices": [
+              "Book and its owner",
+              "A verb and its subject",
+              "The two parts of a greeting"
+            ],
+            "answer": 0,
+            "explanation": "Ezāfe connects the head noun to the possessor."
+          },
+          "practice": "Swap the owners of کتابِ سارا and خانهٔ من."
+        },
+        {
+          "id": "path-present-and-past",
+          "name": "Use two stems of a verb",
+          "summary": "Compare present and past stems for an everyday activity.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "The infinitive خواندن has past stem خواند and present stem خوان. A typical affirmative first-person present uses می‌ plus the present stem and -am. The simple past adds -am to the past stem.",
+              "examples": [
+                [
+                  "امروز می‌خوانم.",
+                  "I am reading today.",
+                  "emruz mixānam"
+                ],
+                [
+                  "دیروز خواندم.",
+                  "I read yesterday.",
+                  "diruz xāndam"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which form contains the past stem?",
+            "choices": [
+              "می‌خوانم",
+              "خواندم",
+              "امروز"
+            ],
+            "answer": 1,
+            "explanation": "خواندم has the stem خواند and the ending م."
+          },
+          "practice": "Write the same pair with رفتن and its present stem رو."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "A1",
+      "lessons": [
+        {
+          "id": "path-practice-pack-three-everyday-items",
+          "name": "Recognize everyday items",
+          "summary": "Match common words to objects you could carry or use today.",
+          "sections": [
+            {
+              "title": "Vocabulary in this task",
+              "text": "Say each word while picturing its object. Look for accent marks or script features that let you recognize the word again. When there are alternatives, pick one for speaking practice.",
+              "examples": [
+                [
+                  "کتاب",
+                  "book"
+                ],
+                [
+                  "نان",
+                  "bread"
+                ],
+                [
+                  "آب",
+                  "water"
+                ],
+                [
+                  "غذا",
+                  "food"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which entry names bread?",
+            "choices": [
+              "کتاب",
+              "آب",
+              "غذا",
+              "نان"
+            ],
+            "answer": 3,
+            "explanation": "In this set, نان corresponds to “bread.”"
+          },
+          "practice": "List three items for a study break, then recall each word from the English name. Use the dictionary to check its spelling."
+        },
+        {
+          "id": "path-practice-read-time-and-place-words",
+          "name": "Recognize time and place words",
+          "summary": "Distinguish words for when something happens from a question about its location.",
+          "sections": [
+            {
+              "title": "Vocabulary in this task",
+              "text": "Make a time column and a place column. Some languages use the same word for two days relative to today. In context, use the verb or the surrounding sentence to decide which time is meant.",
+              "examples": [
+                [
+                  "امروز",
+                  "today"
+                ],
+                [
+                  "فردا",
+                  "tomorrow"
+                ],
+                [
+                  "الان, اکنون",
+                  "now"
+                ],
+                [
+                  "کجا",
+                  "where"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which entry asks a question about location?",
+            "choices": [
+              "امروز",
+              "کجا",
+              "فردا",
+              "الان, اکنون"
+            ],
+            "answer": 1,
+            "explanation": "In this set, کجا corresponds to “where.”"
+          },
+          "practice": "Use two time words with a familiar action. Then ask where that action takes place. Copy a question from the course as a model."
+        }
+      ]
+    },
+    {
+      "title": "Elementary",
+      "level": "A2",
+      "lessons": [
+        {
+          "id": "path-shop-and-ask-the-price",
+          "name": "Ask for something in a store",
+          "summary": "Fit a quantity and a price question into a short exchange.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "سلام، یک نان می‌خواهم. این نان چند است؟ اگر تازه است، دو تا می‌گیرم.",
+                  "Hello, I’d like one loaf. How much is this bread? If it is fresh, I’ll take two."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "چند است asks how much in this exchange. تا is a common counting word after a number.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "When will the customer take two?",
+            "choices": [
+              "If the bread is fresh",
+              "If the shop is closed",
+              "When the price is written down"
+            ],
+            "answer": 0,
+            "explanation": "اگر introduces the condition about freshness."
+          },
+          "practice": "Write a short exchange asking for two books and their price."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "A2",
+      "lessons": [
+        {
+          "id": "path-practice-look-up-a-venue",
+          "name": "Find the right place on a notice",
+          "summary": "Tell public buildings apart and choose the right term for a destination.",
+          "sections": [
+            {
+              "title": "Vocabulary in this task",
+              "text": "Compare the meanings before you turn the nouns into destination phrases. If a form changes in a sentence, write that form next to the dictionary form.",
+              "examples": [
+                [
+                  "کتابخانه",
+                  "library"
+                ],
+                [
+                  "مدرسه",
+                  "school"
+                ],
+                [
+                  "بازار",
+                  "market"
+                ],
+                [
+                  "خانه",
+                  "house"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which entry is the right destination for borrowing a book?",
+            "choices": [
+              "مدرسه",
+              "کتابخانه",
+              "بازار",
+              "خانه"
+            ],
+            "answer": 1,
+            "explanation": "In this set, کتابخانه corresponds to “library.”"
+          },
+          "practice": "Make two short notices for the same event in different places. Give a place and time in each. Then give a friend only one notice and ask them to identify the destination."
+        },
+        {
+          "id": "path-practice-read-a-changed-venue",
+          "name": "Find the time and the new venue",
+          "summary": "Read a short notice and locate its time, place, and the reason for a closure.",
+          "sections": [
+            {
+              "title": "Event notice",
+              "text": "",
+              "examples": [
+                [
+                  "برنامهٔ مبادلهٔ کتاب ساعت یازده در کتابخانه برگزار می‌شود. محل ملاقات در فضای باز به‌دلیل باران بسته است.",
+                  "The book exchange will take place at eleven at the library. The outdoor meeting place is closed because of the rain."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Copy the time and the destination from the first sentence. Use the second sentence to identify the place to avoid and the reason it is unavailable.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "ساعت یازده identifies the time. در کتابخانه gives the location and به‌دلیل introduces the reason.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Where and when should a visitor arrive?",
+            "choices": [
+              "Outside at eleven",
+              "At the library in the evening",
+              "At the library at eleven"
+            ],
+            "answer": 2,
+            "explanation": "The first sentence gives eleven at the library. The second sentence rules out the outdoor meeting spot."
+          },
+          "practice": "Write a one-line reminder. Then move the event to the afternoon and change its location. Keep the two versions as separate messages."
+        },
+        {
+          "id": "path-practice-ask-about-a-late-arrival",
+          "name": "Ask a practical follow-up question",
+          "summary": "Pick out a yes/no request in a short message about plans.",
+          "sections": [
+            {
+              "title": "Visitor message",
+              "text": "",
+              "examples": [
+                [
+                  "می‌توانم ساعت یازده بیایم، ولی دوستم دیرتر می‌رسد. می‌توانیم بعد از مبادله کتاب‌هایمان را در بخش پذیرش بگذاریم؟",
+                  "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Find the two arrival times before you read the request. Read the question separately and find the action the writer wants permission to take.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What permission does the writer ask for?",
+            "choices": [
+              "To move the event outside",
+              "To delay the start until the friend arrives",
+              "To leave books at the desk after the exchange"
+            ],
+            "answer": 2,
+            "explanation": "The writer’s friend will arrive later, and the question asks what can happen to their books after the event."
+          },
+          "practice": "Keep the opening sentence. Ask whether your friend can pick up a book at the desk instead. Give one affirmative reply and one polite refusal."
+        },
+        {
+          "id": "path-practice-separate-information-from-a-request",
+          "name": "Separate information from a request",
+          "summary": "Work out which parts of a plan are confirmed and which still need an answer.",
+          "sections": [
+            {
+              "title": "Event notice",
+              "text": "",
+              "examples": [
+                [
+                  "برنامهٔ مبادلهٔ کتاب ساعت یازده در کتابخانه برگزار می‌شود. محل ملاقات در فضای باز به‌دلیل باران بسته است.",
+                  "The book exchange will take place at eleven at the library. The outdoor meeting place is closed because of the rain."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Visitor message",
+              "text": "",
+              "examples": [
+                [
+                  "می‌توانم ساعت یازده بیایم، ولی دوستم دیرتر می‌رسد. می‌توانیم بعد از مبادله کتاب‌هایمان را در بخش پذیرش بگذاریم؟",
+                  "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Label the sentences “schedule,” “reason,” “availability,” and “request.” A request can be understood without treating it as an agreed arrangement.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "ساعت یازده identifies the time. در کتابخانه gives the location and به‌دلیل introduces the reason.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which point still needs a reply?",
+            "choices": [
+              "Whether it is raining",
+              "Where the exchange starts",
+              "Whether the books can be left at the desk"
+            ],
+            "answer": 2,
+            "explanation": "The notice gives the venue and the reason for the change. The visitor’s question about the desk remains open."
+          },
+          "practice": "Send one sentence confirming the venue and a separate question about dropping off the books."
+        }
+      ]
+    },
+    {
+      "title": "Intermediate",
+      "level": "B1",
+      "lessons": [
+        {
+          "id": "path-retell-a-change-of-plan",
+          "name": "Retell why someone took the train",
+          "summary": "Connect an initial plan, a reason, and an outcome.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "قرار بود با اتوبوس بروم، اما اتوبوس دیر رسید. برای همین به ایستگاه قطار رفتم و پیش از شروع جلسه رسیدم.",
+                  "I was supposed to go by bus, but the bus arrived late. So I went to the train station and arrived before the meeting started."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "قرار بود sets up the plan. برای همین introduces its consequence. پیش از sets a time boundary.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What happened at the end?",
+            "choices": [
+              "The speaker arrived before the meeting.",
+              "The meeting was canceled.",
+              "The speaker waited for the bus all day."
+            ],
+            "answer": 0,
+            "explanation": "پیش از شروع جلسه gives the timing."
+          },
+          "practice": "Retell the story using a different reason and a different ending."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "B1",
+      "lessons": [
+        {
+          "id": "path-practice-retell-a-changed-plan",
+          "name": "Retell a change of plans",
+          "summary": "Connect a reason, a new arrangement, and a visitor’s next step.",
+          "sections": [
+            {
+              "title": "Event notice",
+              "text": "",
+              "examples": [
+                [
+                  "برنامهٔ مبادلهٔ کتاب ساعت یازده در کتابخانه برگزار می‌شود. محل ملاقات در فضای باز به‌دلیل باران بسته است.",
+                  "The book exchange will take place at eleven at the library. The outdoor meeting place is closed because of the rain."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Visitor message",
+              "text": "",
+              "examples": [
+                [
+                  "می‌توانم ساعت یازده بیایم، ولی دوستم دیرتر می‌رسد. می‌توانیم بعد از مبادله کتاب‌هایمان را در بخش پذیرش بگذاریم؟",
+                  "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Arrange the facts in order. Start with the outdoor spot becoming unavailable, move to the library arrangement, then add what the visitor needs to find out.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "ساعت یازده identifies the time. در کتابخانه gives the location and به‌دلیل introduces the reason.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which sequence preserves the two sources?",
+            "choices": [
+              "The drop-off is rejected, causing the site to move outside.",
+              "Rain closes the outdoor spot, the exchange is at the library, and a visitor asks about a late drop-off.",
+              "The friend arrives first and decides to close the library."
+            ],
+            "answer": 1,
+            "explanation": "The notice explains the venue and the visitor adds a practical question. Neither announces an answer to that question."
+          },
+          "practice": "Retell the change in three sentences, keeping the reason and the unresolved question. Then add a fourth sentence describing what you would do next."
+        },
+        {
+          "id": "path-practice-answer-with-an-alternative",
+          "name": "Offer an alternative in a reply",
+          "summary": "Write a practical response that acknowledges a difficulty and gives a next step.",
+          "sections": [
+            {
+              "title": "Visitor message",
+              "text": "",
+              "examples": [
+                [
+                  "می‌توانم ساعت یازده بیایم، ولی دوستم دیرتر می‌رسد. می‌توانیم بعد از مبادله کتاب‌هایمان را در بخش پذیرش بگذاریم؟",
+                  "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Separate what you can confirm from what you need to propose. As a writing exercise, assume the desk closes after the exchange and a volunteer can meet the friend at the door.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Given the exercise assumptions, which reply is most helpful?",
+            "choices": [
+              "The desk will be closed, so ask the friend to meet a volunteer at the door.",
+              "Yes, the desk is open all day.",
+              "Thanks for letting us know."
+            ],
+            "answer": 0,
+            "explanation": "This reply answers the request, explains the limit, and offers the available alternative."
+          },
+          "practice": "Write the reply in the course language. Then make a second version in which the visitor is allowed to leave the books but needs to label them."
+        },
+        {
+          "id": "path-practice-recount-results-with-a-limit",
+          "name": "Report what happened and name the limit",
+          "summary": "Use a contrast to distinguish a recorded result from a missing observation.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "برگزارکنندگان ثبت کردند که این بار کتاب‌های بیشتری مبادله شده است. کسانی را که فقط برای تماشا آمده بودند نشمردند.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Underline the result in the first sentence and the exclusion in the second. Write two connected clauses that give both facts.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "فقط limits the purpose of the visit. بعضی از بازدیدکنندگان refers to some of the visitors.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which contrast is supported?",
+            "choices": [
+              "More books were exchanged, but people who only looked were omitted from the count.",
+              "Fewer books were exchanged, but visits increased.",
+              "More people arrived, so more books were counted."
+            ],
+            "answer": 0,
+            "explanation": "The unit of the recorded result is books. This source also names a group missing from the record."
+          },
+          "practice": "Tell a friend what the organizers found. Use “but” or another natural contrast marker to name the excluded group."
+        },
+        {
+          "id": "path-practice-contrast-two-verb-forms",
+          "name": "Compare two verb prompts",
+          "summary": "Choose a form or sentence pattern from the speaker and situation in the prompt.",
+          "sections": [
+            {
+              "title": "Compare the prompt and the answer",
+              "text": "Read each prompt with its label. Say what changed between the first two answers. It may be a person, time, aspect, or the kind of sentence the prompt asks for.",
+              "examples": [
+                [
+                  "می‌خوانم / می خوانم",
+                  "خواندن — I (present)"
+                ],
+                [
+                  "خواندم",
+                  "خواندن — I (past)"
+                ],
+                [
+                  "می‌نویسم / می نویسم",
+                  "نوشتن — I (present)"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which answer matches “خواندن — I (past)”?",
+            "choices": [
+              "خواندم",
+              "می‌خوانم / می خوانم",
+              "می‌نویسم / می نویسم"
+            ],
+            "answer": 0,
+            "explanation": "“خواندن — I (past)” calls for خواندم."
+          },
+          "practice": "Use the verb trainer to repeat both prompts. Then pick a new verb and write two sentences that make the reason for the change clear."
+        }
+      ]
+    },
+    {
+      "title": "Upper intermediate",
+      "level": "B2",
+      "lessons": [
+        {
+          "id": "path-give-a-qualified-recommendation",
+          "name": "Recommend a trial with safeguards",
+          "summary": "Support a proposal and name an implementation risk.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "به نظر من بهتر است ساعات کار را برای یک ماه تغییر دهیم. با این حال، اگر کارکنان کافی نباشند، ممکن است زمان انتظار بیشتر شود.",
+                  "I think we should change the opening hours for a month. However, if there are too few staff, waiting time may increase."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "به نظر من marks opinion. با این حال introduces a limit. ممکن است frames the consequence as possible.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What risk is raised?",
+            "choices": [
+              "More waiting time",
+              "Less floor space",
+              "Fewer open days in the calendar"
+            ],
+            "answer": 0,
+            "explanation": "زمان انتظار is the length of the wait."
+          },
+          "practice": "Suggest one measure that would tell you whether the risk materialized."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "B2",
+      "lessons": [
+        {
+          "id": "path-practice-compare-sign-and-location",
+          "name": "Balance a good location with clearer signs",
+          "summary": "Acknowledge what improved and recommend a proportionate change.",
+          "sections": [
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "یکی از داوطلبان می‌گوید پیدا کردن اتاق جدید آسان‌تر بود، اما بعضی از بازدیدکنندگان نتوانستند تابلو را بخوانند. او پیشنهاد می‌کند دفعهٔ بعد تابلوی واضح‌تری بگذارند.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Separate convenience of the room from readability of the sign. State a recommendation that addresses the observed problem while preserving any benefit.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "فقط limits the purpose of the visit. بعضی از بازدیدکنندگان refers to some of the visitors.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which recommendation addresses both points?",
+            "choices": [
+              "Move the exchange outdoors immediately.",
+              "Keep the sign exactly as it is.",
+              "Keep the easier-to-find room and test a clearer sign."
+            ],
+            "answer": 2,
+            "explanation": "The room and the sign are separate parts of the visitor experience. Changing the sign can address the problem without giving up the room’s advantage."
+          },
+          "practice": "Make your recommendation in three sentences. Acknowledge the current sign’s purpose and explain what you would test."
+        },
+        {
+          "id": "path-practice-argue-for-a-better-count",
+          "name": "Argue for a better count",
+          "summary": "Propose a measurement that answers a different question from the original count.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "برگزارکنندگان ثبت کردند که این بار کتاب‌های بیشتری مبادله شده است. کسانی را که فقط برای تماشا آمده بودند نشمردند.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "یکی از داوطلبان می‌گوید پیدا کردن اتاق جدید آسان‌تر بود، اما بعضی از بازدیدکنندگان نتوانستند تابلو را بخوانند. او پیشنهاد می‌کند دفعهٔ بعد تابلوی واضح‌تری بگذارند.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "List two outcomes that the organizers might care about. The record counts exchanges, while the feedback suggests a reason some visitors may have had trouble navigating.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "فقط limits the purpose of the visit. بعضی از بازدیدکنندگان refers to some of the visitors.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which measurement would add information about who visited?",
+            "choices": [
+              "Count each book twice.",
+              "Count arrivals separately from book exchanges.",
+              "Ask staff to estimate the number of signs."
+            ],
+            "answer": 1,
+            "explanation": "A separate arrival count would cover people who came without exchanging a book."
+          },
+          "practice": "Write a short proposal for separate arrival and exchange counts. Include an objection about effort and a way to keep the task manageable."
+        },
+        {
+          "id": "path-practice-anticipate-a-counterargument",
+          "name": "Anticipate a counterargument",
+          "summary": "Answer an objection without overstating the evidence.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "برگزارکنندگان ثبت کردند که این بار کتاب‌های بیشتری مبادله شده است. کسانی را که فقط برای تماشا آمده بودند نشمردند.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "یکی از داوطلبان می‌گوید پیدا کردن اتاق جدید آسان‌تر بود، اما بعضی از بازدیدکنندگان نتوانستند تابلو را بخوانند. او پیشنهاد می‌کند دفعهٔ بعد تابلوی واضح‌تری بگذارند.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Imagine someone says a clearer sign is unnecessary because the exchange count rose. Test whether that evidence actually addresses readability.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "فقط limits the purpose of the visit. بعضی از بازدیدکنندگان refers to some of the visitors.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which reply deals with the objection?",
+            "choices": [
+              "The count proves fewer people could read the sign.",
+              "The exchange count increased, but it does not measure whether visitors could read the sign.",
+              "The count proves the room must be abandoned."
+            ],
+            "answer": 1,
+            "explanation": "Rising exchanges and difficulty reading the sign can coexist. The count measures a different outcome."
+          },
+          "practice": "Write a polite concession followed by a reason to run a small sign test. Say what result would make you change your mind."
+        },
+        {
+          "id": "path-practice-draft-an-accessible-notice",
+          "name": "Draft a notice readers can act on",
+          "summary": "Revise a public message in response to a report of confusion.",
+          "sections": [
+            {
+              "title": "Event notice",
+              "text": "",
+              "examples": [
+                [
+                  "برنامهٔ مبادلهٔ کتاب ساعت یازده در کتابخانه برگزار می‌شود. محل ملاقات در فضای باز به‌دلیل باران بسته است.",
+                  "The book exchange will take place at eleven at the library. The outdoor meeting place is closed because of the rain."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "یکی از داوطلبان می‌گوید پیدا کردن اتاق جدید آسان‌تر بود، اما بعضی از بازدیدکنندگان نتوانستند تابلو را بخوانند. او پیشنهاد می‌کند دفعهٔ بعد تابلوی واضح‌تری بگذارند.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Identify the details a newcomer must see first. Use the volunteer’s feedback to decide how to display those details, without inventing directions.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "ساعت یازده identifies the time. در کتابخانه gives the location and به‌دلیل introduces the reason.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which information belongs at the start of the revised notice?",
+            "choices": [
+              "A comparison of event totals",
+              "The event, eleven o’clock, and the library",
+              "An explanation of the volunteer’s role"
+            ],
+            "answer": 1,
+            "explanation": "A newcomer first needs to know what is happening and where and when to go."
+          },
+          "practice": "Write a sign with a short heading and two lines. Then read it aloud as an announcement for someone who cannot see the sign."
+        }
+      ]
+    },
+    {
+      "title": "Advanced",
+      "level": "C1",
+      "lessons": [
+        {
+          "id": "path-convey-evidence-with-care",
+          "name": "Report what the numbers support",
+          "summary": "Distinguish a recorded change from its possible cause.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "طبق گزارش، درخواست‌های آنلاین افزایش یافته‌اند. با این همه، هنوز معلوم نیست که تغییر فرم علت این افزایش بوده باشد.",
+                  "According to the report, online requests have increased. Even so, it remains unclear whether changing the form caused the increase."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "طبق گزارش gives attribution. هنوز معلوم نیست keeps the cause open. The construction بوده باشد reflects the uncertainty.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which claim does the passage establish?",
+            "choices": [
+              "More online requests were recorded.",
+              "The form caused the increase.",
+              "All paper requests disappeared."
+            ],
+            "answer": 0,
+            "explanation": "The increase is reported, while its cause is unsettled."
+          },
+          "practice": "Write a short response that proposes a way to test the cause."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "C1",
+      "lessons": [
+        {
+          "id": "path-practice-preserve-attribution",
+          "name": "Keep claims attached to their sources",
+          "summary": "Distinguish information in a record from a person’s observation.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "برگزارکنندگان ثبت کردند که این بار کتاب‌های بیشتری مبادله شده است. کسانی را که فقط برای تماشا آمده بودند نشمردند.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "یکی از داوطلبان می‌گوید پیدا کردن اتاق جدید آسان‌تر بود، اما بعضی از بازدیدکنندگان نتوانستند تابلو را بخوانند. او پیشنهاد می‌کند دفعهٔ بعد تابلوی واضح‌تری بگذارند.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Trace each claim to the organizers or the volunteer. Identify where the language formally introduces reported speech or uses a phrase equivalent to “according to.”",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "فقط limits the purpose of the visit. بعضی از بازدیدکنندگان refers to some of the visitors.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which claim is attributed to the volunteer?",
+            "choices": [
+              "Some visitors could not read the sign.",
+              "More books were exchanged.",
+              "Visitors who only looked were omitted from the count."
+            ],
+            "answer": 0,
+            "explanation": "The second source gives the volunteer’s observations. The organizers provide the count and its limit."
+          },
+          "practice": "Write a two-sentence briefing with a distinct attribution for each source. Then rewrite it as an email without changing who said what."
+        },
+        {
+          "id": "path-practice-detect-an-inference-gap",
+          "name": "Detect a gap between evidence and a claim",
+          "summary": "Identify the evidence required to say whether more people attended.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "برگزارکنندگان ثبت کردند که این بار کتاب‌های بیشتری مبادله شده است. کسانی را که فقط برای تماشا آمده بودند نشمردند.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "یکی از داوطلبان می‌گوید پیدا کردن اتاق جدید آسان‌تر بود، اما بعضی از بازدیدکنندگان نتوانستند تابلو را بخوانند. او پیشنهاد می‌کند دفعهٔ بعد تابلوی واضح‌تری بگذارند.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Separate the unit being counted from the population being discussed. Decide whether both the count and the testimony answer the question of overall attendance.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "فقط limits the purpose of the visit. بعضی از بازدیدکنندگان refers to some of the visitors.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What can the sources establish about overall attendance?",
+            "choices": [
+              "They show that every visitor exchanged a book.",
+              "They prove that fewer people came than before.",
+              "They give no complete attendance count."
+            ],
+            "answer": 2,
+            "explanation": "The count covers exchanged books, and the volunteer reports a problem with the sign. Neither gives total attendance."
+          },
+          "practice": "Draft a brief note that gives a supported result, an uncertain finding, and the evidence you would need to resolve it."
+        },
+        {
+          "id": "path-practice-edit-an-overstated-headline",
+          "name": "Edit an overstated headline",
+          "summary": "Make a headline accurate without burying the main result.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "برگزارکنندگان ثبت کردند که این بار کتاب‌های بیشتری مبادله شده است. کسانی را که فقط برای تماشا آمده بودند نشمردند.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Test the headline “Record visitor turnout at the library” against the report. Look for the comparative phrase and the category it describes.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "فقط limits the purpose of the visit. بعضی از بازدیدکنندگان refers to some of the visitors.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which rewrite keeps the reported comparison?",
+            "choices": [
+              "All library visitors took part",
+              "No attendance changes this time",
+              "More books exchanged at the library event"
+            ],
+            "answer": 2,
+            "explanation": "The original comparison is between numbers of exchanged books. The headline can state that clearly without claiming a turnout record."
+          },
+          "practice": "Write an accurate headline and a one-sentence caption that identifies the count’s limitation. Then make a version suitable for the organizers’ newsletter."
+        },
+        {
+          "id": "path-practice-translate-scope-with-care",
+          "name": "Translate who is included and excluded",
+          "summary": "Preserve a quantifier and a restriction in a careful paraphrase.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "برگزارکنندگان ثبت کردند که این بار کتاب‌های بیشتری مبادله شده است. کسانی را که فقط برای تماشا آمده بودند نشمردند.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "یکی از داوطلبان می‌گوید پیدا کردن اتاق جدید آسان‌تر بود، اما بعضی از بازدیدکنندگان نتوانستند تابلو را بخوانند. او پیشنهاد می‌کند دفعهٔ بعد تابلوی واضح‌تری بگذارند.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Find the parts corresponding to “some visitors” and “only came to look.” Compare their effects before and after you change phrasing.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "فقط limits the purpose of the visit. بعضی از بازدیدکنندگان refers to some of the visitors.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which change would materially alter the first account?",
+            "choices": [
+              "Using a close synonym for “recorded.”",
+              "Naming the organizers in the first sentence.",
+              "Replacing “people who only came to look” with “everyone who looked.”"
+            ],
+            "answer": 2,
+            "explanation": "People may both look and exchange books. The word “only” limits the excluded group to people who came just to look."
+          },
+          "practice": "Write two paraphrases, one in the course language and one in English. Mark which words preserve the quantifier and the excluded group in each."
+        }
+      ]
+    },
+    {
+      "title": "Proficiency",
+      "level": "C2",
+      "lessons": [
+        {
+          "id": "path-compare-written-and-spoken-register",
+          "name": "Rewrite a notice for a second audience",
+          "summary": "Preserve an instruction and an exception across registers.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "متقاضیان می‌توانند درخواست خود را تا پایان پنج‌شنبه ثبت کنند. افرادی که به اینترنت دسترسی ندارند، می‌توانند حضوری مراجعه کنند.",
+                  "Applicants can submit their request through the end of Thursday. People without internet access can come in person."
+                ],
+                [
+                  "تا آخر پنج‌شنبه وقت دارید درخواست‌تان را بفرستید. اگر اینترنت ندارید، می‌توانید حضوری بیایید.",
+                  "You have until the end of Thursday to send your request. If you don’t have internet, you can come in person."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Both versions keep the deadline and the alternative. Their wording shifts from institutional actors and nominal phrases to direct address.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which detail survives the change of register?",
+            "choices": [
+              "A Thursday deadline and an in-person option",
+              "An online-only rule",
+              "A requirement to arrive Friday"
+            ],
+            "answer": 0,
+            "explanation": "The two versions preserve both practical details."
+          },
+          "practice": "Rewrite the notice for a phone recording and for a printed form."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "C2",
+      "lessons": [
+        {
+          "id": "path-practice-synthesize-a-decision-note",
+          "name": "Synthesize evidence for a decision",
+          "summary": "Write a recommendation with sources, limits, and a follow-up measure.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "برگزارکنندگان ثبت کردند که این بار کتاب‌های بیشتری مبادله شده است. کسانی را که فقط برای تماشا آمده بودند نشمردند.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "یکی از داوطلبان می‌گوید پیدا کردن اتاق جدید آسان‌تر بود، اما بعضی از بازدیدکنندگان نتوانستند تابلو را بخوانند. او پیشنهاد می‌کند دفعهٔ بعد تابلوی واضح‌تری بگذارند.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Start with what the count establishes, add the volunteer’s observations separately, then recommend a test. Make clear which decision can be taken before the next event and what would need later evidence.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "فقط limits the purpose of the visit. بعضی از بازدیدکنندگان refers to some of the visitors.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which brief supports a decision while respecting both sources?",
+            "choices": [
+              "Attendance rose because the new room was universally easier to find.",
+              "More books were exchanged. Test clearer signs and count arrivals separately next time.",
+              "The exchange failed because nobody could read the sign."
+            ],
+            "answer": 1,
+            "explanation": "A limited test can respond to the feedback. Counting arrivals separately would answer the attendance question."
+          },
+          "practice": "Write a decision note of 100–150 words for organizers. Include two pieces of evidence, one unresolved question, and one test with a success criterion."
+        },
+        {
+          "id": "path-practice-write-for-two-audiences",
+          "name": "Write for two audiences from the same record",
+          "summary": "Adapt register and detail while keeping the findings consistent.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "برگزارکنندگان ثبت کردند که این بار کتاب‌های بیشتری مبادله شده است. کسانی را که فقط برای تماشا آمده بودند نشمردند.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "یکی از داوطلبان می‌گوید پیدا کردن اتاق جدید آسان‌تر بود، اما بعضی از بازدیدکنندگان نتوانستند تابلو را بخوانند. او پیشنهاد می‌کند دفعهٔ بعد تابلوی واضح‌تری بگذارند.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Write separately for the event committee and for future visitors. The committee needs the evidence and its limits. Visitors need an action they can take or an expectation they can rely on.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "فقط limits the purpose of the visit. بعضی از بازدیدکنندگان refers to some of the visitors.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which point can appear accurately in both versions?",
+            "choices": [
+              "The team received a suggestion for a clearer sign.",
+              "The new sign has already been installed.",
+              "The report proves every visitor found the room."
+            ],
+            "answer": 0,
+            "explanation": "A clearer sign is proposed. Neither passage says it has been installed or confirms every visitor’s experience."
+          },
+          "practice": "Draft a formal committee note and a public message. Compare them line by line to check that every statement about what has happened remains consistent."
+        },
+        {
+          "id": "path-practice-revise-a-misleading-summary",
+          "name": "Revise a misleading summary",
+          "summary": "Edit a short summary that overstates both the numbers and the feedback.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "برگزارکنندگان ثبت کردند که این بار کتاب‌های بیشتری مبادله شده است. کسانی را که فقط برای تماشا آمده بودند نشمردند.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "یکی از داوطلبان می‌گوید پیدا کردن اتاق جدید آسان‌تر بود، اما بعضی از بازدیدکنندگان نتوانستند تابلو را بخوانند. او پیشنهاد می‌کند دفعهٔ بعد تابلوی واضح‌تری بگذارند.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Review this draft: “More people came, and everyone found the room easily.” Identify the two changes of scope, then determine which details can be retained in a translation.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "فقط limits the purpose of the visit. بعضی از بازدیدکنندگان refers to some of the visitors.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What are the two overstatements?",
+            "choices": [
+              "The draft converts books into people and a volunteer’s observation into a claim about everyone.",
+              "It gives too much detail about the weather and the start time.",
+              "It repeats the exact units and attribution of both sources."
+            ],
+            "answer": 0,
+            "explanation": "Neither passage supplies those broad visitor claims. The counts and the feedback should remain distinct."
+          },
+          "practice": "Rewrite the two claims as an accurate brief. Add a translator’s note explaining exactly which words in your draft make the scope clear."
+        },
+        {
+          "id": "path-practice-mediate-a-review-meeting",
+          "name": "Mediate a review meeting",
+          "summary": "Design questions that let different participants test the same proposal.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "برگزارکنندگان ثبت کردند که این بار کتاب‌های بیشتری مبادله شده است. کسانی را که فقط برای تماشا آمده بودند نشمردند.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "یکی از داوطلبان می‌گوید پیدا کردن اتاق جدید آسان‌تر بود، اما بعضی از بازدیدکنندگان نتوانستند تابلو را بخوانند. او پیشنهاد می‌کند دفعهٔ بعد تابلوی واضح‌تری بگذارند.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Give the organizers and the volunteer each one question tied to what they observed. Then add an open question for visitors whose experiences may be missing from both accounts.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "فقط limits the purpose of the visit. بعضی از بازدیدکنندگان refers to some of the visitors.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which question would fill an important gap?",
+            "choices": [
+              "What made it difficult to find or use the room, even if you did not exchange a book?",
+              "Why did everyone prefer the room?",
+              "How many signs did all visitors read correctly?"
+            ],
+            "answer": 0,
+            "explanation": "The open question can capture barriers without assuming respondents liked the room or successfully read the sign."
+          },
+          "practice": "Write a meeting agenda with three questions, a neutral opening summary, and one condition for recommending a permanent change."
+        }
+      ]
+    }
+  ],
+  "study": [
+    {
+      "id": "guide-remember-persian-verbs-in-pairs",
+      "title": "Learn Persian present and past stems together",
+      "summary": "Make small verb cards around one familiar sentence frame.",
+      "minutes": 5,
+      "lesson": "path-present-and-past",
+      "sections": [
+        [
+          "Write a stem pair from memory",
+          "Start with نوشتن. Put نوشتم on one side of a line and می‌نویسم on the other. Underline نوشت and نویس in the two forms. Read the forms as whole words first, then test yourself on the stems."
+        ],
+        [
+          "Give the forms different anchors",
+          "Write دیروز before the past sentence and امروز before the present sentence. Add a concrete thing that was written. Ask a partner to read the English sentence while you say the right Persian form."
+        ],
+        [
+          "Repeat on the trainer",
+          "Filter to one verb and alternate between past and present prompts. Then switch verbs. Take a fresh sentence from a lesson and replace the speaker’s activity with the new verb."
+        ]
+      ]
+    },
+    {
+      "id": "guide-persian-guide-to-giving-a-useful-reply",
+      "title": "Write a useful reply in Persian (Iran)",
+      "summary": "Practice answering a request while preserving its timing and practical details.",
+      "minutes": 5,
+      "lesson": "path-practice-ask-about-a-late-arrival",
+      "sections": [
+        [
+          "Read the visitor’s message",
+          "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?",
+          "می‌توانم ساعت یازده بیایم، ولی دوستم دیرتر می‌رسد. می‌توانیم بعد از مبادله کتاب‌هایمان را در بخش پذیرش بگذاریم؟"
+        ],
+        [
+          "Split the message into two jobs",
+          "Circle what the visitor has already told you about the two arrivals. Underline the question about leaving books. Read it as a request for permission. Plan a reply that directly answers it."
+        ],
+        [
+          "Change how you address the reader",
+          "Write an affirmative response to a friend and a polite refusal from the front desk. Give a brief reason and an alternative in the refusal. Keep the timing consistent in both answers."
+        ],
+        [
+          "Check with a new reader",
+          "Remove the original message and give someone just your reply. Ask them what action they should take. If their answer is uncertain, revise the instruction or the time reference."
+        ]
+      ]
+    },
+    {
+      "id": "guide-persian-guide-to-verb-retrieval",
+      "title": "Retrieve verb forms in Persian (Iran)",
+      "summary": "Learn a contrast from the trainer, then use both forms in short sentences.",
+      "minutes": 5,
+      "lesson": "path-practice-contrast-two-verb-forms",
+      "sections": [
+        [
+          "Start with a single verb",
+          "Filter the trainer to “خواندن.” Begin with “I (present),” then switch to “I (past).” Read the full prompt each time. Say who or what the form represents before answering."
+        ],
+        [
+          "Put the forms side by side",
+          "Use “می‌خوانم” for “خواندن” in the first prompt and “خواندم” for “خواندن” in the second. Underline the part that changes. If the main verb stays the same, identify the subject, marker, or auxiliary that supplies the difference."
+        ],
+        [
+          "Try the contrast in context",
+          "Write two short sentences that make the contrast useful. Ask someone to read one English gloss and try to say or write the course-language version from memory. Check it against the trainer before switching verbs."
+        ]
+      ]
+    },
+    {
+      "id": "guide-persian-guide-to-summarizing-evidence",
+      "title": "Summarize two sources in Persian (Iran)",
+      "summary": "Write a short summary that keeps a count, an observation, and an open question distinct.",
+      "minutes": 5,
+      "lesson": "path-practice-synthesize-a-decision-note",
+      "sections": [
+        [
+          "What the organizers recorded",
+          "The organizers recorded more books exchanged this time. They did not count the people who came just to look.",
+          "برگزارکنندگان ثبت کردند که این بار کتاب‌های بیشتری مبادله شده است. کسانی را که فقط برای تماشا آمده بودند نشمردند."
+        ],
+        [
+          "What the volunteer observed",
+          "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time.",
+          "یکی از داوطلبان می‌گوید پیدا کردن اتاق جدید آسان‌تر بود، اما بعضی از بازدیدکنندگان نتوانستند تابلو را بخوانند. او پیشنهاد می‌کند دفعهٔ بعد تابلوی واضح‌تری بگذارند."
+        ],
+        [
+          "Name the thing being counted",
+          "Write the unit of the first account and identify the group that was omitted. In a second column record the volunteer’s observations and suggestion. Mark which details can be attributed to one source only."
+        ],
+        [
+          "Write for someone deciding what to do",
+          "Draft two sentences that report the findings and one that recommends a reversible test. Keep the suggestion for a clearer sign distinct from what has already happened. Give one question for people who were left out of the records."
+        ]
+      ]
+    }
+  ],
+  "trainer": {
+    "language": "fa",
+    "subjectLabels": {
+      "1": ""
+    },
+    "formLabels": {
+      "present": "I (present)",
+      "past": "I (past)"
+    },
+    "characters": [
+      "‌",
+      " ",
+      "آ",
+      "ا",
+      "ب",
+      "ت",
+      "خ",
+      "د",
+      "ر",
+      "س",
+      "ش",
+      "ف",
+      "گ",
+      "م",
+      "ن",
+      "و",
+      "ی"
+    ],
+    "verbs": [
+      {
+        "infinitive": "خواندن",
+        "conjugations": {
+          "present": {
+            "1": [
+              "می‌خوانم",
+              "می خوانم"
+            ]
+          },
+          "past": {
+            "1": "خواندم"
+          }
+        }
+      },
+      {
+        "infinitive": "نوشتن",
+        "conjugations": {
+          "present": {
+            "1": [
+              "می‌نویسم",
+              "می نویسم"
+            ]
+          },
+          "past": {
+            "1": "نوشتم"
+          }
+        }
+      },
+      {
+        "infinitive": "رفتن",
+        "conjugations": {
+          "present": {
+            "1": [
+              "می‌روم",
+              "می روم"
+            ]
+          },
+          "past": {
+            "1": "رفتم"
+          }
+        }
+      },
+      {
+        "infinitive": "آمدن",
+        "conjugations": {
+          "present": {
+            "1": [
+              "می‌آیم",
+              "می آیم"
+            ]
+          },
+          "past": {
+            "1": "آمدم"
+          }
+        }
+      },
+      {
+        "infinitive": "خوردن",
+        "conjugations": {
+          "present": {
+            "1": [
+              "می‌خورم",
+              "می خورم"
+            ]
+          },
+          "past": {
+            "1": "خوردم"
+          }
+        }
+      },
+      {
+        "infinitive": "دیدن",
+        "conjugations": {
+          "present": {
+            "1": [
+              "می‌بینم",
+              "می بینم"
+            ]
+          },
+          "past": {
+            "1": "دیدم"
+          }
+        }
+      },
+      {
+        "infinitive": "شنیدن",
+        "conjugations": {
+          "present": {
+            "1": [
+              "می‌شنوم",
+              "می شنوم"
+            ]
+          },
+          "past": {
+            "1": "شنیدم"
+          }
+        }
+      },
+      {
+        "infinitive": "گفتن",
+        "conjugations": {
+          "present": {
+            "1": [
+              "می‌گویم",
+              "می گویم"
+            ]
+          },
+          "past": {
+            "1": "گفتم"
+          }
+        }
+      }
+    ],
+    "onScreenKeyboard": true,
+    "description": "Write the first-person singular form of the Iranian Persian verb. The present prefix می can be followed by a half-space or a space."
+  }
+}

@@ -1,0 +1,1526 @@
+{
+  "units": [
+    {
+      "title": "Foundations",
+      "level": "A1",
+      "lessons": [
+        {
+          "id": "path-introductions",
+          "name": "Greet someone and give your name",
+          "summary": "Read three lines of a familiar conversation.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Dia duit traditionally greets one person. Dia is Muire duit is a traditional reply. Is mise introduces a name or identifies the speaker.",
+              "examples": [
+                [
+                  "Dia duit!",
+                  "Hello!"
+                ],
+                [
+                  "Dia is Muire duit!",
+                  "Hello in reply!"
+                ],
+                [
+                  "Is mise Aoife.",
+                  "I’m Aoife."
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which line identifies the speaker as Aoife?",
+            "choices": [
+              "Dia duit!",
+              "Is mise Aoife.",
+              "Dia is Muire duit!"
+            ],
+            "answer": 1,
+            "explanation": "Is mise Aoife is the identification."
+          },
+          "practice": "Exchange greetings and substitute your own name."
+        },
+        {
+          "id": "path-answer-with-ta-and-nil",
+          "name": "Answer with tá and níl",
+          "summary": "Use the verb to answer a yes/no question.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "An bhfuil introduces a present question with “be,” as in An bhfuil tú anseo? Tá repeats the affirmative verb, while níl gives a negative answer. Other questions use answers appropriate to their own verb.",
+              "examples": [
+                [
+                  "An bhfuil tú anseo?",
+                  "Are you here?"
+                ],
+                [
+                  "Tá, tá mé anseo.",
+                  "Yes, I’m here."
+                ],
+                [
+                  "Níl, tá mé sa bhaile.",
+                  "No, I’m at home."
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which is the short negative reply to An bhfuil tú anseo?",
+            "choices": [
+              "Níl.",
+              "Tá.",
+              "Is mise."
+            ],
+            "answer": 0,
+            "explanation": "Níl is the negative present form of bí."
+          },
+          "practice": "Ask if someone is at home and give both possible replies."
+        },
+        {
+          "id": "path-notice-initial-mutations",
+          "name": "Notice lenition and eclipsis",
+          "summary": "Read changes at the beginning of a word as part of a phrase.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "A following h can show lenition, as in mo theach. An added first letter may show eclipsis, as in ár dteach. Learn these possessive frames together with the noun.",
+              "examples": [
+                [
+                  "teach",
+                  "a house"
+                ],
+                [
+                  "mo theach",
+                  "my house"
+                ],
+                [
+                  "ár dteach",
+                  "our house"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which phrase uses eclipsis?",
+            "choices": [
+              "teach",
+              "mo theach",
+              "ár dteach"
+            ],
+            "answer": 2,
+            "explanation": "The d before teach marks eclipsis."
+          },
+          "practice": "Repeat the pair with bord: mo bhord, ár mbord."
+        },
+        {
+          "id": "path-first-person-past",
+          "name": "Say what you did yesterday",
+          "summary": "Read completed actions and notice the past-tense prefix.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "D’ can appear before an initial vowel in an affirmative past verb, as in d’ól mé. A consonant may lenite, as in cheannaigh mé. Some frequently used verbs have an irregular past form.",
+              "examples": [
+                [
+                  "D’ól mé tae ar maidin.",
+                  "I drank tea in the morning."
+                ],
+                [
+                  "Cheannaigh mé arán inné.",
+                  "I bought bread yesterday."
+                ],
+                [
+                  "Chuaigh mé abhaile.",
+                  "I went home."
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which line means “I went home”?",
+            "choices": [
+              "Cheannaigh mé arán inné.",
+              "Chuaigh mé abhaile.",
+              "D’ól mé tae ar maidin."
+            ],
+            "answer": 1,
+            "explanation": "Chuaigh is a past form of téigh, to go."
+          },
+          "practice": "Tell what you drank and what you bought yesterday."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "A1",
+      "lessons": [
+        {
+          "id": "path-practice-pack-three-everyday-items",
+          "name": "Recognize everyday items",
+          "summary": "Match common words to objects you could carry or use today.",
+          "sections": [
+            {
+              "title": "Vocabulary in this task",
+              "text": "Say each word while picturing its object. Look for accent marks or script features that let you recognize the word again. When there are alternatives, pick one for speaking practice.",
+              "examples": [
+                [
+                  "leabhar",
+                  "book"
+                ],
+                [
+                  "arán",
+                  "bread"
+                ],
+                [
+                  "uisce",
+                  "water"
+                ],
+                [
+                  "bia",
+                  "food"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which entry names bread?",
+            "choices": [
+              "leabhar",
+              "arán",
+              "uisce",
+              "bia"
+            ],
+            "answer": 1,
+            "explanation": "In this set, arán corresponds to “bread.”"
+          },
+          "practice": "List three items for a study break, then recall each word from the English name. Use the dictionary to check its spelling."
+        }
+      ]
+    },
+    {
+      "title": "Elementary",
+      "level": "A2",
+      "lessons": [
+        {
+          "id": "path-find-a-class-time",
+          "name": "Find an Irish class time",
+          "summary": "Read the day, location, and an exception.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Bíonn an rang ar siúl ar an Máirt sa leabharlann. An tseachtain seo amháin, beidh an rang ar siúl ar an gCéadaoin.",
+                  "The class takes place on Tuesdays in the library. This week only, the class will take place on Wednesday."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Bíonn describes the usual schedule. Beidh marks the future exception. Amháin limits the change to this week.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "When is class this week?",
+            "choices": [
+              "Tuesday",
+              "Wednesday",
+              "Thursday"
+            ],
+            "answer": 1,
+            "explanation": "Ar an gCéadaoin means on Wednesday."
+          },
+          "practice": "Send a short reminder with the usual and the exceptional day."
+        },
+        {
+          "id": "path-ask-for-tea-and-bread",
+          "name": "Ask for tea and bread",
+          "summary": "Use a polite ordering pattern with a drink and food.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Ba mhaith liom cupán tae agus píosa aráin, le do thoil. An bhfuil bainne agat?",
+                  "I’d like a cup of tea and a piece of bread, please. Do you have milk?"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Ba mhaith liom is a polite request. Notice tae after cupán and aráin after píosa.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What does the customer ask about after ordering?",
+            "choices": [
+              "Milk",
+              "A table",
+              "Opening hours"
+            ],
+            "answer": 0,
+            "explanation": "Bainne is milk."
+          },
+          "practice": "Make a new order with a different drink and ask for water."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "A2",
+      "lessons": [
+        {
+          "id": "path-practice-look-up-a-venue",
+          "name": "Find the right place on a notice",
+          "summary": "Tell public buildings apart and choose the right term for a destination.",
+          "sections": [
+            {
+              "title": "Vocabulary in this task",
+              "text": "Compare the meanings before you turn the nouns into destination phrases. If a form changes in a sentence, write that form next to the dictionary form.",
+              "examples": [
+                [
+                  "leabharlann",
+                  "library"
+                ],
+                [
+                  "scoil",
+                  "school"
+                ],
+                [
+                  "margadh",
+                  "market"
+                ],
+                [
+                  "teach",
+                  "house"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which entry is the right destination for borrowing a book?",
+            "choices": [
+              "scoil",
+              "margadh",
+              "teach",
+              "leabharlann"
+            ],
+            "answer": 3,
+            "explanation": "In this set, leabharlann corresponds to “library.”"
+          },
+          "practice": "Make two short notices for the same event in different places. Give a place and time in each. Then give a friend only one notice and ask them to identify the destination."
+        },
+        {
+          "id": "path-practice-read-a-changed-venue",
+          "name": "Find the time and the new venue",
+          "summary": "Read a short notice and locate its time, place, and the reason for a closure.",
+          "sections": [
+            {
+              "title": "Event notice",
+              "text": "",
+              "examples": [
+                [
+                  "Beidh an malartú leabhar ar siúl ar a haon déag sa leabharlann. Tá an áit chruinnithe lasmuigh dúnta mar gheall ar an mbáisteach.",
+                  "The book exchange will take place at eleven at the library. The outdoor meeting place is closed because of the rain."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Copy the time and the destination from the first sentence. Use the second sentence to identify the place to avoid and the reason it is unavailable.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Ar a haon déag gives the time. Sa leabharlann gives the location and mar gheall ar gives the reason.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Where and when should a visitor arrive?",
+            "choices": [
+              "Outside at eleven",
+              "At the library at eleven",
+              "At the library in the evening"
+            ],
+            "answer": 1,
+            "explanation": "The first sentence gives eleven at the library. The second sentence rules out the outdoor meeting spot."
+          },
+          "practice": "Write a one-line reminder. Then move the event to the afternoon and change its location. Keep the two versions as separate messages."
+        },
+        {
+          "id": "path-practice-ask-about-a-late-arrival",
+          "name": "Ask a practical follow-up question",
+          "summary": "Pick out a yes/no request in a short message about plans.",
+          "sections": [
+            {
+              "title": "Visitor message",
+              "text": "",
+              "examples": [
+                [
+                  "Is féidir liom teacht ar a haon déag, ach tiocfaidh mo chara níos déanaí. An féidir linn ár leabhair a fhágáil ag an deasc tar éis an mhalartaithe?",
+                  "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Find the two arrival times before you read the request. Read the question separately and find the action the writer wants permission to take.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What permission does the writer ask for?",
+            "choices": [
+              "To move the event outside",
+              "To leave books at the desk after the exchange",
+              "To delay the start until the friend arrives"
+            ],
+            "answer": 1,
+            "explanation": "The writer’s friend will arrive later, and the question asks what can happen to their books after the event."
+          },
+          "practice": "Keep the opening sentence. Ask whether your friend can pick up a book at the desk instead. Give one affirmative reply and one polite refusal."
+        }
+      ]
+    },
+    {
+      "title": "Intermediate",
+      "level": "B1",
+      "lessons": [
+        {
+          "id": "path-retell-a-recorded-story",
+          "name": "Retell how a story was recorded",
+          "summary": "Link a planned interview to an unexpected conversation.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Chuaigh muid chuig teach Mháire chun agallamh a dhéanamh léi. Sular thosaigh muid, thaispeáin sí seanlitir dúinn agus d’inis sí scéal faoin duine a scríobh í.",
+                  "We went to Máire’s house to interview her. Before we started, she showed us an old letter and told a story about the person who wrote it."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Chun gives the aim of the trip. Sular tells when the unexpected story began in relation to the interview.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What happened before the interview?",
+            "choices": [
+              "Máire showed the visitors an old letter.",
+              "The visitors lost their recording.",
+              "Máire left the house."
+            ],
+            "answer": 0,
+            "explanation": "Thaispeáin sí seanlitir dúinn describes the event."
+          },
+          "practice": "Retell the scene using another object and a new question for Máire."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "B1",
+      "lessons": [
+        {
+          "id": "path-practice-retell-a-changed-plan",
+          "name": "Retell a change of plans",
+          "summary": "Connect a reason, a new arrangement, and a visitor’s next step.",
+          "sections": [
+            {
+              "title": "Event notice",
+              "text": "",
+              "examples": [
+                [
+                  "Beidh an malartú leabhar ar siúl ar a haon déag sa leabharlann. Tá an áit chruinnithe lasmuigh dúnta mar gheall ar an mbáisteach.",
+                  "The book exchange will take place at eleven at the library. The outdoor meeting place is closed because of the rain."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Visitor message",
+              "text": "",
+              "examples": [
+                [
+                  "Is féidir liom teacht ar a haon déag, ach tiocfaidh mo chara níos déanaí. An féidir linn ár leabhair a fhágáil ag an deasc tar éis an mhalartaithe?",
+                  "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Arrange the facts in order. Start with the outdoor spot becoming unavailable, move to the library arrangement, then add what the visitor needs to find out.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Ar a haon déag gives the time. Sa leabharlann gives the location and mar gheall ar gives the reason.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which sequence preserves the two sources?",
+            "choices": [
+              "The drop-off is rejected, causing the site to move outside.",
+              "Rain closes the outdoor spot, the exchange is at the library, and a visitor asks about a late drop-off.",
+              "The friend arrives first and decides to close the library."
+            ],
+            "answer": 1,
+            "explanation": "The notice explains the venue and the visitor adds a practical question. Neither announces an answer to that question."
+          },
+          "practice": "Retell the change in three sentences, keeping the reason and the unresolved question. Then add a fourth sentence describing what you would do next."
+        },
+        {
+          "id": "path-practice-answer-with-an-alternative",
+          "name": "Offer an alternative in a reply",
+          "summary": "Write a practical response that acknowledges a difficulty and gives a next step.",
+          "sections": [
+            {
+              "title": "Visitor message",
+              "text": "",
+              "examples": [
+                [
+                  "Is féidir liom teacht ar a haon déag, ach tiocfaidh mo chara níos déanaí. An féidir linn ár leabhair a fhágáil ag an deasc tar éis an mhalartaithe?",
+                  "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Separate what you can confirm from what you need to propose. As a writing exercise, assume the desk closes after the exchange and a volunteer can meet the friend at the door.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Given the exercise assumptions, which reply is most helpful?",
+            "choices": [
+              "The desk will be closed, so ask the friend to meet a volunteer at the door.",
+              "Yes, the desk is open all day.",
+              "Thanks for letting us know."
+            ],
+            "answer": 0,
+            "explanation": "This reply answers the request, explains the limit, and offers the available alternative."
+          },
+          "practice": "Write the reply in the course language. Then make a second version in which the visitor is allowed to leave the books but needs to label them."
+        },
+        {
+          "id": "path-practice-recount-results-with-a-limit",
+          "name": "Report what happened and name the limit",
+          "summary": "Use a contrast to distinguish a recorded result from a missing observation.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Thaifead na heagraithe gur malartaíodh níos mó leabhar an uair seo. Níor chomhaireamh siad na daoine nár tháinig ach le féachaint.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Underline the result in the first sentence and the exclusion in the second. Write two connected clauses that give both facts.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Nár tháinig ach le féachaint means they came only to look. Compare the negative frame with the affirmative report that precedes it.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which contrast is supported?",
+            "choices": [
+              "Fewer books were exchanged, but visits increased.",
+              "More people arrived, so more books were counted.",
+              "More books were exchanged, but people who only looked were omitted from the count."
+            ],
+            "answer": 2,
+            "explanation": "The unit of the recorded result is books. This source also names a group missing from the record."
+          },
+          "practice": "Tell a friend what the organizers found. Use “but” or another natural contrast marker to name the excluded group."
+        },
+        {
+          "id": "path-practice-contrast-two-verb-forms",
+          "name": "Compare two verb prompts",
+          "summary": "Choose a form or sentence pattern from the speaker and situation in the prompt.",
+          "sections": [
+            {
+              "title": "Compare the prompt and the answer",
+              "text": "Read each prompt with its label. Say what changed between the first two answers. It may be a person, time, aspect, or the kind of sentence the prompt asks for.",
+              "examples": [
+                [
+                  "ólaim",
+                  "ól (drink) — I (habitual present)"
+                ],
+                [
+                  "d’ól mé",
+                  "ól (drink) — I (completed past)"
+                ],
+                [
+                  "ithim",
+                  "ith (eat) — I (habitual present)"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which answer matches “ól (drink) — I (completed past)”?",
+            "choices": [
+              "ólaim",
+              "ithim",
+              "d’ól mé"
+            ],
+            "answer": 2,
+            "explanation": "“ól (drink) — I (completed past)” calls for d’ól mé."
+          },
+          "practice": "Use the verb trainer to repeat both prompts. Then pick a new verb and write two sentences that make the reason for the change clear."
+        }
+      ]
+    },
+    {
+      "title": "Upper intermediate",
+      "level": "B2",
+      "lessons": [
+        {
+          "id": "path-explain-a-subtitle-choice",
+          "name": "Explain a subtitle choice",
+          "summary": "Balance the needs of learners with the original phrasing of a speaker.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Bheadh fotheidil úsáideach do dhaoine atá ag foghlaim na Gaeilge. Mar sin féin, ba mhaith linn focail áitiúla an chainteora a choinneáil. D’fhéadfaimis gluais ghearr a chur leis an bhfíseán.",
+                  "Subtitles would be useful for people learning Irish. Even so, we want to keep the speaker’s local words. We could add a short glossary to the video."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Bheadh and d’fhéadfaimis present options under consideration. Mar sin féin brings in a reason to preserve the original wording.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which addition is proposed?",
+            "choices": [
+              "A short glossary",
+              "A different speaker",
+              "A shorter title only"
+            ],
+            "answer": 0,
+            "explanation": "Gluais ghearr means a short glossary."
+          },
+          "practice": "Explain which two words you would gloss from a short recording and why."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "B2",
+      "lessons": [
+        {
+          "id": "path-practice-compare-sign-and-location",
+          "name": "Balance a good location with clearer signs",
+          "summary": "Acknowledge what improved and recommend a proportionate change.",
+          "sections": [
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Deir oibrí deonach go raibh sé níos éasca an seomra nua a aimsiú, ach nach raibh cuairteoirí áirithe in ann an comhartha a léamh. Molann sí comhartha níos soiléire an chéad uair eile.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Separate convenience of the room from readability of the sign. State a recommendation that addresses the observed problem while preserving any benefit.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Nár tháinig ach le féachaint means they came only to look. Compare the negative frame with the affirmative report that precedes it.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which recommendation addresses both points?",
+            "choices": [
+              "Move the exchange outdoors immediately.",
+              "Keep the sign exactly as it is.",
+              "Keep the easier-to-find room and test a clearer sign."
+            ],
+            "answer": 2,
+            "explanation": "The room and the sign are separate parts of the visitor experience. Changing the sign can address the problem without giving up the room’s advantage."
+          },
+          "practice": "Make your recommendation in three sentences. Acknowledge the current sign’s purpose and explain what you would test."
+        },
+        {
+          "id": "path-practice-argue-for-a-better-count",
+          "name": "Argue for a better count",
+          "summary": "Propose a measurement that answers a different question from the original count.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Thaifead na heagraithe gur malartaíodh níos mó leabhar an uair seo. Níor chomhaireamh siad na daoine nár tháinig ach le féachaint.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Deir oibrí deonach go raibh sé níos éasca an seomra nua a aimsiú, ach nach raibh cuairteoirí áirithe in ann an comhartha a léamh. Molann sí comhartha níos soiléire an chéad uair eile.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "List two outcomes that the organizers might care about. The record counts exchanges, while the feedback suggests a reason some visitors may have had trouble navigating.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Nár tháinig ach le féachaint means they came only to look. Compare the negative frame with the affirmative report that precedes it.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which measurement would add information about who visited?",
+            "choices": [
+              "Count each book twice.",
+              "Count arrivals separately from book exchanges.",
+              "Ask staff to estimate the number of signs."
+            ],
+            "answer": 1,
+            "explanation": "A separate arrival count would cover people who came without exchanging a book."
+          },
+          "practice": "Write a short proposal for separate arrival and exchange counts. Include an objection about effort and a way to keep the task manageable."
+        },
+        {
+          "id": "path-practice-anticipate-a-counterargument",
+          "name": "Anticipate a counterargument",
+          "summary": "Answer an objection without overstating the evidence.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Thaifead na heagraithe gur malartaíodh níos mó leabhar an uair seo. Níor chomhaireamh siad na daoine nár tháinig ach le féachaint.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Deir oibrí deonach go raibh sé níos éasca an seomra nua a aimsiú, ach nach raibh cuairteoirí áirithe in ann an comhartha a léamh. Molann sí comhartha níos soiléire an chéad uair eile.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Imagine someone says a clearer sign is unnecessary because the exchange count rose. Test whether that evidence actually addresses readability.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Nár tháinig ach le féachaint means they came only to look. Compare the negative frame with the affirmative report that precedes it.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which reply deals with the objection?",
+            "choices": [
+              "The exchange count increased, but it does not measure whether visitors could read the sign.",
+              "The count proves fewer people could read the sign.",
+              "The count proves the room must be abandoned."
+            ],
+            "answer": 0,
+            "explanation": "Rising exchanges and difficulty reading the sign can coexist. The count measures a different outcome."
+          },
+          "practice": "Write a polite concession followed by a reason to run a small sign test. Say what result would make you change your mind."
+        },
+        {
+          "id": "path-practice-draft-an-accessible-notice",
+          "name": "Draft a notice readers can act on",
+          "summary": "Revise a public message in response to a report of confusion.",
+          "sections": [
+            {
+              "title": "Event notice",
+              "text": "",
+              "examples": [
+                [
+                  "Beidh an malartú leabhar ar siúl ar a haon déag sa leabharlann. Tá an áit chruinnithe lasmuigh dúnta mar gheall ar an mbáisteach.",
+                  "The book exchange will take place at eleven at the library. The outdoor meeting place is closed because of the rain."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Deir oibrí deonach go raibh sé níos éasca an seomra nua a aimsiú, ach nach raibh cuairteoirí áirithe in ann an comhartha a léamh. Molann sí comhartha níos soiléire an chéad uair eile.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Identify the details a newcomer must see first. Use the volunteer’s feedback to decide how to display those details, without inventing directions.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Ar a haon déag gives the time. Sa leabharlann gives the location and mar gheall ar gives the reason.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which information belongs at the start of the revised notice?",
+            "choices": [
+              "The event, eleven o’clock, and the library",
+              "A comparison of event totals",
+              "An explanation of the volunteer’s role"
+            ],
+            "answer": 0,
+            "explanation": "A newcomer first needs to know what is happening and where and when to go."
+          },
+          "practice": "Write a sign with a short heading and two lines. Then read it aloud as an announcement for someone who cannot see the sign."
+        }
+      ]
+    },
+    {
+      "title": "Advanced",
+      "level": "C1",
+      "lessons": [
+        {
+          "id": "path-attribute-a-recollection",
+          "name": "Distinguish memory from a dated record",
+          "summary": "Report two pieces of evidence at their proper level of certainty.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Dar leis an gcainteoir, thosaigh an margadh sular tógadh an halla. Ní léir ó na cáipéisí atá againn cén bhliain ar cuireadh tús leis an margadh.",
+                  "According to the speaker, the market began before the hall was built. The documents we have do not show in which year the market began."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Dar leis assigns the claim to the speaker. Ní léir marks a limit in the available records.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which fact remains open?",
+            "choices": [
+              "The exact year the market began",
+              "Whether a speaker was interviewed",
+              "Which building the claim mentions"
+            ],
+            "answer": 0,
+            "explanation": "Cén bhliain is the question the documents cannot answer."
+          },
+          "practice": "Write a two-sentence note for future researchers, separating a testimony from a dated fact."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "C1",
+      "lessons": [
+        {
+          "id": "path-practice-preserve-attribution",
+          "name": "Keep claims attached to their sources",
+          "summary": "Distinguish information in a record from a person’s observation.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Thaifead na heagraithe gur malartaíodh níos mó leabhar an uair seo. Níor chomhaireamh siad na daoine nár tháinig ach le féachaint.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Deir oibrí deonach go raibh sé níos éasca an seomra nua a aimsiú, ach nach raibh cuairteoirí áirithe in ann an comhartha a léamh. Molann sí comhartha níos soiléire an chéad uair eile.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Trace each claim to the organizers or the volunteer. Identify where the language formally introduces reported speech or uses a phrase equivalent to “according to.”",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Nár tháinig ach le féachaint means they came only to look. Compare the negative frame with the affirmative report that precedes it.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which claim is attributed to the volunteer?",
+            "choices": [
+              "Some visitors could not read the sign.",
+              "More books were exchanged.",
+              "Visitors who only looked were omitted from the count."
+            ],
+            "answer": 0,
+            "explanation": "The second source gives the volunteer’s observations. The organizers provide the count and its limit."
+          },
+          "practice": "Write a two-sentence briefing with a distinct attribution for each source. Then rewrite it as an email without changing who said what."
+        },
+        {
+          "id": "path-practice-detect-an-inference-gap",
+          "name": "Detect a gap between evidence and a claim",
+          "summary": "Identify the evidence required to say whether more people attended.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Thaifead na heagraithe gur malartaíodh níos mó leabhar an uair seo. Níor chomhaireamh siad na daoine nár tháinig ach le féachaint.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Deir oibrí deonach go raibh sé níos éasca an seomra nua a aimsiú, ach nach raibh cuairteoirí áirithe in ann an comhartha a léamh. Molann sí comhartha níos soiléire an chéad uair eile.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Separate the unit being counted from the population being discussed. Decide whether both the count and the testimony answer the question of overall attendance.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Nár tháinig ach le féachaint means they came only to look. Compare the negative frame with the affirmative report that precedes it.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What can the sources establish about overall attendance?",
+            "choices": [
+              "They show that every visitor exchanged a book.",
+              "They prove that fewer people came than before.",
+              "They give no complete attendance count."
+            ],
+            "answer": 2,
+            "explanation": "The count covers exchanged books, and the volunteer reports a problem with the sign. Neither gives total attendance."
+          },
+          "practice": "Draft a brief note that gives a supported result, an uncertain finding, and the evidence you would need to resolve it."
+        },
+        {
+          "id": "path-practice-edit-an-overstated-headline",
+          "name": "Edit an overstated headline",
+          "summary": "Make a headline accurate without burying the main result.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Thaifead na heagraithe gur malartaíodh níos mó leabhar an uair seo. Níor chomhaireamh siad na daoine nár tháinig ach le féachaint.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Test the headline “Record visitor turnout at the library” against the report. Look for the comparative phrase and the category it describes.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Nár tháinig ach le féachaint means they came only to look. Compare the negative frame with the affirmative report that precedes it.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which rewrite keeps the reported comparison?",
+            "choices": [
+              "All library visitors took part",
+              "More books exchanged at the library event",
+              "No attendance changes this time"
+            ],
+            "answer": 1,
+            "explanation": "The original comparison is between numbers of exchanged books. The headline can state that clearly without claiming a turnout record."
+          },
+          "practice": "Write an accurate headline and a one-sentence caption that identifies the count’s limitation. Then make a version suitable for the organizers’ newsletter."
+        },
+        {
+          "id": "path-practice-translate-scope-with-care",
+          "name": "Translate who is included and excluded",
+          "summary": "Preserve a quantifier and a restriction in a careful paraphrase.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Thaifead na heagraithe gur malartaíodh níos mó leabhar an uair seo. Níor chomhaireamh siad na daoine nár tháinig ach le féachaint.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Deir oibrí deonach go raibh sé níos éasca an seomra nua a aimsiú, ach nach raibh cuairteoirí áirithe in ann an comhartha a léamh. Molann sí comhartha níos soiléire an chéad uair eile.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Find the parts corresponding to “some visitors” and “only came to look.” Compare their effects before and after you change phrasing.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Nár tháinig ach le féachaint means they came only to look. Compare the negative frame with the affirmative report that precedes it.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which change would materially alter the first account?",
+            "choices": [
+              "Using a close synonym for “recorded.”",
+              "Replacing “people who only came to look” with “everyone who looked.”",
+              "Naming the organizers in the first sentence."
+            ],
+            "answer": 1,
+            "explanation": "People may both look and exchange books. The word “only” limits the excluded group to people who came just to look."
+          },
+          "practice": "Write two paraphrases, one in the course language and one in English. Mark which words preserve the quantifier and the excluded group in each."
+        }
+      ]
+    },
+    {
+      "title": "Proficiency",
+      "level": "C2",
+      "lessons": [
+        {
+          "id": "path-edit-an-excerpt-with-its-setting",
+          "name": "Edit an excerpt while preserving its setting",
+          "summary": "Make a short extract useful without hiding where its pronouns and place names come from.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Tá an sliocht seo soiléir don té a chuala an scéal ar fad. Nuair a deir an cainteoir “ansin”, is ag tagairt don seanphort atá sí. Ní luaitear ainm an phoirt sa sliocht féin.",
+                  "This extract is clear to someone who heard the whole story. When the speaker says “there,” she is referring to the old port. The port’s name is not mentioned in the extract itself."
+                ],
+                [
+                  "Molann an t-eagarthóir nóta gairid a chur roimh an sliocht. Míníonn an nóta cén áit atá i gceist agus nascann sé an sliocht leis an taifeadadh iomlán.",
+                  "The editor recommends adding a short note before the extract. The note explains which place is meant and links the extract to the full recording."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "The editing choice solves a reference problem created by taking the excerpt out of context. Keep spoken words and editorial context distinguishable.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which approach preserves the speaker’s wording and helps a new listener?",
+            "choices": [
+              "Add a note naming the place and link the whole source.",
+              "Replace the speaker’s “there” without marking the change.",
+              "Leave the short extract with no context or link."
+            ],
+            "answer": 0,
+            "explanation": "An editorial note can supply missing context without changing the recording."
+          },
+          "practice": "Write a note for the audience and a longer record for a catalog."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "C2",
+      "lessons": [
+        {
+          "id": "path-practice-synthesize-a-decision-note",
+          "name": "Synthesize evidence for a decision",
+          "summary": "Write a recommendation with sources, limits, and a follow-up measure.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Thaifead na heagraithe gur malartaíodh níos mó leabhar an uair seo. Níor chomhaireamh siad na daoine nár tháinig ach le féachaint.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Deir oibrí deonach go raibh sé níos éasca an seomra nua a aimsiú, ach nach raibh cuairteoirí áirithe in ann an comhartha a léamh. Molann sí comhartha níos soiléire an chéad uair eile.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Start with what the count establishes, add the volunteer’s observations separately, then recommend a test. Make clear which decision can be taken before the next event and what would need later evidence.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Nár tháinig ach le féachaint means they came only to look. Compare the negative frame with the affirmative report that precedes it.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which brief supports a decision while respecting both sources?",
+            "choices": [
+              "Attendance rose because the new room was universally easier to find.",
+              "More books were exchanged. Test clearer signs and count arrivals separately next time.",
+              "The exchange failed because nobody could read the sign."
+            ],
+            "answer": 1,
+            "explanation": "A limited test can respond to the feedback. Counting arrivals separately would answer the attendance question."
+          },
+          "practice": "Write a decision note of 100–150 words for organizers. Include two pieces of evidence, one unresolved question, and one test with a success criterion."
+        },
+        {
+          "id": "path-practice-write-for-two-audiences",
+          "name": "Write for two audiences from the same record",
+          "summary": "Adapt register and detail while keeping the findings consistent.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Thaifead na heagraithe gur malartaíodh níos mó leabhar an uair seo. Níor chomhaireamh siad na daoine nár tháinig ach le féachaint.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Deir oibrí deonach go raibh sé níos éasca an seomra nua a aimsiú, ach nach raibh cuairteoirí áirithe in ann an comhartha a léamh. Molann sí comhartha níos soiléire an chéad uair eile.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Write separately for the event committee and for future visitors. The committee needs the evidence and its limits. Visitors need an action they can take or an expectation they can rely on.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Nár tháinig ach le féachaint means they came only to look. Compare the negative frame with the affirmative report that precedes it.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which point can appear accurately in both versions?",
+            "choices": [
+              "The team received a suggestion for a clearer sign.",
+              "The new sign has already been installed.",
+              "The report proves every visitor found the room."
+            ],
+            "answer": 0,
+            "explanation": "A clearer sign is proposed. Neither passage says it has been installed or confirms every visitor’s experience."
+          },
+          "practice": "Draft a formal committee note and a public message. Compare them line by line to check that every statement about what has happened remains consistent."
+        },
+        {
+          "id": "path-practice-revise-a-misleading-summary",
+          "name": "Revise a misleading summary",
+          "summary": "Edit a short summary that overstates both the numbers and the feedback.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Thaifead na heagraithe gur malartaíodh níos mó leabhar an uair seo. Níor chomhaireamh siad na daoine nár tháinig ach le féachaint.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Deir oibrí deonach go raibh sé níos éasca an seomra nua a aimsiú, ach nach raibh cuairteoirí áirithe in ann an comhartha a léamh. Molann sí comhartha níos soiléire an chéad uair eile.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Review this draft: “More people came, and everyone found the room easily.” Identify the two changes of scope, then determine which details can be retained in a translation.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Nár tháinig ach le féachaint means they came only to look. Compare the negative frame with the affirmative report that precedes it.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What are the two overstatements?",
+            "choices": [
+              "It gives too much detail about the weather and the start time.",
+              "It repeats the exact units and attribution of both sources.",
+              "The draft converts books into people and a volunteer’s observation into a claim about everyone."
+            ],
+            "answer": 2,
+            "explanation": "Neither passage supplies those broad visitor claims. The counts and the feedback should remain distinct."
+          },
+          "practice": "Rewrite the two claims as an accurate brief. Add a translator’s note explaining exactly which words in your draft make the scope clear."
+        },
+        {
+          "id": "path-practice-mediate-a-review-meeting",
+          "name": "Mediate a review meeting",
+          "summary": "Design questions that let different participants test the same proposal.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Thaifead na heagraithe gur malartaíodh níos mó leabhar an uair seo. Níor chomhaireamh siad na daoine nár tháinig ach le féachaint.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Deir oibrí deonach go raibh sé níos éasca an seomra nua a aimsiú, ach nach raibh cuairteoirí áirithe in ann an comhartha a léamh. Molann sí comhartha níos soiléire an chéad uair eile.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Give the organizers and the volunteer each one question tied to what they observed. Then add an open question for visitors whose experiences may be missing from both accounts.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Nár tháinig ach le féachaint means they came only to look. Compare the negative frame with the affirmative report that precedes it.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which question would fill an important gap?",
+            "choices": [
+              "Why did everyone prefer the room?",
+              "How many signs did all visitors read correctly?",
+              "What made it difficult to find or use the room, even if you did not exchange a book?"
+            ],
+            "answer": 2,
+            "explanation": "The open question can capture barriers without assuming respondents liked the room or successfully read the sign."
+          },
+          "practice": "Write a meeting agenda with three questions, a neutral opening summary, and one condition for recommending a permanent change."
+        }
+      ]
+    }
+  ],
+  "study": [
+    {
+      "id": "guide-irish-mutations-in-context",
+      "title": "Read Irish mutations within a phrase",
+      "summary": "Use possessive frames to recognize a noun when its first letter changes.",
+      "minutes": 5,
+      "lesson": "path-notice-initial-mutations",
+      "sections": [
+        [
+          "List one noun in three frames",
+          "Write teach, mo theach, and ár dteach. Read each phrase aloud with a pronunciation source. The possessive word helps you recognize the mutation even when the noun starts differently from its dictionary form."
+        ],
+        [
+          "Try a second noun",
+          "Use bord, mo bhord, and ár mbord. Say a short sentence with each possessive phrase. Then cover the unmutated noun and try to recover it from the two phrases."
+        ],
+        [
+          "Use both lookup directions",
+          "Find the English meaning house in the dictionary and open the Irish entry. Then search for teach in context and look for an example where the spelling changes. Write a separate note for the word you would look up and the phrase you would say."
+        ]
+      ]
+    },
+    {
+      "id": "guide-irish-guide-to-giving-a-useful-reply",
+      "title": "Write a useful reply in Irish (Gaeilge)",
+      "summary": "Practice answering a request while preserving its timing and practical details.",
+      "minutes": 5,
+      "lesson": "path-practice-ask-about-a-late-arrival",
+      "sections": [
+        [
+          "Read the visitor’s message",
+          "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?",
+          "Is féidir liom teacht ar a haon déag, ach tiocfaidh mo chara níos déanaí. An féidir linn ár leabhair a fhágáil ag an deasc tar éis an mhalartaithe?"
+        ],
+        [
+          "Split the message into two jobs",
+          "Circle what the visitor has already told you about the two arrivals. Underline the question about leaving books. Read it as a request for permission. Plan a reply that directly answers it."
+        ],
+        [
+          "Change how you address the reader",
+          "Write an affirmative response to a friend and a polite refusal from the front desk. Give a brief reason and an alternative in the refusal. Keep the timing consistent in both answers."
+        ],
+        [
+          "Check with a new reader",
+          "Remove the original message and give someone just your reply. Ask them what action they should take. If their answer is uncertain, revise the instruction or the time reference."
+        ]
+      ]
+    },
+    {
+      "id": "guide-irish-guide-to-verb-retrieval",
+      "title": "Retrieve verb forms in Irish (Gaeilge)",
+      "summary": "Learn a contrast from the trainer, then use both forms in short sentences.",
+      "minutes": 5,
+      "lesson": "path-practice-contrast-two-verb-forms",
+      "sections": [
+        [
+          "Start with a single verb",
+          "Filter the trainer to “ól (drink).” Begin with “I (habitual present),” then switch to “I (completed past).” Read the full prompt each time. Say who or what the form represents before answering."
+        ],
+        [
+          "Put the forms side by side",
+          "Use “ólaim” for “ól (drink)” in the first prompt and “d’ól mé” for “ól (drink)” in the second. Underline the part that changes. If the main verb stays the same, identify the subject, marker, or auxiliary that supplies the difference."
+        ],
+        [
+          "Try the contrast in context",
+          "Write two short sentences that make the contrast useful. Ask someone to read one English gloss and try to say or write the course-language version from memory. Check it against the trainer before switching verbs."
+        ]
+      ]
+    },
+    {
+      "id": "guide-irish-guide-to-summarizing-evidence",
+      "title": "Summarize two sources in Irish (Gaeilge)",
+      "summary": "Write a short summary that keeps a count, an observation, and an open question distinct.",
+      "minutes": 5,
+      "lesson": "path-practice-synthesize-a-decision-note",
+      "sections": [
+        [
+          "What the organizers recorded",
+          "The organizers recorded more books exchanged this time. They did not count the people who came just to look.",
+          "Thaifead na heagraithe gur malartaíodh níos mó leabhar an uair seo. Níor chomhaireamh siad na daoine nár tháinig ach le féachaint."
+        ],
+        [
+          "What the volunteer observed",
+          "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time.",
+          "Deir oibrí deonach go raibh sé níos éasca an seomra nua a aimsiú, ach nach raibh cuairteoirí áirithe in ann an comhartha a léamh. Molann sí comhartha níos soiléire an chéad uair eile."
+        ],
+        [
+          "Name the thing being counted",
+          "Write the unit of the first account and identify the group that was omitted. In a second column record the volunteer’s observations and suggestion. Mark which details can be attributed to one source only."
+        ],
+        [
+          "Write for someone deciding what to do",
+          "Draft two sentences that report the findings and one that recommends a reversible test. Keep the suggestion for a clearer sign distinct from what has already happened. Give one question for people who were left out of the records."
+        ]
+      ]
+    }
+  ],
+  "trainer": {
+    "language": "ga",
+    "subjectLabels": {
+      "1": ""
+    },
+    "formLabels": {
+      "present": "I (habitual present)",
+      "past": "I (completed past)"
+    },
+    "characters": [
+      "á",
+      "é",
+      "í",
+      "ó",
+      "ú",
+      "’"
+    ],
+    "verbs": [
+      {
+        "infinitive": "ól (drink)",
+        "conjugations": {
+          "present": {
+            "1": "ólaim"
+          },
+          "past": {
+            "1": "d’ól mé"
+          }
+        }
+      },
+      {
+        "infinitive": "ith (eat)",
+        "conjugations": {
+          "present": {
+            "1": "ithim"
+          },
+          "past": {
+            "1": "d’ith mé"
+          }
+        }
+      },
+      {
+        "infinitive": "léigh (read)",
+        "conjugations": {
+          "present": {
+            "1": "léim"
+          },
+          "past": {
+            "1": "léigh mé"
+          }
+        }
+      },
+      {
+        "infinitive": "scríobh (write)",
+        "conjugations": {
+          "present": {
+            "1": "scríobhaim"
+          },
+          "past": {
+            "1": "scríobh mé"
+          }
+        }
+      },
+      {
+        "infinitive": "ceannaigh (buy)",
+        "conjugations": {
+          "present": {
+            "1": "ceannaím"
+          },
+          "past": {
+            "1": "cheannaigh mé"
+          }
+        }
+      },
+      {
+        "infinitive": "dún (close)",
+        "conjugations": {
+          "present": {
+            "1": "dúnaim"
+          },
+          "past": {
+            "1": "dhún mé"
+          }
+        }
+      },
+      {
+        "infinitive": "oscail (open)",
+        "conjugations": {
+          "present": {
+            "1": "osclaím"
+          },
+          "past": {
+            "1": "d’oscail mé"
+          }
+        }
+      },
+      {
+        "infinitive": "fan (wait)",
+        "conjugations": {
+          "present": {
+            "1": "fanaim"
+          },
+          "past": {
+            "1": "d’fhan mé"
+          }
+        }
+      }
+    ],
+    "description": "Use the standard first-person singular. The habitual form has an ending. Include mé after the completed past form."
+  }
+}

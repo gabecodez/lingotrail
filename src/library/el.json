@@ -1,0 +1,1569 @@
+{
+  "units": [
+    {
+      "title": "Foundations",
+      "level": "A1",
+      "lessons": [
+        {
+          "id": "path-introductions",
+          "name": "Greet someone and give your name",
+          "summary": "Use γεια σας and με λένε in an introduction.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Γεια σου is familiar when addressing one person. Γεια σας is polite or plural. Με λένε is a common introduction before your name.",
+              "examples": [
+                [
+                  "Γεια σας, με λένε Μαρία.",
+                  "Hello, my name is Maria."
+                ],
+                [
+                  "Γεια σου! Πώς σε λένε;",
+                  "Hi! What’s your name? (familiar)"
+                ],
+                [
+                  "Είμαι από την Αθήνα.",
+                  "I’m from Athens."
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which greeting suits a polite encounter?",
+            "choices": [
+              "Γεια σας!",
+              "Γεια σου!",
+              "Είμαι από την Αθήνα."
+            ],
+            "answer": 0,
+            "explanation": "Σας addresses a group or a polite singular listener."
+          },
+          "practice": "Give your name and place of origin, then ask a familiar listener their name."
+        },
+        {
+          "id": "path-read-sigma-and-stress",
+          "name": "Recognize sigma and a written stress mark",
+          "summary": "Read σ, final ς, and an accent in polysyllabic words.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Lowercase sigma appears as σ inside a word and ς at the end. A written accent locates the stressed syllable in most modern Greek words with more than one syllable.",
+              "examples": [
+                [
+                  "σπίτι",
+                  "house"
+                ],
+                [
+                  "φίλος",
+                  "male friend"
+                ],
+                [
+                  "ψωμί",
+                  "bread"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which word ends in final sigma?",
+            "choices": [
+              "ψωμί",
+              "φίλος",
+              "σπίτι"
+            ],
+            "answer": 1,
+            "explanation": "The final letter in φίλος is ς."
+          },
+          "practice": "Read each word and mark its stressed syllable."
+        },
+        {
+          "id": "path-present-person",
+          "name": "Use present forms with different persons",
+          "summary": "Compare διαβάζω with διαβάζει and recognize είναι.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "The subject pronoun can be omitted if the form and context identify the subject. Compare διαβάζω for “I” and διαβάζει for “he” or “she.” Είμαι and είναι are irregular forms of “be.”",
+              "examples": [
+                [
+                  "Διαβάζω ένα βιβλίο.",
+                  "I’m reading a book."
+                ],
+                [
+                  "Η Μαρία διαβάζει.",
+                  "Maria is reading."
+                ],
+                [
+                  "Είναι στο σπίτι.",
+                  "He or she is at home."
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which verb form goes with η Μαρία?",
+            "choices": [
+              "διαβάζω",
+              "διαβάζεις",
+              "διαβάζει"
+            ],
+            "answer": 2,
+            "explanation": "Διαβάζει is third-person singular."
+          },
+          "practice": "Use one action first with “I” and then with another person."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "A1",
+      "lessons": [
+        {
+          "id": "path-practice-pack-three-everyday-items",
+          "name": "Recognize everyday items",
+          "summary": "Match common words to objects you could carry or use today.",
+          "sections": [
+            {
+              "title": "Vocabulary in this task",
+              "text": "Say each word while picturing its object. Look for accent marks or script features that let you recognize the word again. When there are alternatives, pick one for speaking practice.",
+              "examples": [
+                [
+                  "βιβλίο",
+                  "book"
+                ],
+                [
+                  "ψωμί",
+                  "bread"
+                ],
+                [
+                  "νερό",
+                  "water"
+                ],
+                [
+                  "φαγητό",
+                  "food"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which entry names bread?",
+            "choices": [
+              "ψωμί",
+              "βιβλίο",
+              "νερό",
+              "φαγητό"
+            ],
+            "answer": 0,
+            "explanation": "In this set, ψωμί corresponds to “bread.”"
+          },
+          "practice": "List three items for a study break, then recall each word from the English name. Use the dictionary to check its spelling."
+        },
+        {
+          "id": "path-practice-read-time-and-place-words",
+          "name": "Recognize time and place words",
+          "summary": "Distinguish words for when something happens from a question about its location.",
+          "sections": [
+            {
+              "title": "Vocabulary in this task",
+              "text": "Make a time column and a place column. Some languages use the same word for two days relative to today. In context, use the verb or the surrounding sentence to decide which time is meant.",
+              "examples": [
+                [
+                  "σήμερα",
+                  "today"
+                ],
+                [
+                  "αύριο",
+                  "tomorrow"
+                ],
+                [
+                  "τώρα",
+                  "now"
+                ],
+                [
+                  "πού",
+                  "where"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which entry asks a question about location?",
+            "choices": [
+              "σήμερα",
+              "αύριο",
+              "πού",
+              "τώρα"
+            ],
+            "answer": 2,
+            "explanation": "In this set, πού corresponds to “where.”"
+          },
+          "practice": "Use two time words with a familiar action. Then ask where that action takes place. Copy a question from the course as a model."
+        }
+      ]
+    },
+    {
+      "title": "Elementary",
+      "level": "A2",
+      "lessons": [
+        {
+          "id": "path-confirm-a-greek-meeting",
+          "name": "Confirm a meeting time",
+          "summary": "Locate the hour and the alternative in a short message.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Θα συναντηθούμε έξω από τον σταθμό στις έξι. Αν δεν μπορείς, στείλε μου μήνυμα πριν από τις πέντε.",
+                  "We’ll meet outside the station at six. If you cannot, send me a message before five."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Στις έξι states the meeting time. Αν introduces a condition and πριν από gives the earlier deadline.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Where is the meeting?",
+            "choices": [
+              "Outside the station",
+              "On a train",
+              "At the speaker’s home"
+            ],
+            "answer": 0,
+            "explanation": "Έξω από τον σταθμό gives the place."
+          },
+          "practice": "Reply to confirm the plan and repeat both time and place."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "A2",
+      "lessons": [
+        {
+          "id": "path-practice-look-up-a-venue",
+          "name": "Find the right place on a notice",
+          "summary": "Tell public buildings apart and choose the right term for a destination.",
+          "sections": [
+            {
+              "title": "Vocabulary in this task",
+              "text": "Compare the meanings before you turn the nouns into destination phrases. If a form changes in a sentence, write that form next to the dictionary form.",
+              "examples": [
+                [
+                  "βιβλιοθήκη",
+                  "library"
+                ],
+                [
+                  "σχολείο",
+                  "school"
+                ],
+                [
+                  "αγορά",
+                  "market"
+                ],
+                [
+                  "σπίτι",
+                  "house"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which entry is the right destination for borrowing a book?",
+            "choices": [
+              "σχολείο",
+              "αγορά",
+              "βιβλιοθήκη",
+              "σπίτι"
+            ],
+            "answer": 2,
+            "explanation": "In this set, βιβλιοθήκη corresponds to “library.”"
+          },
+          "practice": "Make two short notices for the same event in different places. Give a place and time in each. Then give a friend only one notice and ask them to identify the destination."
+        },
+        {
+          "id": "path-practice-read-a-changed-venue",
+          "name": "Find the time and the new venue",
+          "summary": "Read a short notice and locate its time, place, and the reason for a closure.",
+          "sections": [
+            {
+              "title": "Event notice",
+              "text": "",
+              "examples": [
+                [
+                  "Η ανταλλαγή βιβλίων θα γίνει στις έντεκα στη βιβλιοθήκη. Ο υπαίθριος χώρος συνάντησης είναι κλειστός λόγω της βροχής.",
+                  "The book exchange will take place at eleven at the library. The outdoor meeting place is closed because of the rain."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Copy the time and the destination from the first sentence. Use the second sentence to identify the place to avoid and the reason it is unavailable.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Στις έντεκα gives the time. Στη βιβλιοθήκη names the venue, and λόγω introduces the reason.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Where and when should a visitor arrive?",
+            "choices": [
+              "Outside at eleven",
+              "At the library in the evening",
+              "At the library at eleven"
+            ],
+            "answer": 2,
+            "explanation": "The first sentence gives eleven at the library. The second sentence rules out the outdoor meeting spot."
+          },
+          "practice": "Write a one-line reminder. Then move the event to the afternoon and change its location. Keep the two versions as separate messages."
+        },
+        {
+          "id": "path-practice-ask-about-a-late-arrival",
+          "name": "Ask a practical follow-up question",
+          "summary": "Pick out a yes/no request in a short message about plans.",
+          "sections": [
+            {
+              "title": "Visitor message",
+              "text": "",
+              "examples": [
+                [
+                  "Μπορώ να έρθω στις έντεκα, αλλά ο φίλος μου θα φτάσει αργότερα. Μπορούμε να αφήσουμε τα βιβλία μας στην υποδοχή μετά την ανταλλαγή;",
+                  "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Find the two arrival times before you read the request. Read the question separately and find the action the writer wants permission to take.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What permission does the writer ask for?",
+            "choices": [
+              "To move the event outside",
+              "To delay the start until the friend arrives",
+              "To leave books at the desk after the exchange"
+            ],
+            "answer": 2,
+            "explanation": "The writer’s friend will arrive later, and the question asks what can happen to their books after the event."
+          },
+          "practice": "Keep the opening sentence. Ask whether your friend can pick up a book at the desk instead. Give one affirmative reply and one polite refusal."
+        },
+        {
+          "id": "path-practice-separate-information-from-a-request",
+          "name": "Separate information from a request",
+          "summary": "Work out which parts of a plan are confirmed and which still need an answer.",
+          "sections": [
+            {
+              "title": "Event notice",
+              "text": "",
+              "examples": [
+                [
+                  "Η ανταλλαγή βιβλίων θα γίνει στις έντεκα στη βιβλιοθήκη. Ο υπαίθριος χώρος συνάντησης είναι κλειστός λόγω της βροχής.",
+                  "The book exchange will take place at eleven at the library. The outdoor meeting place is closed because of the rain."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Visitor message",
+              "text": "",
+              "examples": [
+                [
+                  "Μπορώ να έρθω στις έντεκα, αλλά ο φίλος μου θα φτάσει αργότερα. Μπορούμε να αφήσουμε τα βιβλία μας στην υποδοχή μετά την ανταλλαγή;",
+                  "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Label the sentences “schedule,” “reason,” “availability,” and “request.” A request can be understood without treating it as an agreed arrangement.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Στις έντεκα gives the time. Στη βιβλιοθήκη names the venue, and λόγω introduces the reason.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which point still needs a reply?",
+            "choices": [
+              "Whether it is raining",
+              "Where the exchange starts",
+              "Whether the books can be left at the desk"
+            ],
+            "answer": 2,
+            "explanation": "The notice gives the venue and the reason for the change. The visitor’s question about the desk remains open."
+          },
+          "practice": "Send one sentence confirming the venue and a separate question about dropping off the books."
+        }
+      ]
+    },
+    {
+      "title": "Intermediate",
+      "level": "B1",
+      "lessons": [
+        {
+          "id": "path-tell-a-short-greek-journey",
+          "name": "Tell a short travel story",
+          "summary": "Set background and connect a change to its outcome.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Πήγαινα στη δουλειά όταν σταμάτησε το λεωφορείο. Επειδή δεν ήξερα πόσο θα περίμενα, τηλεφώνησα σε μια συνάδελφο και συνέχισα με τα πόδια.",
+                  "I was going to work when the bus stopped. Because I did not know how long I would have to wait, I called a colleague and continued on foot."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Πήγαινα sets background, όταν introduces the interruption, and επειδή gives the reason.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "How did the speaker continue?",
+            "choices": [
+              "On foot",
+              "In the same bus",
+              "By train"
+            ],
+            "answer": 0,
+            "explanation": "Με τα πόδια means on foot."
+          },
+          "practice": "Write an account of a disruption with one background action, an interruption, and a response."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "B1",
+      "lessons": [
+        {
+          "id": "path-practice-retell-a-changed-plan",
+          "name": "Retell a change of plans",
+          "summary": "Connect a reason, a new arrangement, and a visitor’s next step.",
+          "sections": [
+            {
+              "title": "Event notice",
+              "text": "",
+              "examples": [
+                [
+                  "Η ανταλλαγή βιβλίων θα γίνει στις έντεκα στη βιβλιοθήκη. Ο υπαίθριος χώρος συνάντησης είναι κλειστός λόγω της βροχής.",
+                  "The book exchange will take place at eleven at the library. The outdoor meeting place is closed because of the rain."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Visitor message",
+              "text": "",
+              "examples": [
+                [
+                  "Μπορώ να έρθω στις έντεκα, αλλά ο φίλος μου θα φτάσει αργότερα. Μπορούμε να αφήσουμε τα βιβλία μας στην υποδοχή μετά την ανταλλαγή;",
+                  "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Arrange the facts in order. Start with the outdoor spot becoming unavailable, move to the library arrangement, then add what the visitor needs to find out.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Στις έντεκα gives the time. Στη βιβλιοθήκη names the venue, and λόγω introduces the reason.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which sequence preserves the two sources?",
+            "choices": [
+              "The drop-off is rejected, causing the site to move outside.",
+              "Rain closes the outdoor spot, the exchange is at the library, and a visitor asks about a late drop-off.",
+              "The friend arrives first and decides to close the library."
+            ],
+            "answer": 1,
+            "explanation": "The notice explains the venue and the visitor adds a practical question. Neither announces an answer to that question."
+          },
+          "practice": "Retell the change in three sentences, keeping the reason and the unresolved question. Then add a fourth sentence describing what you would do next."
+        },
+        {
+          "id": "path-practice-answer-with-an-alternative",
+          "name": "Offer an alternative in a reply",
+          "summary": "Write a practical response that acknowledges a difficulty and gives a next step.",
+          "sections": [
+            {
+              "title": "Visitor message",
+              "text": "",
+              "examples": [
+                [
+                  "Μπορώ να έρθω στις έντεκα, αλλά ο φίλος μου θα φτάσει αργότερα. Μπορούμε να αφήσουμε τα βιβλία μας στην υποδοχή μετά την ανταλλαγή;",
+                  "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Separate what you can confirm from what you need to propose. As a writing exercise, assume the desk closes after the exchange and a volunteer can meet the friend at the door.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Given the exercise assumptions, which reply is most helpful?",
+            "choices": [
+              "The desk will be closed, so ask the friend to meet a volunteer at the door.",
+              "Yes, the desk is open all day.",
+              "Thanks for letting us know."
+            ],
+            "answer": 0,
+            "explanation": "This reply answers the request, explains the limit, and offers the available alternative."
+          },
+          "practice": "Write the reply in the course language. Then make a second version in which the visitor is allowed to leave the books but needs to label them."
+        },
+        {
+          "id": "path-practice-recount-results-with-a-limit",
+          "name": "Report what happened and name the limit",
+          "summary": "Use a contrast to distinguish a recorded result from a missing observation.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Οι διοργανωτές κατέγραψαν περισσότερα βιβλία που ανταλλάχθηκαν αυτή τη φορά. Δεν μέτρησαν όσους ήρθαν μόνο για να κοιτάξουν.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Underline the result in the first sentence and the exclusion in the second. Write two connected clauses that give both facts.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Μόνο limits the reason for coming, and κάποιοι limits the volunteer’s observation to some visitors.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which contrast is supported?",
+            "choices": [
+              "More books were exchanged, but people who only looked were omitted from the count.",
+              "Fewer books were exchanged, but visits increased.",
+              "More people arrived, so more books were counted."
+            ],
+            "answer": 0,
+            "explanation": "The unit of the recorded result is books. This source also names a group missing from the record."
+          },
+          "practice": "Tell a friend what the organizers found. Use “but” or another natural contrast marker to name the excluded group."
+        },
+        {
+          "id": "path-practice-contrast-two-verb-forms",
+          "name": "Compare two verb prompts",
+          "summary": "Choose a form or sentence pattern from the speaker and situation in the prompt.",
+          "sections": [
+            {
+              "title": "Compare the prompt and the answer",
+              "text": "Read each prompt with its label. Say what changed between the first two answers. It may be a person, time, aspect, or the kind of sentence the prompt asks for.",
+              "examples": [
+                [
+                  "είσαι",
+                  "είμαι — εσύ (present)"
+                ],
+                [
+                  "είναι",
+                  "είμαι — αυτός / αυτή (present)"
+                ],
+                [
+                  "έχεις",
+                  "έχω — εσύ (present)"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which answer matches “είμαι — αυτός / αυτή (present)”?",
+            "choices": [
+              "είναι",
+              "είσαι",
+              "έχεις"
+            ],
+            "answer": 0,
+            "explanation": "“είμαι — αυτός / αυτή (present)” calls for είναι."
+          },
+          "practice": "Use the verb trainer to repeat both prompts. Then pick a new verb and write two sentences that make the reason for the change clear."
+        }
+      ]
+    },
+    {
+      "title": "Upper intermediate",
+      "level": "B2",
+      "lessons": [
+        {
+          "id": "path-weigh-an-evening-service",
+          "name": "Weigh an evening service",
+          "summary": "Concede a staffing cost and present a reversible option.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Οι μεταγενέστερες ώρες θα εξυπηρετούσαν όσους εργάζονται την ημέρα. Ωστόσο, θα χρειαζόταν περισσότερο προσωπικό. Θα άξιζε να γίνει μια δοκιμή, εφόσον καταγραφούν οι επισκέψεις και το κόστος.",
+                  "Later hours would help people who work during the day. However, more staff would be needed. A trial would be worthwhile provided visits and costs are recorded."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Ωστόσο marks a drawback, and εφόσον specifies a condition. The repeated θα frames possibilities instead of promises.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What should be recorded?",
+            "choices": [
+              "Visits and costs",
+              "Visits alone",
+              "Only the previous timetable"
+            ],
+            "answer": 0,
+            "explanation": "Both visits and cost are specified after εφόσον."
+          },
+          "practice": "Write a reply with a different schedule and a requirement for testing it."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "B2",
+      "lessons": [
+        {
+          "id": "path-practice-compare-sign-and-location",
+          "name": "Balance a good location with clearer signs",
+          "summary": "Acknowledge what improved and recommend a proportionate change.",
+          "sections": [
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Μια εθελόντρια λέει ότι η νέα αίθουσα ήταν πιο εύκολο να βρεθεί, αλλά κάποιοι επισκέπτες δεν μπορούσαν να διαβάσουν την πινακίδα. Προτείνει μια πιο σαφή πινακίδα την επόμενη φορά.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Separate convenience of the room from readability of the sign. State a recommendation that addresses the observed problem while preserving any benefit.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Μόνο limits the reason for coming, and κάποιοι limits the volunteer’s observation to some visitors.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which recommendation addresses both points?",
+            "choices": [
+              "Move the exchange outdoors immediately.",
+              "Keep the sign exactly as it is.",
+              "Keep the easier-to-find room and test a clearer sign."
+            ],
+            "answer": 2,
+            "explanation": "The room and the sign are separate parts of the visitor experience. Changing the sign can address the problem without giving up the room’s advantage."
+          },
+          "practice": "Make your recommendation in three sentences. Acknowledge the current sign’s purpose and explain what you would test."
+        },
+        {
+          "id": "path-practice-argue-for-a-better-count",
+          "name": "Argue for a better count",
+          "summary": "Propose a measurement that answers a different question from the original count.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Οι διοργανωτές κατέγραψαν περισσότερα βιβλία που ανταλλάχθηκαν αυτή τη φορά. Δεν μέτρησαν όσους ήρθαν μόνο για να κοιτάξουν.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Μια εθελόντρια λέει ότι η νέα αίθουσα ήταν πιο εύκολο να βρεθεί, αλλά κάποιοι επισκέπτες δεν μπορούσαν να διαβάσουν την πινακίδα. Προτείνει μια πιο σαφή πινακίδα την επόμενη φορά.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "List two outcomes that the organizers might care about. The record counts exchanges, while the feedback suggests a reason some visitors may have had trouble navigating.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Μόνο limits the reason for coming, and κάποιοι limits the volunteer’s observation to some visitors.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which measurement would add information about who visited?",
+            "choices": [
+              "Count each book twice.",
+              "Count arrivals separately from book exchanges.",
+              "Ask staff to estimate the number of signs."
+            ],
+            "answer": 1,
+            "explanation": "A separate arrival count would cover people who came without exchanging a book."
+          },
+          "practice": "Write a short proposal for separate arrival and exchange counts. Include an objection about effort and a way to keep the task manageable."
+        },
+        {
+          "id": "path-practice-anticipate-a-counterargument",
+          "name": "Anticipate a counterargument",
+          "summary": "Answer an objection without overstating the evidence.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Οι διοργανωτές κατέγραψαν περισσότερα βιβλία που ανταλλάχθηκαν αυτή τη φορά. Δεν μέτρησαν όσους ήρθαν μόνο για να κοιτάξουν.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Μια εθελόντρια λέει ότι η νέα αίθουσα ήταν πιο εύκολο να βρεθεί, αλλά κάποιοι επισκέπτες δεν μπορούσαν να διαβάσουν την πινακίδα. Προτείνει μια πιο σαφή πινακίδα την επόμενη φορά.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Imagine someone says a clearer sign is unnecessary because the exchange count rose. Test whether that evidence actually addresses readability.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Μόνο limits the reason for coming, and κάποιοι limits the volunteer’s observation to some visitors.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which reply deals with the objection?",
+            "choices": [
+              "The count proves fewer people could read the sign.",
+              "The exchange count increased, but it does not measure whether visitors could read the sign.",
+              "The count proves the room must be abandoned."
+            ],
+            "answer": 1,
+            "explanation": "Rising exchanges and difficulty reading the sign can coexist. The count measures a different outcome."
+          },
+          "practice": "Write a polite concession followed by a reason to run a small sign test. Say what result would make you change your mind."
+        },
+        {
+          "id": "path-practice-draft-an-accessible-notice",
+          "name": "Draft a notice readers can act on",
+          "summary": "Revise a public message in response to a report of confusion.",
+          "sections": [
+            {
+              "title": "Event notice",
+              "text": "",
+              "examples": [
+                [
+                  "Η ανταλλαγή βιβλίων θα γίνει στις έντεκα στη βιβλιοθήκη. Ο υπαίθριος χώρος συνάντησης είναι κλειστός λόγω της βροχής.",
+                  "The book exchange will take place at eleven at the library. The outdoor meeting place is closed because of the rain."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Μια εθελόντρια λέει ότι η νέα αίθουσα ήταν πιο εύκολο να βρεθεί, αλλά κάποιοι επισκέπτες δεν μπορούσαν να διαβάσουν την πινακίδα. Προτείνει μια πιο σαφή πινακίδα την επόμενη φορά.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Identify the details a newcomer must see first. Use the volunteer’s feedback to decide how to display those details, without inventing directions.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Στις έντεκα gives the time. Στη βιβλιοθήκη names the venue, and λόγω introduces the reason.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which information belongs at the start of the revised notice?",
+            "choices": [
+              "A comparison of event totals",
+              "The event, eleven o’clock, and the library",
+              "An explanation of the volunteer’s role"
+            ],
+            "answer": 1,
+            "explanation": "A newcomer first needs to know what is happening and where and when to go."
+          },
+          "practice": "Write a sign with a short heading and two lines. Then read it aloud as an announcement for someone who cannot see the sign."
+        }
+      ]
+    },
+    {
+      "title": "Advanced",
+      "level": "C1",
+      "lessons": [
+        {
+          "id": "path-qualify-a-greek-finding",
+          "name": "Qualify an inference from a survey",
+          "summary": "Specify what the result can establish about access.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Οι επισκέψεις αυξήθηκαν μετά την αλλαγή. Δεν είναι όμως ακόμη σαφές αν το κέντρο προσέλκυσε νέους επισκέπτες ή αν οι ίδιοι άνθρωποι ήρθαν συχνότερα.",
+                  "Visits increased after the change. It is not yet clear, however, whether the center attracted new visitors or the same people came more often."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Δεν είναι … σαφές identifies what remains uncertain. Keep the count of visits distinct from the distinct people reached.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which inference is still open?",
+            "choices": [
+              "Whether more visits were counted.",
+              "Whether different people began visiting.",
+              "Whether there was any change."
+            ],
+            "answer": 1,
+            "explanation": "The paragraph gives a rise in visits and leaves their composition open."
+          },
+          "practice": "Write a short, qualified summary and propose a way to separate the two explanations."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "C1",
+      "lessons": [
+        {
+          "id": "path-practice-preserve-attribution",
+          "name": "Keep claims attached to their sources",
+          "summary": "Distinguish information in a record from a person’s observation.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Οι διοργανωτές κατέγραψαν περισσότερα βιβλία που ανταλλάχθηκαν αυτή τη φορά. Δεν μέτρησαν όσους ήρθαν μόνο για να κοιτάξουν.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Μια εθελόντρια λέει ότι η νέα αίθουσα ήταν πιο εύκολο να βρεθεί, αλλά κάποιοι επισκέπτες δεν μπορούσαν να διαβάσουν την πινακίδα. Προτείνει μια πιο σαφή πινακίδα την επόμενη φορά.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Trace each claim to the organizers or the volunteer. Identify where the language formally introduces reported speech or uses a phrase equivalent to “according to.”",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Μόνο limits the reason for coming, and κάποιοι limits the volunteer’s observation to some visitors.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which claim is attributed to the volunteer?",
+            "choices": [
+              "Some visitors could not read the sign.",
+              "More books were exchanged.",
+              "Visitors who only looked were omitted from the count."
+            ],
+            "answer": 0,
+            "explanation": "The second source gives the volunteer’s observations. The organizers provide the count and its limit."
+          },
+          "practice": "Write a two-sentence briefing with a distinct attribution for each source. Then rewrite it as an email without changing who said what."
+        },
+        {
+          "id": "path-practice-detect-an-inference-gap",
+          "name": "Detect a gap between evidence and a claim",
+          "summary": "Identify the evidence required to say whether more people attended.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Οι διοργανωτές κατέγραψαν περισσότερα βιβλία που ανταλλάχθηκαν αυτή τη φορά. Δεν μέτρησαν όσους ήρθαν μόνο για να κοιτάξουν.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Μια εθελόντρια λέει ότι η νέα αίθουσα ήταν πιο εύκολο να βρεθεί, αλλά κάποιοι επισκέπτες δεν μπορούσαν να διαβάσουν την πινακίδα. Προτείνει μια πιο σαφή πινακίδα την επόμενη φορά.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Separate the unit being counted from the population being discussed. Decide whether both the count and the testimony answer the question of overall attendance.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Μόνο limits the reason for coming, and κάποιοι limits the volunteer’s observation to some visitors.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What can the sources establish about overall attendance?",
+            "choices": [
+              "They show that every visitor exchanged a book.",
+              "They prove that fewer people came than before.",
+              "They give no complete attendance count."
+            ],
+            "answer": 2,
+            "explanation": "The count covers exchanged books, and the volunteer reports a problem with the sign. Neither gives total attendance."
+          },
+          "practice": "Draft a brief note that gives a supported result, an uncertain finding, and the evidence you would need to resolve it."
+        },
+        {
+          "id": "path-practice-edit-an-overstated-headline",
+          "name": "Edit an overstated headline",
+          "summary": "Make a headline accurate without burying the main result.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Οι διοργανωτές κατέγραψαν περισσότερα βιβλία που ανταλλάχθηκαν αυτή τη φορά. Δεν μέτρησαν όσους ήρθαν μόνο για να κοιτάξουν.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Test the headline “Record visitor turnout at the library” against the report. Look for the comparative phrase and the category it describes.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Μόνο limits the reason for coming, and κάποιοι limits the volunteer’s observation to some visitors.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which rewrite keeps the reported comparison?",
+            "choices": [
+              "All library visitors took part",
+              "No attendance changes this time",
+              "More books exchanged at the library event"
+            ],
+            "answer": 2,
+            "explanation": "The original comparison is between numbers of exchanged books. The headline can state that clearly without claiming a turnout record."
+          },
+          "practice": "Write an accurate headline and a one-sentence caption that identifies the count’s limitation. Then make a version suitable for the organizers’ newsletter."
+        },
+        {
+          "id": "path-practice-translate-scope-with-care",
+          "name": "Translate who is included and excluded",
+          "summary": "Preserve a quantifier and a restriction in a careful paraphrase.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Οι διοργανωτές κατέγραψαν περισσότερα βιβλία που ανταλλάχθηκαν αυτή τη φορά. Δεν μέτρησαν όσους ήρθαν μόνο για να κοιτάξουν.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Μια εθελόντρια λέει ότι η νέα αίθουσα ήταν πιο εύκολο να βρεθεί, αλλά κάποιοι επισκέπτες δεν μπορούσαν να διαβάσουν την πινακίδα. Προτείνει μια πιο σαφή πινακίδα την επόμενη φορά.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Find the parts corresponding to “some visitors” and “only came to look.” Compare their effects before and after you change phrasing.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Μόνο limits the reason for coming, and κάποιοι limits the volunteer’s observation to some visitors.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which change would materially alter the first account?",
+            "choices": [
+              "Using a close synonym for “recorded.”",
+              "Naming the organizers in the first sentence.",
+              "Replacing “people who only came to look” with “everyone who looked.”"
+            ],
+            "answer": 2,
+            "explanation": "People may both look and exchange books. The word “only” limits the excluded group to people who came just to look."
+          },
+          "practice": "Write two paraphrases, one in the course language and one in English. Mark which words preserve the quantifier and the excluded group in each."
+        }
+      ]
+    },
+    {
+      "title": "Proficiency",
+      "level": "C2",
+      "lessons": [
+        {
+          "id": "path-mediate-a-greek-opening-debate",
+          "name": "Mediate a debate about a public collection",
+          "summary": "Relate effective access to procedural and staffing constraints.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Οι ερευνητές υποστηρίζουν ότι οι περισσότερες διαθέσιμες ώρες βοηθούν μόνο αν οι επισκέπτες μπορούν να κλείσουν θέση χωρίς να γνωρίζουν ήδη τη διαδικασία. Προτείνουν σαφείς οδηγίες στην είσοδο.",
+                  "Researchers argue that more hours help only if visitors can book without already knowing the procedure. They propose clear instructions at the entrance."
+                ],
+                [
+                  "Η διεύθυνση δεν αποκλείει την αλλαγή της διαδικασίας, υπό τον όρο ότι το προσωπικό θα μπορεί να βοηθά τους νέους επισκέπτες. Οι οδηγίες πρέπει να δοκιμαστούν πριν θεωρηθεί ότι έχουν λύσει το πρόβλημα.",
+                  "Management does not rule out changing the process, provided staff can help new visitors. Instructions should be tested before they are deemed to have solved the problem."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Μόνο αν and υπό τον όρο ότι each limit a different claim. Preserve directions and staffing as complementary means rather than treating a policy statement as evidence of results.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which synthesis fits both accounts?",
+            "choices": [
+              "Open longer without changing anything else.",
+              "Test clearer instructions and staff support before concluding access improved.",
+              "Assume written instructions guarantee access."
+            ],
+            "answer": 1,
+            "explanation": "Both sources want a usable process and the second requires testing."
+          },
+          "practice": "Write a formal note for managers and a short visitor announcement preserving what help is available and what remains under trial."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "C2",
+      "lessons": [
+        {
+          "id": "path-practice-synthesize-a-decision-note",
+          "name": "Synthesize evidence for a decision",
+          "summary": "Write a recommendation with sources, limits, and a follow-up measure.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Οι διοργανωτές κατέγραψαν περισσότερα βιβλία που ανταλλάχθηκαν αυτή τη φορά. Δεν μέτρησαν όσους ήρθαν μόνο για να κοιτάξουν.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Μια εθελόντρια λέει ότι η νέα αίθουσα ήταν πιο εύκολο να βρεθεί, αλλά κάποιοι επισκέπτες δεν μπορούσαν να διαβάσουν την πινακίδα. Προτείνει μια πιο σαφή πινακίδα την επόμενη φορά.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Start with what the count establishes, add the volunteer’s observations separately, then recommend a test. Make clear which decision can be taken before the next event and what would need later evidence.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Μόνο limits the reason for coming, and κάποιοι limits the volunteer’s observation to some visitors.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which brief supports a decision while respecting both sources?",
+            "choices": [
+              "Attendance rose because the new room was universally easier to find.",
+              "More books were exchanged. Test clearer signs and count arrivals separately next time.",
+              "The exchange failed because nobody could read the sign."
+            ],
+            "answer": 1,
+            "explanation": "A limited test can respond to the feedback. Counting arrivals separately would answer the attendance question."
+          },
+          "practice": "Write a decision note of 100–150 words for organizers. Include two pieces of evidence, one unresolved question, and one test with a success criterion."
+        },
+        {
+          "id": "path-practice-write-for-two-audiences",
+          "name": "Write for two audiences from the same record",
+          "summary": "Adapt register and detail while keeping the findings consistent.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Οι διοργανωτές κατέγραψαν περισσότερα βιβλία που ανταλλάχθηκαν αυτή τη φορά. Δεν μέτρησαν όσους ήρθαν μόνο για να κοιτάξουν.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Μια εθελόντρια λέει ότι η νέα αίθουσα ήταν πιο εύκολο να βρεθεί, αλλά κάποιοι επισκέπτες δεν μπορούσαν να διαβάσουν την πινακίδα. Προτείνει μια πιο σαφή πινακίδα την επόμενη φορά.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Write separately for the event committee and for future visitors. The committee needs the evidence and its limits. Visitors need an action they can take or an expectation they can rely on.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Μόνο limits the reason for coming, and κάποιοι limits the volunteer’s observation to some visitors.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which point can appear accurately in both versions?",
+            "choices": [
+              "The team received a suggestion for a clearer sign.",
+              "The new sign has already been installed.",
+              "The report proves every visitor found the room."
+            ],
+            "answer": 0,
+            "explanation": "A clearer sign is proposed. Neither passage says it has been installed or confirms every visitor’s experience."
+          },
+          "practice": "Draft a formal committee note and a public message. Compare them line by line to check that every statement about what has happened remains consistent."
+        },
+        {
+          "id": "path-practice-revise-a-misleading-summary",
+          "name": "Revise a misleading summary",
+          "summary": "Edit a short summary that overstates both the numbers and the feedback.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Οι διοργανωτές κατέγραψαν περισσότερα βιβλία που ανταλλάχθηκαν αυτή τη φορά. Δεν μέτρησαν όσους ήρθαν μόνο για να κοιτάξουν.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Μια εθελόντρια λέει ότι η νέα αίθουσα ήταν πιο εύκολο να βρεθεί, αλλά κάποιοι επισκέπτες δεν μπορούσαν να διαβάσουν την πινακίδα. Προτείνει μια πιο σαφή πινακίδα την επόμενη φορά.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Review this draft: “More people came, and everyone found the room easily.” Identify the two changes of scope, then determine which details can be retained in a translation.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Μόνο limits the reason for coming, and κάποιοι limits the volunteer’s observation to some visitors.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What are the two overstatements?",
+            "choices": [
+              "The draft converts books into people and a volunteer’s observation into a claim about everyone.",
+              "It gives too much detail about the weather and the start time.",
+              "It repeats the exact units and attribution of both sources."
+            ],
+            "answer": 0,
+            "explanation": "Neither passage supplies those broad visitor claims. The counts and the feedback should remain distinct."
+          },
+          "practice": "Rewrite the two claims as an accurate brief. Add a translator’s note explaining exactly which words in your draft make the scope clear."
+        },
+        {
+          "id": "path-practice-mediate-a-review-meeting",
+          "name": "Mediate a review meeting",
+          "summary": "Design questions that let different participants test the same proposal.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "Οι διοργανωτές κατέγραψαν περισσότερα βιβλία που ανταλλάχθηκαν αυτή τη φορά. Δεν μέτρησαν όσους ήρθαν μόνο για να κοιτάξουν.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "Μια εθελόντρια λέει ότι η νέα αίθουσα ήταν πιο εύκολο να βρεθεί, αλλά κάποιοι επισκέπτες δεν μπορούσαν να διαβάσουν την πινακίδα. Προτείνει μια πιο σαφή πινακίδα την επόμενη φορά.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Give the organizers and the volunteer each one question tied to what they observed. Then add an open question for visitors whose experiences may be missing from both accounts.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Μόνο limits the reason for coming, and κάποιοι limits the volunteer’s observation to some visitors.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which question would fill an important gap?",
+            "choices": [
+              "What made it difficult to find or use the room, even if you did not exchange a book?",
+              "Why did everyone prefer the room?",
+              "How many signs did all visitors read correctly?"
+            ],
+            "answer": 0,
+            "explanation": "The open question can capture barriers without assuming respondents liked the room or successfully read the sign."
+          },
+          "practice": "Write a meeting agenda with three questions, a neutral opening summary, and one condition for recommending a permanent change."
+        }
+      ]
+    }
+  ],
+  "study": [
+    {
+      "id": "guide-greek-guide-to-reading-a-notice",
+      "title": "Read a short notice in Modern Greek",
+      "summary": "Find the time, place, and exception before checking the full translation.",
+      "minutes": 5,
+      "lesson": "path-practice-read-a-changed-venue",
+      "sections": [
+        [
+          "Find the detail you came for",
+          "Hide the English line below and skim the notice. Write the time and destination as separate notes. Underline the phrase that explains why the other meeting spot is closed."
+        ],
+        [
+          "Notice to annotate",
+          "The book exchange will take place at eleven at the library. The outdoor meeting place is closed because of the rain.",
+          "Η ανταλλαγή βιβλίων θα γίνει στις έντεκα στη βιβλιοθήκη. Ο υπαίθριος χώρος συνάντησης είναι κλειστός λόγω της βροχής."
+        ],
+        [
+          "Check one word in context",
+          "Look up “βιβλιοθήκη” and compare its entry with the way it appears in the notice. Record the complete place phrase. If the form differs, copy both forms onto the same card."
+        ],
+        [
+          "Test yourself with a new plan",
+          "Change the hour and the place. Write your own notice and give it to a partner. Ask them when and where to go and which place to avoid. Check whether they can answer without translating everything."
+        ]
+      ]
+    },
+    {
+      "id": "guide-greek-guide-to-giving-a-useful-reply",
+      "title": "Write a useful reply in Modern Greek",
+      "summary": "Practice answering a request while preserving its timing and practical details.",
+      "minutes": 5,
+      "lesson": "path-practice-ask-about-a-late-arrival",
+      "sections": [
+        [
+          "Read the visitor’s message",
+          "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?",
+          "Μπορώ να έρθω στις έντεκα, αλλά ο φίλος μου θα φτάσει αργότερα. Μπορούμε να αφήσουμε τα βιβλία μας στην υποδοχή μετά την ανταλλαγή;"
+        ],
+        [
+          "Split the message into two jobs",
+          "Circle what the visitor has already told you about the two arrivals. Underline the question about leaving books. Read it as a request for permission. Plan a reply that directly answers it."
+        ],
+        [
+          "Change how you address the reader",
+          "Write an affirmative response to a friend and a polite refusal from the front desk. Give a brief reason and an alternative in the refusal. Keep the timing consistent in both answers."
+        ],
+        [
+          "Check with a new reader",
+          "Remove the original message and give someone just your reply. Ask them what action they should take. If their answer is uncertain, revise the instruction or the time reference."
+        ]
+      ]
+    },
+    {
+      "id": "guide-greek-guide-to-verb-retrieval",
+      "title": "Retrieve verb forms in Modern Greek",
+      "summary": "Learn a contrast from the trainer, then use both forms in short sentences.",
+      "minutes": 5,
+      "lesson": "path-practice-contrast-two-verb-forms",
+      "sections": [
+        [
+          "Start with a single verb",
+          "Filter the trainer to “είμαι.” Begin with “εσύ (present),” then switch to “αυτός / αυτή (present).” Read the full prompt each time. Say who or what the form represents before answering."
+        ],
+        [
+          "Put the forms side by side",
+          "Use “είσαι” for “είμαι” in the first prompt and “είναι” for “είμαι” in the second. Underline the part that changes. If the main verb stays the same, identify the subject, marker, or auxiliary that supplies the difference."
+        ],
+        [
+          "Try the contrast in context",
+          "Write two short sentences that make the contrast useful. Ask someone to read one English gloss and try to say or write the course-language version from memory. Check it against the trainer before switching verbs."
+        ]
+      ]
+    },
+    {
+      "id": "guide-greek-guide-to-summarizing-evidence",
+      "title": "Summarize two sources in Modern Greek",
+      "summary": "Write a short summary that keeps a count, an observation, and an open question distinct.",
+      "minutes": 5,
+      "lesson": "path-practice-synthesize-a-decision-note",
+      "sections": [
+        [
+          "What the organizers recorded",
+          "The organizers recorded more books exchanged this time. They did not count the people who came just to look.",
+          "Οι διοργανωτές κατέγραψαν περισσότερα βιβλία που ανταλλάχθηκαν αυτή τη φορά. Δεν μέτρησαν όσους ήρθαν μόνο για να κοιτάξουν."
+        ],
+        [
+          "What the volunteer observed",
+          "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time.",
+          "Μια εθελόντρια λέει ότι η νέα αίθουσα ήταν πιο εύκολο να βρεθεί, αλλά κάποιοι επισκέπτες δεν μπορούσαν να διαβάσουν την πινακίδα. Προτείνει μια πιο σαφή πινακίδα την επόμενη φορά."
+        ],
+        [
+          "Name the thing being counted",
+          "Write the unit of the first account and identify the group that was omitted. In a second column record the volunteer’s observations and suggestion. Mark which details can be attributed to one source only."
+        ],
+        [
+          "Write for someone deciding what to do",
+          "Draft two sentences that report the findings and one that recommends a reversible test. Keep the suggestion for a clearer sign distinct from what has already happened. Give one question for people who were left out of the records."
+        ]
+      ]
+    }
+  ],
+  "trainer": {
+    "language": "el",
+    "subjectLabels": {
+      "1": ""
+    },
+    "formLabels": {
+      "second": "εσύ (present)",
+      "third": "αυτός / αυτή (present)"
+    },
+    "characters": [
+      "α",
+      "ά",
+      "β",
+      "γ",
+      "δ",
+      "ε",
+      "έ",
+      "ζ",
+      "ι",
+      "ί",
+      "κ",
+      "λ",
+      "ν",
+      "π",
+      "ρ",
+      "σ",
+      "ς",
+      "τ",
+      "φ",
+      "χ",
+      "ω",
+      "ώ"
+    ],
+    "verbs": [
+      {
+        "infinitive": "είμαι",
+        "conjugations": {
+          "second": {
+            "1": "είσαι"
+          },
+          "third": {
+            "1": "είναι"
+          }
+        }
+      },
+      {
+        "infinitive": "έχω",
+        "conjugations": {
+          "second": {
+            "1": "έχεις"
+          },
+          "third": {
+            "1": "έχει"
+          }
+        }
+      },
+      {
+        "infinitive": "κάνω",
+        "conjugations": {
+          "second": {
+            "1": "κάνεις"
+          },
+          "third": {
+            "1": "κάνει"
+          }
+        }
+      },
+      {
+        "infinitive": "γράφω",
+        "conjugations": {
+          "second": {
+            "1": "γράφεις"
+          },
+          "third": {
+            "1": "γράφει"
+          }
+        }
+      },
+      {
+        "infinitive": "διαβάζω",
+        "conjugations": {
+          "second": {
+            "1": "διαβάζεις"
+          },
+          "third": {
+            "1": "διαβάζει"
+          }
+        }
+      },
+      {
+        "infinitive": "βλέπω",
+        "conjugations": {
+          "second": {
+            "1": "βλέπεις"
+          },
+          "third": {
+            "1": "βλέπει"
+          }
+        }
+      },
+      {
+        "infinitive": "πίνω",
+        "conjugations": {
+          "second": {
+            "1": "πίνεις"
+          },
+          "third": {
+            "1": "πίνει"
+          }
+        }
+      },
+      {
+        "infinitive": "τρώω",
+        "conjugations": {
+          "second": {
+            "1": "τρως"
+          },
+          "third": {
+            "1": "τρώει"
+          }
+        }
+      }
+    ],
+    "onScreenKeyboard": true,
+    "description": "Enter the Modern Greek present form. Use the written stress accent where the form needs one."
+  }
+}

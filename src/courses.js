@@ -1,3 +1,5 @@
+import { catalog, populateCourse, pathQuestions } from './library.js';
+
 export const courses = {
   es: {
     name: 'Spanish', flag: 'es', locale: 'es-ES',
@@ -84,20 +86,36 @@ const cloze = {
 // IDs are stored with progress. Keep existing unit and lesson positions stable when editing the course.
 for (const [code, course] of Object.entries(courses)) {
   course.units = course.units.map(([title, description, lessons], unit) => ({
-    title, description,
+    title, description, level: 'A1',
     lessons: lessons.map(([name, icon, phrases], lesson) => ({
-      id: '' + (unit + 1) + '-' + (lesson + 1), name, icon,
+      level: 'A1', id: '' + (unit + 1) + '-' + (lesson + 1), name, icon,
       phrases: (phrases || [lessons[0][2][0], lessons[1][2][2], lessons[2][2][0], lessons[2][2][2]]).map((phrase) => phrase.split('|')),
       cloze: cloze[code][unit * lessons.length + lesson],
     })),
   }));
 }
 
+for (const [code, metadata] of Object.entries(catalog)) {
+  courses[code] = { ...metadata, ...courses[code], flag: metadata.flag };
+}
+
+export async function loadCourse(code) {
+  if (typeof code !== 'string' || !Object.hasOwn(courses, code)) return;
+  const course = courses[code];
+  if (!course.trainer) await populateCourse(code, course);
+  return course;
+}
+
+export function isCorrect(question, input) {
+  return question.exact ? question.answer === input : normalize(question.answer) === normalize(input);
+}
+
 export function getLessons(course) {
-  return course.units.flatMap((unit) => unit.lessons);
+  return (course.units || []).flatMap((unit) => unit.lessons);
 }
 
 export function makeQuestions(lesson, review, questionSet = 2) {
+  if (lesson.check) return pathQuestions(lesson, review);
   // Question set 1 keeps compatibility with older clients. Set 2 ends with the lesson's cloze exercise.
   return lesson.phrases.map(([phrase, meaning], index) => {
     if (index === 3 && questionSet === 2) {

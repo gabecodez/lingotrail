@@ -59,6 +59,20 @@ function fox(ctx) {
 }
 
 function scene(ctx) {
+  // The mountains and pines sit behind the original trail characters.
+  shape(ctx, 'M239 10 a20 20 0 1 0 .1 0Z', '#f4d38b', null);
+  shape(ctx, 'M12 119 L76 57 Q80 52 84 57 L107 75 L147 25 Q152 18 158 26 L215 94 L249 66 L291 119Z', '#cad6b5', null);
+  shape(ctx, 'M124 54 L147 25 Q152 18 158 26 L182 55 L163 44 L156 55 L145 40 L137 51Z', '#fff8dc', null);
+  shape(ctx, 'M9 128 Q81 64 153 96 Q219 113 287 87 L290 129Z', '#aabc92', null);
+  for (const [x, y, scale] of [[21, 124, .65], [35, 119, .94], [259, 110, .78], [276, 114, 1.18]]) {
+    ctx.save();
+    ctx.translate(x, y);
+    ctx.scale(scale, scale);
+    shape(ctx, 'M-2 2 V-14 H2 V2Z', '#796348', null);
+    shape(ctx, 'M0 -45 L-10 -25 L-6 -26 L-14 -12 L-9 -13 L-15 -5 Q0 -1 15 -5 L9 -13 L14 -12 L6 -26 L10 -25Z', scale > .8 ? '#577656' : '#829766', null);
+    shape(ctx, 'M0 -34 V-5 M0 -18 L5 -22 M0 -13 L-7 -18', null, '#3e6045', 1.2);
+    ctx.restore();
+  }
   shape(ctx, 'M9 129 Q37 101 81 105 T160 106 Q220 115 286 102 L293 149 Q239 150 184 156 T71 153 Q32 151 9 141Z', '#d9dbab', null);
   shape(ctx, 'M12 133 Q58 125 114 132 T231 136 L288 129 M159 149 Q186 147 205 146 M39 144 l34 1', null, '#a8af78', 1.1);
   shape(ctx, 'M211 105 L216 38 L222 37 L219 105Z', '#b48c4c', ink, 1.5);

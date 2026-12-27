@@ -1,0 +1,1539 @@
+{
+  "units": [
+    {
+      "title": "Foundations",
+      "level": "A1",
+      "lessons": [
+        {
+          "id": "path-introductions",
+          "name": "Say hello in Zürich German",
+          "summary": "Choose a greeting for a familiar or polite introduction.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Hoi is familiar. Grüezi is common in a polite encounter. For introductions, learn ich bi for “I am” and du bisch for the familiar “you are.”",
+              "examples": [
+                [
+                  "Hoi, ich bi d’ Noemi.",
+                  "Hi, I’m Noemi."
+                ],
+                [
+                  "Grüezi mitenand!",
+                  "Hello, everyone!"
+                ],
+                [
+                  "Ich chume vo Züri.",
+                  "I come from Zürich."
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which is a polite group greeting?",
+            "choices": [
+              "Hoi, ich bi d’ Noemi.",
+              "Grüezi mitenand!",
+              "Ich chume vo Züri."
+            ],
+            "answer": 1,
+            "explanation": "Mitenand addresses the group."
+          },
+          "practice": "Introduce yourself and try both a familiar and a polite greeting."
+        },
+        {
+          "id": "path-go-and-come",
+          "name": "Ask whether someone is coming",
+          "summary": "Use chunsch, gang, and common subject omission.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Wänn chunsch? means “When are you coming?” The subject du can be left unstated in this question. Ich gang is a common form of “I go.”",
+              "examples": [
+                [
+                  "Wänn chunsch?",
+                  "When are you coming?"
+                ],
+                [
+                  "Ich gang hei.",
+                  "I’m going home."
+                ],
+                [
+                  "Chunsch au?",
+                  "Are you coming too?"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which asks “When are you coming?”",
+            "choices": [
+              "Ich gang hei.",
+              "Chunsch au?",
+              "Wänn chunsch?"
+            ],
+            "answer": 2,
+            "explanation": "Wänn asks about the time."
+          },
+          "practice": "Ask when a friend is coming and say that you are going home."
+        },
+        {
+          "id": "path-negation-and-past",
+          "name": "Recognize nöd and gsi",
+          "summary": "Recognize a frequent negative and a common past form.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Nöd means “not” in this Zürich model. Gsi is the participle of sii (“to be”). Ich bi … gsi expresses “I was” or “I have been” in context.",
+              "examples": [
+                [
+                  "Ich bi nöd dehei.",
+                  "I’m not at home."
+                ],
+                [
+                  "Ich bi geschter i Züri gsi.",
+                  "I was in Zürich yesterday."
+                ],
+                [
+                  "Mir sind nöd det gsi.",
+                  "We weren’t there."
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which word makes “Ich bi nöd dehei” negative?",
+            "choices": [
+              "dehei",
+              "bi",
+              "nöd"
+            ],
+            "answer": 2,
+            "explanation": "Nöd negates the statement."
+          },
+          "practice": "Say where you were yesterday and where you are now."
+        },
+        {
+          "id": "path-ask-with-ha-and-haesch",
+          "name": "Ask whether someone has time",
+          "summary": "Pair ich ha with du häsch and recognize an omitted subject.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Ich ha means “I have,” and du häsch means “you have” in this Zürich model. In Häsch Ziit?, the familiar subject is understood. Kei means “no” before a noun in expressions such as kei Ziit.",
+              "examples": [
+                [
+                  "Ich ha Ziit.",
+                  "I have time."
+                ],
+                [
+                  "Häsch Ziit?",
+                  "Do you have time?"
+                ],
+                [
+                  "Ich ha kei Ziit.",
+                  "I don’t have time."
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which line asks if the listener has time?",
+            "choices": [
+              "Ich ha Ziit.",
+              "Häsch Ziit?",
+              "Ich ha kei Ziit."
+            ],
+            "answer": 1,
+            "explanation": "Häsch addresses the familiar listener."
+          },
+          "practice": "Ask a partner about their time and give one positive and one negative answer."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "A1",
+      "lessons": [
+        {
+          "id": "path-practice-pack-three-everyday-items",
+          "name": "Recognize everyday items",
+          "summary": "Match common words to objects you could carry or use today.",
+          "sections": [
+            {
+              "title": "Vocabulary in this task",
+              "text": "Say each word while picturing its object. Look for accent marks or script features that let you recognize the word again. When there are alternatives, pick one for speaking practice.",
+              "examples": [
+                [
+                  "Buech",
+                  "book"
+                ],
+                [
+                  "Brot",
+                  "bread"
+                ],
+                [
+                  "Wasser",
+                  "water"
+                ],
+                [
+                  "Ässe",
+                  "food"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which entry names bread?",
+            "choices": [
+              "Brot",
+              "Buech",
+              "Wasser",
+              "Ässe"
+            ],
+            "answer": 0,
+            "explanation": "In this set, Brot corresponds to “bread.”"
+          },
+          "practice": "List three items for a study break, then recall each word from the English name. Use the dictionary to check its spelling."
+        }
+      ]
+    },
+    {
+      "title": "Elementary",
+      "level": "A2",
+      "lessons": [
+        {
+          "id": "path-read-a-zurich-meeting-text",
+          "name": "Read a Zürich meeting text",
+          "summary": "Find a meeting place and an alternate time.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Mir träffed eus am Baanhof. Ich bi um föifi det. Falls das nöd gaht, chume-n-i spöter.",
+                  "We’ll meet at the station. I’ll be there at five. If that doesn’t work, I’ll come later."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Eus means “us” here. Falls sets up the alternative. Spellings of Baanhof and forms with linking sounds vary.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which meeting point is named?",
+            "choices": [
+              "The station",
+              "A school",
+              "The speaker’s home"
+            ],
+            "answer": 0,
+            "explanation": "Am Baanhof names the station."
+          },
+          "practice": "Write a reply giving a workable time."
+        },
+        {
+          "id": "path-confirm-swiss-german-time",
+          "name": "Confirm a half-hour meeting time",
+          "summary": "Read halbi nüni and copy the correct time into a reply.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Mir träffed eus um halbi nüni vor em Baanhof. Wenn das z’früeh isch, chume-n-i um nüni.",
+                  "We’ll meet at half past eight in front of the station. If that is too early, I’ll come at nine."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Halbi nüni names the halfway point toward nine, which is 8:30. Um nüni is the fallback at nine exactly.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "When is the first proposed meeting?",
+            "choices": [
+              "8:30",
+              "9:00",
+              "9:30"
+            ],
+            "answer": 0,
+            "explanation": "Halbi nüni is half an hour before nine."
+          },
+          "practice": "Write a brief confirmation using digits and then words for the agreed time."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "A2",
+      "lessons": [
+        {
+          "id": "path-practice-look-up-a-venue",
+          "name": "Find the right place on a notice",
+          "summary": "Tell public buildings apart and choose the right term for a destination.",
+          "sections": [
+            {
+              "title": "Vocabulary in this task",
+              "text": "Compare the meanings before you turn the nouns into destination phrases. If a form changes in a sentence, write that form next to the dictionary form.",
+              "examples": [
+                [
+                  "Bibliothek",
+                  "library"
+                ],
+                [
+                  "Schuel",
+                  "school"
+                ],
+                [
+                  "Märt",
+                  "market"
+                ],
+                [
+                  "Huus",
+                  "house"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which entry is the right destination for borrowing a book?",
+            "choices": [
+              "Schuel",
+              "Märt",
+              "Bibliothek",
+              "Huus"
+            ],
+            "answer": 2,
+            "explanation": "In this set, Bibliothek corresponds to “library.”"
+          },
+          "practice": "Make two short notices for the same event in different places. Give a place and time in each. Then give a friend only one notice and ask them to identify the destination."
+        },
+        {
+          "id": "path-practice-read-a-changed-venue",
+          "name": "Find the time and the new venue",
+          "summary": "Read a short notice and locate its time, place, and the reason for a closure.",
+          "sections": [
+            {
+              "title": "Event notice",
+              "text": "",
+              "examples": [
+                [
+                  "De Büechertusch isch am Elfi i de Bibliothek. De Träffpunkt dusse isch wäge em Räge zue.",
+                  "The book exchange will take place at eleven at the library. The outdoor meeting place is closed because of the rain."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Copy the time and the destination from the first sentence. Use the second sentence to identify the place to avoid and the reason it is unavailable.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Am Elfi is the time and wäge em Räge is the reason in these Zürich-area model spellings.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Where and when should a visitor arrive?",
+            "choices": [
+              "Outside at eleven",
+              "At the library at eleven",
+              "At the library in the evening"
+            ],
+            "answer": 1,
+            "explanation": "The first sentence gives eleven at the library. The second sentence rules out the outdoor meeting spot."
+          },
+          "practice": "Write a one-line reminder. Then move the event to the afternoon and change its location. Keep the two versions as separate messages."
+        },
+        {
+          "id": "path-practice-ask-about-a-late-arrival",
+          "name": "Ask a practical follow-up question",
+          "summary": "Pick out a yes/no request in a short message about plans.",
+          "sections": [
+            {
+              "title": "Visitor message",
+              "text": "",
+              "examples": [
+                [
+                  "Ich cha am Elfi choo, aber min Fründ chunnt spöter. Chönd mer üsi Büecher nach em Tusch am Schalter abgäh?",
+                  "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Find the two arrival times before you read the request. Read the question separately and find the action the writer wants permission to take.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What permission does the writer ask for?",
+            "choices": [
+              "To move the event outside",
+              "To leave books at the desk after the exchange",
+              "To delay the start until the friend arrives"
+            ],
+            "answer": 1,
+            "explanation": "The writer’s friend will arrive later, and the question asks what can happen to their books after the event."
+          },
+          "practice": "Keep the opening sentence. Ask whether your friend can pick up a book at the desk instead. Give one affirmative reply and one polite refusal."
+        }
+      ]
+    },
+    {
+      "title": "Intermediate",
+      "level": "B1",
+      "lessons": [
+        {
+          "id": "path-retell-a-tram-delay",
+          "name": "Retell a tram delay",
+          "summary": "Use a past event and give the next action.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "S Tram isch nöd cho. Drum bin ich bis zum Baanhof gloffe. Vo det ha-n-i dir gschribe.",
+                  "The tram didn’t come. So I walked to the station. From there I wrote to you."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Drum connects cause and result. Notice isch … cho, bin … gloffe, and ha … gschribe as whole past constructions.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Why did the speaker walk?",
+            "choices": [
+              "The tram didn’t come.",
+              "The station was closed.",
+              "They lost their phone."
+            ],
+            "answer": 0,
+            "explanation": "Drum links the walk to the missed tram."
+          },
+          "practice": "Describe a missed connection in a voice-note style and use drum once."
+        },
+        {
+          "id": "path-follow-going-to-do-something",
+          "name": "Understand a doubled motion verb",
+          "summary": "Read gang go and chunsch cho with an activity.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Ich gang go poschte. Chunsch nachhär cho ässe? Ich ha nach dem Poschte Ziit zum Choche.",
+                  "I’m going shopping. Are you coming to eat afterward? I have time to cook after shopping."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "In gang go poschte, go introduces the activity attached to gaa. In chunsch cho ässe, cho similarly introduces what the visitor comes to do. These links occur in Swiss German motion constructions.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What is the speaker asking the other person to come and do?",
+            "choices": [
+              "Shop",
+              "Eat",
+              "Cook"
+            ],
+            "answer": 1,
+            "explanation": "Cho ässe states the invited activity."
+          },
+          "practice": "Write a two-part invitation with one errand you will do first and one activity someone can come and share."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "B1",
+      "lessons": [
+        {
+          "id": "path-practice-retell-a-changed-plan",
+          "name": "Retell a change of plans",
+          "summary": "Connect a reason, a new arrangement, and a visitor’s next step.",
+          "sections": [
+            {
+              "title": "Event notice",
+              "text": "",
+              "examples": [
+                [
+                  "De Büechertusch isch am Elfi i de Bibliothek. De Träffpunkt dusse isch wäge em Räge zue.",
+                  "The book exchange will take place at eleven at the library. The outdoor meeting place is closed because of the rain."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Visitor message",
+              "text": "",
+              "examples": [
+                [
+                  "Ich cha am Elfi choo, aber min Fründ chunnt spöter. Chönd mer üsi Büecher nach em Tusch am Schalter abgäh?",
+                  "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Arrange the facts in order. Start with the outdoor spot becoming unavailable, move to the library arrangement, then add what the visitor needs to find out.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Am Elfi is the time and wäge em Räge is the reason in these Zürich-area model spellings.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which sequence preserves the two sources?",
+            "choices": [
+              "Rain closes the outdoor spot, the exchange is at the library, and a visitor asks about a late drop-off.",
+              "The drop-off is rejected, causing the site to move outside.",
+              "The friend arrives first and decides to close the library."
+            ],
+            "answer": 0,
+            "explanation": "The notice explains the venue and the visitor adds a practical question. Neither announces an answer to that question."
+          },
+          "practice": "Retell the change in three sentences, keeping the reason and the unresolved question. Then add a fourth sentence describing what you would do next."
+        },
+        {
+          "id": "path-practice-answer-with-an-alternative",
+          "name": "Offer an alternative in a reply",
+          "summary": "Write a practical response that acknowledges a difficulty and gives a next step.",
+          "sections": [
+            {
+              "title": "Visitor message",
+              "text": "",
+              "examples": [
+                [
+                  "Ich cha am Elfi choo, aber min Fründ chunnt spöter. Chönd mer üsi Büecher nach em Tusch am Schalter abgäh?",
+                  "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Separate what you can confirm from what you need to propose. As a writing exercise, assume the desk closes after the exchange and a volunteer can meet the friend at the door.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Given the exercise assumptions, which reply is most helpful?",
+            "choices": [
+              "Yes, the desk is open all day.",
+              "Thanks for letting us know.",
+              "The desk will be closed, so ask the friend to meet a volunteer at the door."
+            ],
+            "answer": 2,
+            "explanation": "This reply answers the request, explains the limit, and offers the available alternative."
+          },
+          "practice": "Write the reply in the course language. Then make a second version in which the visitor is allowed to leave the books but needs to label them."
+        },
+        {
+          "id": "path-practice-recount-results-with-a-limit",
+          "name": "Report what happened and name the limit",
+          "summary": "Use a contrast to distinguish a recorded result from a missing observation.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "D’Organisatore händ das Mal meh tuschti Büecher erfasst. D’Lüüt, wo nur zum Luege cho sind, händ si nöd zellt.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Underline the result in the first sentence and the exclusion in the second. Write two connected clauses that give both facts.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "The relative marker wo introduces the group that came just to look. Nöd marks the negative.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which contrast is supported?",
+            "choices": [
+              "Fewer books were exchanged, but visits increased.",
+              "More people arrived, so more books were counted.",
+              "More books were exchanged, but people who only looked were omitted from the count."
+            ],
+            "answer": 2,
+            "explanation": "The unit of the recorded result is books. This source also names a group missing from the record."
+          },
+          "practice": "Tell a friend what the organizers found. Use “but” or another natural contrast marker to name the excluded group."
+        }
+      ]
+    },
+    {
+      "title": "Upper intermediate",
+      "level": "B2",
+      "lessons": [
+        {
+          "id": "path-negotiate-a-group-plan",
+          "name": "Negotiate a group plan",
+          "summary": "Address a drawback while suggesting a practical test.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Am Samschtig wär de Ruum grösser, aber e paar chönd dänn nöd. Mir chönnted d’ Lüüt zerscht frage und nachhär entscheide.",
+                  "On Saturday the room would be larger, but a few people can’t come then. We could ask everyone first and decide afterward."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Wär and chönnted frame possibilities. Zerscht and nachhär set out a sequence for the decision.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What should happen first?",
+            "choices": [
+              "Book the room.",
+              "Ask the people.",
+              "Cancel the meeting."
+            ],
+            "answer": 1,
+            "explanation": "Zerscht frage places consultation first."
+          },
+          "practice": "Propose a different solution and state what you would learn before deciding."
+        },
+        {
+          "id": "path-negotiate-a-polite-request",
+          "name": "Make a request at a service desk",
+          "summary": "Distinguish a polite request from a condition that limits it.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Chönd Si mer bitte säge, öb ich de Ruum no bruuche cha? Ich würd ihn gern bis am füüfi bhalte, falls d’nächsti Gruppe nöd früener chunnt.",
+                  "Could you tell me whether I can still use the room? I’d like to keep it until five if the next group doesn’t arrive earlier."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Chönd Si mer bitte is polite address. Falls gives the limit on the request. The speaker wants to keep the room and has not been granted it yet.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Under what condition does the speaker want to keep the room?",
+            "choices": [
+              "The next group does not arrive earlier.",
+              "They can leave at four.",
+              "The request is already approved."
+            ],
+            "answer": 0,
+            "explanation": "The falls clause states the condition."
+          },
+          "practice": "Rewrite the request for a familiar colleague, then for a public service desk. Keep the same time and condition."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "B2",
+      "lessons": [
+        {
+          "id": "path-practice-compare-sign-and-location",
+          "name": "Balance a good location with clearer signs",
+          "summary": "Acknowledge what improved and recommend a proportionate change.",
+          "sections": [
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "E Hälferin seit, de neu Ruum seg einfacher z finde gsi. Aber es paar Bsuecher händ s Schild nöd chöne läse. Si schlaat fürs nöchschte Mal es tüütlicheres Schild vor.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Separate convenience of the room from readability of the sign. State a recommendation that addresses the observed problem while preserving any benefit.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "The relative marker wo introduces the group that came just to look. Nöd marks the negative.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which recommendation addresses both points?",
+            "choices": [
+              "Move the exchange outdoors immediately.",
+              "Keep the easier-to-find room and test a clearer sign.",
+              "Keep the sign exactly as it is."
+            ],
+            "answer": 1,
+            "explanation": "The room and the sign are separate parts of the visitor experience. Changing the sign can address the problem without giving up the room’s advantage."
+          },
+          "practice": "Make your recommendation in three sentences. Acknowledge the current sign’s purpose and explain what you would test."
+        },
+        {
+          "id": "path-practice-argue-for-a-better-count",
+          "name": "Argue for a better count",
+          "summary": "Propose a measurement that answers a different question from the original count.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "D’Organisatore händ das Mal meh tuschti Büecher erfasst. D’Lüüt, wo nur zum Luege cho sind, händ si nöd zellt.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "E Hälferin seit, de neu Ruum seg einfacher z finde gsi. Aber es paar Bsuecher händ s Schild nöd chöne läse. Si schlaat fürs nöchschte Mal es tüütlicheres Schild vor.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "List two outcomes that the organizers might care about. The record counts exchanges, while the feedback suggests a reason some visitors may have had trouble navigating.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "The relative marker wo introduces the group that came just to look. Nöd marks the negative.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which measurement would add information about who visited?",
+            "choices": [
+              "Count arrivals separately from book exchanges.",
+              "Count each book twice.",
+              "Ask staff to estimate the number of signs."
+            ],
+            "answer": 0,
+            "explanation": "A separate arrival count would cover people who came without exchanging a book."
+          },
+          "practice": "Write a short proposal for separate arrival and exchange counts. Include an objection about effort and a way to keep the task manageable."
+        },
+        {
+          "id": "path-practice-anticipate-a-counterargument",
+          "name": "Anticipate a counterargument",
+          "summary": "Answer an objection without overstating the evidence.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "D’Organisatore händ das Mal meh tuschti Büecher erfasst. D’Lüüt, wo nur zum Luege cho sind, händ si nöd zellt.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "E Hälferin seit, de neu Ruum seg einfacher z finde gsi. Aber es paar Bsuecher händ s Schild nöd chöne läse. Si schlaat fürs nöchschte Mal es tüütlicheres Schild vor.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Imagine someone says a clearer sign is unnecessary because the exchange count rose. Test whether that evidence actually addresses readability.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "The relative marker wo introduces the group that came just to look. Nöd marks the negative.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which reply deals with the objection?",
+            "choices": [
+              "The exchange count increased, but it does not measure whether visitors could read the sign.",
+              "The count proves fewer people could read the sign.",
+              "The count proves the room must be abandoned."
+            ],
+            "answer": 0,
+            "explanation": "Rising exchanges and difficulty reading the sign can coexist. The count measures a different outcome."
+          },
+          "practice": "Write a polite concession followed by a reason to run a small sign test. Say what result would make you change your mind."
+        }
+      ]
+    },
+    {
+      "title": "Advanced",
+      "level": "C1",
+      "lessons": [
+        {
+          "id": "path-interpret-swiss-german-hedging",
+          "name": "Interpret a hedged suggestion",
+          "summary": "Preserve the uncertainty in a reassuring reply.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Es sött scho lange, aber ich cha dir nöd verspreche, dass mir vor em Räge fertig sind. Nimm lieber öppis zum Abdecke mit.",
+                  "It should be enough, but I can’t promise we’ll finish before the rain. You’d better bring something to cover things with."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Sött scho gives an expectation. Nöd verspreche limits certainty. Lieber advises a precaution without predicting failure.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "How certain is the speaker about finishing before rain?",
+            "choices": [
+              "They guarantee it.",
+              "They think it may work and advise a precaution.",
+              "They have canceled the plan."
+            ],
+            "answer": 1,
+            "explanation": "The speaker explicitly withholds a promise."
+          },
+          "practice": "Report the advice to a third person in Zürich German or Swiss Standard German. Keep the degree of certainty."
+        },
+        {
+          "id": "path-interpret-doch-in-a-reply",
+          "name": "Interpret doch in a reply",
+          "summary": "Work out the assumption a speaker is bringing back into the conversation.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Mir chönd nöd i de Saal. — De Huuswart hät doch gseit, dass mer de Schlüssele dörfed hole. Ich frag lieber nomal, ob das no gilt.",
+                  "We can’t get into the hall. — But the caretaker did say we could collect the keys. I’d better ask again whether that still applies."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Doch recalls a permission the other person may have forgotten or questioned. Lieber nomal points to checking its present status. Report past permission and current confirmation separately.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What is the speaker going to verify?",
+            "choices": [
+              "Whether the prior permission still applies",
+              "Whether the hall exists",
+              "Whether the caretaker ever spoke"
+            ],
+            "answer": 0,
+            "explanation": "Ob das no gilt explicitly asks about the permission’s continuing validity."
+          },
+          "practice": "Write a paraphrase for a colleague who missed the earlier conversation. Keep the remembered permission and the plan to check it."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "C1",
+      "lessons": [
+        {
+          "id": "path-practice-preserve-attribution",
+          "name": "Keep claims attached to their sources",
+          "summary": "Distinguish information in a record from a person’s observation.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "D’Organisatore händ das Mal meh tuschti Büecher erfasst. D’Lüüt, wo nur zum Luege cho sind, händ si nöd zellt.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "E Hälferin seit, de neu Ruum seg einfacher z finde gsi. Aber es paar Bsuecher händ s Schild nöd chöne läse. Si schlaat fürs nöchschte Mal es tüütlicheres Schild vor.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Trace each claim to the organizers or the volunteer. Identify where the language formally introduces reported speech or uses a phrase equivalent to “according to.”",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "The relative marker wo introduces the group that came just to look. Nöd marks the negative.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which claim is attributed to the volunteer?",
+            "choices": [
+              "More books were exchanged.",
+              "Visitors who only looked were omitted from the count.",
+              "Some visitors could not read the sign."
+            ],
+            "answer": 2,
+            "explanation": "The second source gives the volunteer’s observations. The organizers provide the count and its limit."
+          },
+          "practice": "Write a two-sentence briefing with a distinct attribution for each source. Then rewrite it as an email without changing who said what."
+        },
+        {
+          "id": "path-practice-detect-an-inference-gap",
+          "name": "Detect a gap between evidence and a claim",
+          "summary": "Identify the evidence required to say whether more people attended.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "D’Organisatore händ das Mal meh tuschti Büecher erfasst. D’Lüüt, wo nur zum Luege cho sind, händ si nöd zellt.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "E Hälferin seit, de neu Ruum seg einfacher z finde gsi. Aber es paar Bsuecher händ s Schild nöd chöne läse. Si schlaat fürs nöchschte Mal es tüütlicheres Schild vor.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Separate the unit being counted from the population being discussed. Decide whether both the count and the testimony answer the question of overall attendance.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "The relative marker wo introduces the group that came just to look. Nöd marks the negative.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What can the sources establish about overall attendance?",
+            "choices": [
+              "They show that every visitor exchanged a book.",
+              "They give no complete attendance count.",
+              "They prove that fewer people came than before."
+            ],
+            "answer": 1,
+            "explanation": "The count covers exchanged books, and the volunteer reports a problem with the sign. Neither gives total attendance."
+          },
+          "practice": "Draft a brief note that gives a supported result, an uncertain finding, and the evidence you would need to resolve it."
+        },
+        {
+          "id": "path-practice-edit-an-overstated-headline",
+          "name": "Edit an overstated headline",
+          "summary": "Make a headline accurate without burying the main result.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "D’Organisatore händ das Mal meh tuschti Büecher erfasst. D’Lüüt, wo nur zum Luege cho sind, händ si nöd zellt.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Test the headline “Record visitor turnout at the library” against the report. Look for the comparative phrase and the category it describes.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "The relative marker wo introduces the group that came just to look. Nöd marks the negative.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which rewrite keeps the reported comparison?",
+            "choices": [
+              "All library visitors took part",
+              "More books exchanged at the library event",
+              "No attendance changes this time"
+            ],
+            "answer": 1,
+            "explanation": "The original comparison is between numbers of exchanged books. The headline can state that clearly without claiming a turnout record."
+          },
+          "practice": "Write an accurate headline and a one-sentence caption that identifies the count’s limitation. Then make a version suitable for the organizers’ newsletter."
+        }
+      ]
+    },
+    {
+      "title": "Proficiency",
+      "level": "C2",
+      "lessons": [
+        {
+          "id": "path-adapt-a-swiss-meeting-summary",
+          "name": "Adapt a dialect meeting summary",
+          "summary": "Move between an informal discussion and a formal Swiss notice.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "S Team findet de neui Ruum guet, solang d’ Lüüt vom Hof us inechönd. Wenn d’ Tür am Abig zue bliibt, hilft de grösseri Ruum nöd vil.",
+                  "The team likes the new room as long as people can enter from the courtyard. If the door stays closed in the evening, the larger room does not help much."
+                ],
+                [
+                  "D Verwaltig cha d’ Tür am Abig offe lah, wenn öpper fürs Abschlüsse verantwortlich isch. Sie wott aber zerscht wüsse, wer das übernimmt.",
+                  "The administration can leave the door open in the evening if someone is responsible for locking up. It wants to know who will take that on first."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Keep the team’s access condition separate from the administration’s staffing condition. A written notice should avoid announcing an open entrance before responsibility is assigned.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What is the practical unresolved issue?",
+            "choices": [
+              "Which language to use at the meeting",
+              "Who will lock up so the entrance can remain open",
+              "Whether the team likes the room at all"
+            ],
+            "answer": 1,
+            "explanation": "Locking responsibility is the condition that makes both proposals compatible."
+          },
+          "practice": "Write a neutral recap in Swiss Standard German and an informal dialect message. Preserve both conditions and the audience-appropriate tone."
+        },
+        {
+          "id": "path-adapt-two-swiss-announcements",
+          "name": "Adapt two Swiss announcements for new readers",
+          "summary": "Preserve a practical restriction and move from a chat to Swiss Standard German.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "Mir möchted d’Tür spöter zue mache, demit d’Lüüt nach de Arbet no chönd ine. Wenn s’Team z’chli isch, gaht das nume am Mäntig.",
+                  "We want to close the door later so people can still come after work. If the team is too small, that only works on Mondays."
+                ],
+                [
+                  "Für alli, wo de Ruum nöd känned, sötted mir dä eigentli Iigang aagee. D’Stund, woni im Chat gnennt ha, isch no nöd bestätigt.",
+                  "For everyone unfamiliar with the room, we should identify the actual entrance. The time I named in chat has not been confirmed yet."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "The first account distinguishes the purpose of later opening from the staffing limit. The second adds information new visitors need and flags an unconfirmed time. Preserve the distinction between an aim, a condition, and an actual decision.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which detail can be stated as a firm schedule?",
+            "choices": [
+              "The chat time",
+              "Every evening will have late access.",
+              "The accounts establish no confirmed time yet."
+            ],
+            "answer": 2,
+            "explanation": "The first message is conditional and the second explicitly withholds confirmation."
+          },
+          "practice": "Write a factual Swiss Standard German notice and a private Zürich German recap. Give an action visitors can take without treating a tentative time as confirmed."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "C2",
+      "lessons": [
+        {
+          "id": "path-practice-synthesize-a-decision-note",
+          "name": "Synthesize evidence for a decision",
+          "summary": "Write a recommendation with sources, limits, and a follow-up measure.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "D’Organisatore händ das Mal meh tuschti Büecher erfasst. D’Lüüt, wo nur zum Luege cho sind, händ si nöd zellt.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "E Hälferin seit, de neu Ruum seg einfacher z finde gsi. Aber es paar Bsuecher händ s Schild nöd chöne läse. Si schlaat fürs nöchschte Mal es tüütlicheres Schild vor.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Start with what the count establishes, add the volunteer’s observations separately, then recommend a test. Make clear which decision can be taken before the next event and what would need later evidence.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "The relative marker wo introduces the group that came just to look. Nöd marks the negative.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which brief supports a decision while respecting both sources?",
+            "choices": [
+              "More books were exchanged. Test clearer signs and count arrivals separately next time.",
+              "Attendance rose because the new room was universally easier to find.",
+              "The exchange failed because nobody could read the sign."
+            ],
+            "answer": 0,
+            "explanation": "A limited test can respond to the feedback. Counting arrivals separately would answer the attendance question."
+          },
+          "practice": "Write a decision note of 100–150 words for organizers. Include two pieces of evidence, one unresolved question, and one test with a success criterion."
+        },
+        {
+          "id": "path-practice-write-for-two-audiences",
+          "name": "Write for two audiences from the same record",
+          "summary": "Adapt register and detail while keeping the findings consistent.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "D’Organisatore händ das Mal meh tuschti Büecher erfasst. D’Lüüt, wo nur zum Luege cho sind, händ si nöd zellt.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "E Hälferin seit, de neu Ruum seg einfacher z finde gsi. Aber es paar Bsuecher händ s Schild nöd chöne läse. Si schlaat fürs nöchschte Mal es tüütlicheres Schild vor.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Write separately for the event committee and for future visitors. The committee needs the evidence and its limits. Visitors need an action they can take or an expectation they can rely on.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "The relative marker wo introduces the group that came just to look. Nöd marks the negative.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which point can appear accurately in both versions?",
+            "choices": [
+              "The new sign has already been installed.",
+              "The report proves every visitor found the room.",
+              "The team received a suggestion for a clearer sign."
+            ],
+            "answer": 2,
+            "explanation": "A clearer sign is proposed. Neither passage says it has been installed or confirms every visitor’s experience."
+          },
+          "practice": "Draft a formal committee note and a public message. Compare them line by line to check that every statement about what has happened remains consistent."
+        },
+        {
+          "id": "path-practice-revise-a-misleading-summary",
+          "name": "Revise a misleading summary",
+          "summary": "Edit a short summary that overstates both the numbers and the feedback.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "D’Organisatore händ das Mal meh tuschti Büecher erfasst. D’Lüüt, wo nur zum Luege cho sind, händ si nöd zellt.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "E Hälferin seit, de neu Ruum seg einfacher z finde gsi. Aber es paar Bsuecher händ s Schild nöd chöne läse. Si schlaat fürs nöchschte Mal es tüütlicheres Schild vor.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Review this draft: “More people came, and everyone found the room easily.” Identify the two changes of scope, then determine which details can be retained in a translation.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "The relative marker wo introduces the group that came just to look. Nöd marks the negative.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What are the two overstatements?",
+            "choices": [
+              "It gives too much detail about the weather and the start time.",
+              "It repeats the exact units and attribution of both sources.",
+              "The draft converts books into people and a volunteer’s observation into a claim about everyone."
+            ],
+            "answer": 2,
+            "explanation": "Neither passage supplies those broad visitor claims. The counts and the feedback should remain distinct."
+          },
+          "practice": "Rewrite the two claims as an accurate brief. Add a translator’s note explaining exactly which words in your draft make the scope clear."
+        }
+      ]
+    }
+  ],
+  "study": [
+    {
+      "id": "guide-swiss-german-guide-to-reading-a-notice",
+      "title": "Read a short notice in Swiss German",
+      "summary": "Find the time, place, and exception before checking the full translation.",
+      "minutes": 5,
+      "lesson": "path-practice-read-a-changed-venue",
+      "sections": [
+        [
+          "Find the detail you came for",
+          "Hide the English line below and skim the notice. Write the time and destination as separate notes. Underline the phrase that explains why the other meeting spot is closed."
+        ],
+        [
+          "Notice to annotate",
+          "The book exchange will take place at eleven at the library. The outdoor meeting place is closed because of the rain.",
+          "De Büechertusch isch am Elfi i de Bibliothek. De Träffpunkt dusse isch wäge em Räge zue."
+        ],
+        [
+          "Check one word in context",
+          "Look up “Bibliothek” and compare its entry with the way it appears in the notice. Record the complete place phrase. If the form differs, copy both forms onto the same card."
+        ],
+        [
+          "Test yourself with a new plan",
+          "Change the hour and the place. Write your own notice and give it to a partner. Ask them when and where to go and which place to avoid. Check whether they can answer without translating everything."
+        ]
+      ]
+    },
+    {
+      "id": "guide-swiss-german-guide-to-giving-a-useful-reply",
+      "title": "Write a useful reply in Swiss German",
+      "summary": "Practice answering a request while preserving its timing and practical details.",
+      "minutes": 5,
+      "lesson": "path-practice-ask-about-a-late-arrival",
+      "sections": [
+        [
+          "Read the visitor’s message",
+          "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?",
+          "Ich cha am Elfi choo, aber min Fründ chunnt spöter. Chönd mer üsi Büecher nach em Tusch am Schalter abgäh?"
+        ],
+        [
+          "Split the message into two jobs",
+          "Circle what the visitor has already told you about the two arrivals. Underline the question about leaving books. Read it as a request for permission. Plan a reply that directly answers it."
+        ],
+        [
+          "Change how you address the reader",
+          "Write an affirmative response to a friend and a polite refusal from the front desk. Give a brief reason and an alternative in the refusal. Keep the timing consistent in both answers."
+        ],
+        [
+          "Check with a new reader",
+          "Remove the original message and give someone just your reply. Ask them what action they should take. If their answer is uncertain, revise the instruction or the time reference."
+        ]
+      ]
+    },
+    {
+      "id": "guide-swiss-german-guide-to-verb-retrieval",
+      "title": "Retrieve verb forms in Swiss German",
+      "summary": "Learn a contrast from the trainer, then use both forms in short sentences.",
+      "minutes": 5,
+      "lesson": "path-retell-a-tram-delay",
+      "sections": [
+        [
+          "Start with a single verb",
+          "Filter the trainer to “sii (be).” Begin with “ich (present),” then switch to “ich (negative).” Read the full prompt each time. Say who or what the form represents before answering."
+        ],
+        [
+          "Put the forms side by side",
+          "Use “ich bi” for “sii (be)” in the first prompt and “ich bi nöd” for “sii (be)” in the second. Underline the part that changes. If the main verb stays the same, identify the subject, marker, or auxiliary that supplies the difference."
+        ],
+        [
+          "Try the contrast in context",
+          "Write two short sentences that make the contrast useful. Ask someone to read one English gloss and try to say or write the course-language version from memory. Check it against the trainer before switching verbs."
+        ]
+      ]
+    },
+    {
+      "id": "guide-swiss-german-guide-to-summarizing-evidence",
+      "title": "Summarize two sources in Swiss German",
+      "summary": "Write a short summary that keeps a count, an observation, and an open question distinct.",
+      "minutes": 5,
+      "lesson": "path-practice-synthesize-a-decision-note",
+      "sections": [
+        [
+          "What the organizers recorded",
+          "The organizers recorded more books exchanged this time. They did not count the people who came just to look.",
+          "D’Organisatore händ das Mal meh tuschti Büecher erfasst. D’Lüüt, wo nur zum Luege cho sind, händ si nöd zellt."
+        ],
+        [
+          "What the volunteer observed",
+          "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time.",
+          "E Hälferin seit, de neu Ruum seg einfacher z finde gsi. Aber es paar Bsuecher händ s Schild nöd chöne läse. Si schlaat fürs nöchschte Mal es tüütlicheres Schild vor."
+        ],
+        [
+          "Name the thing being counted",
+          "Write the unit of the first account and identify the group that was omitted. In a second column record the volunteer’s observations and suggestion. Mark which details can be attributed to one source only."
+        ],
+        [
+          "Write for someone deciding what to do",
+          "Draft two sentences that report the findings and one that recommends a reversible test. Keep the suggestion for a clearer sign distinct from what has already happened. Give one question for people who were left out of the records."
+        ]
+      ]
+    }
+  ],
+  "trainer": {
+    "language": "gsw",
+    "subjectLabels": {
+      "1": ""
+    },
+    "formLabels": {
+      "present": "ich (present)",
+      "negative": "ich (negative)",
+      "familiar": "du (present)"
+    },
+    "characters": [
+      "ä",
+      "ö",
+      "ü",
+      "ß"
+    ],
+    "verbs": [
+      {
+        "infinitive": "sii (be)",
+        "conjugations": {
+          "present": {
+            "1": "ich bi"
+          },
+          "negative": {
+            "1": "ich bi nöd"
+          },
+          "familiar": {
+            "1": "du bisch"
+          }
+        }
+      },
+      {
+        "infinitive": "haa (have)",
+        "conjugations": {
+          "present": {
+            "1": "ich ha"
+          },
+          "negative": {
+            "1": "ich ha nöd"
+          },
+          "familiar": {
+            "1": "du häsch"
+          }
+        }
+      },
+      {
+        "infinitive": "mache (do)",
+        "conjugations": {
+          "present": {
+            "1": "ich mach"
+          },
+          "negative": {
+            "1": "ich mach nöd"
+          },
+          "familiar": {
+            "1": "du machsch"
+          }
+        }
+      },
+      {
+        "infinitive": "choo (come)",
+        "conjugations": {
+          "present": {
+            "1": "ich chume"
+          },
+          "negative": {
+            "1": "ich chume nöd"
+          },
+          "familiar": {
+            "1": "du chunsch"
+          }
+        }
+      },
+      {
+        "infinitive": "gaa (go)",
+        "conjugations": {
+          "present": {
+            "1": "ich gang"
+          },
+          "negative": {
+            "1": "ich gang nöd"
+          },
+          "familiar": {
+            "1": [
+              "du gasch",
+              "du gaasch"
+            ]
+          }
+        }
+      },
+      {
+        "infinitive": "wüsse (know)",
+        "conjugations": {
+          "present": {
+            "1": "ich weiss"
+          },
+          "negative": {
+            "1": "ich weiss nöd"
+          },
+          "familiar": {
+            "1": "du weisch"
+          }
+        }
+      },
+      {
+        "infinitive": "schaffe (work)",
+        "conjugations": {
+          "present": {
+            "1": "ich schaffe"
+          },
+          "negative": {
+            "1": "ich schaffe nöd"
+          },
+          "familiar": {
+            "1": "du schaffsch"
+          }
+        }
+      },
+      {
+        "infinitive": "chönne (can)",
+        "conjugations": {
+          "present": {
+            "1": "ich cha"
+          },
+          "negative": {
+            "1": "ich cha nöd"
+          },
+          "familiar": {
+            "1": "du chasch"
+          }
+        }
+      },
+      {
+        "infinitive": "luege (look)",
+        "conjugations": {
+          "present": {
+            "1": "ich luege"
+          },
+          "negative": {
+            "1": "ich luege nöd"
+          },
+          "familiar": {
+            "1": "du luegsch"
+          }
+        }
+      },
+      {
+        "infinitive": "rede (talk)",
+        "conjugations": {
+          "present": {
+            "1": "ich rede"
+          },
+          "negative": {
+            "1": "ich rede nöd"
+          },
+          "familiar": {
+            "1": "du redsch"
+          }
+        }
+      }
+    ],
+    "description": "Write the whole phrase with ich or du. Use nöd for the negative in this Zürich German model."
+  }
+}

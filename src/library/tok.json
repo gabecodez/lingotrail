@@ -1,0 +1,1600 @@
+{
+  "units": [
+    {
+      "title": "Foundations",
+      "level": "A1",
+      "lessons": [
+        {
+          "id": "path-introductions",
+          "name": "Greet and introduce yourself",
+          "summary": "Use toki and a name with a head word.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Toki can be a greeting or refer to speech. Use jan before a personal name. Capitalize a proper name in the usual Latin writing, but keep ordinary words lower-case.",
+              "examples": [
+                [
+                  "toki!",
+                  "Hello!"
+                ],
+                [
+                  "mi jan Tana.",
+                  "I’m Tana."
+                ],
+                [
+                  "sina jan seme?",
+                  "Who are you?"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which line introduces a name?",
+            "choices": [
+              "toki!",
+              "sina jan seme?",
+              "mi jan Tana."
+            ],
+            "answer": 2,
+            "explanation": "Mi identifies the speaker and jan Tana is the name phrase."
+          },
+          "practice": "Greet someone and give yourself a name phrase."
+        },
+        {
+          "id": "path-li-and-e",
+          "name": "Build sentences with li and e",
+          "summary": "Identify a predicate and a direct object.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Li introduces the predicate after most subjects. With bare mi or sina as the whole subject, omit li. E introduces a direct object.",
+              "examples": [
+                [
+                  "jan li moku e kili.",
+                  "A person eats fruit."
+                ],
+                [
+                  "mi moku e kili.",
+                  "I eat fruit."
+                ],
+                [
+                  "sina lukin e tomo.",
+                  "You look at the house."
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which particle comes before the fruit as an object?",
+            "choices": [
+              "li",
+              "e",
+              "la"
+            ],
+            "answer": 1,
+            "explanation": "E introduces the direct object."
+          },
+          "practice": "Change the subject from jan to mi, then replace the object."
+        },
+        {
+          "id": "path-negative-and-context",
+          "name": "Use ala and talk about time",
+          "summary": "Negate a predicate and set a time context with la.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Ala after a word can negate it. A context before la can give the time. The predicate word stays the same when the time changes.",
+              "examples": [
+                [
+                  "mi moku ala.",
+                  "I’m not eating."
+                ],
+                [
+                  "tenpo pini la mi pali.",
+                  "Earlier, I worked."
+                ],
+                [
+                  "tenpo kama la mi pali.",
+                  "Later, I’ll work."
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which introduces a later time?",
+            "choices": [
+              "tenpo kama la",
+              "tenpo pini la",
+              "moku ala"
+            ],
+            "answer": 0,
+            "explanation": "Tenpo kama means a coming time."
+          },
+          "practice": "Use one action word to describe yesterday, now, and later."
+        },
+        {
+          "id": "path-speak-with-short-syllables",
+          "name": "Read short Toki Pona syllables",
+          "summary": "Recognize a few basic syllable shapes and initial stress.",
+          "sections": [
+            {
+              "title": "How it works",
+              "text": "Toki Pona syllables generally consist of a vowel with an optional opening consonant and optional final n. A word’s first syllable normally carries stress. Read pona as po-na, with both vowels audible.",
+              "examples": [
+                [
+                  "toki",
+                  "speech or speaking, to-ki"
+                ],
+                [
+                  "pona",
+                  "good or improvement, po-na"
+                ],
+                [
+                  "jan",
+                  "person, one syllable"
+                ],
+                [
+                  "olin",
+                  "love, o-lin"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "How many syllables are in olin?",
+            "choices": [
+              "One",
+              "Two",
+              "Three"
+            ],
+            "answer": 1,
+            "explanation": "O-lin has two syllables and begins with a vowel."
+          },
+          "practice": "Say the examples slowly. Look up two words in Linku and compare your reading with the available audio."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "A1",
+      "lessons": [
+        {
+          "id": "path-practice-pack-three-everyday-items",
+          "name": "Recognize everyday items",
+          "summary": "Match common words to objects you could carry or use today.",
+          "sections": [
+            {
+              "title": "Vocabulary in this task",
+              "text": "Say each word while picturing its object. Look for accent marks or script features that let you recognize the word again. When there are alternatives, pick one for speaking practice.",
+              "examples": [
+                [
+                  "lipu",
+                  "book"
+                ],
+                [
+                  "pan",
+                  "bread"
+                ],
+                [
+                  "telo",
+                  "water"
+                ],
+                [
+                  "moku",
+                  "food"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which entry names bread?",
+            "choices": [
+              "lipu",
+              "pan",
+              "telo",
+              "moku"
+            ],
+            "answer": 1,
+            "explanation": "In this set, pan corresponds to “bread.”"
+          },
+          "practice": "List three items for a study break, then recall each word from the English name. Use the dictionary to check its spelling."
+        }
+      ]
+    },
+    {
+      "title": "Elementary",
+      "level": "A2",
+      "lessons": [
+        {
+          "id": "path-write-a-simple-plan",
+          "name": "Write a simple meeting plan",
+          "summary": "Name a time and place with context and a location phrase.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "tenpo kama la mi tawa tomo sona. sina ken kama lon tomo sona anu seme?",
+                  "Later I’ll go to the library or school. Can you come to that place?"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Tomo sona is a contextual description. Anu seme can form a yes/no question. Decide what kind of place is meant from the situation.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which part asks whether the person can come?",
+            "choices": [
+              "mi tawa tomo sona",
+              "sina ken kama … anu seme?",
+              "tenpo kama la"
+            ],
+            "answer": 1,
+            "explanation": "The second sentence presents the question."
+          },
+          "practice": "Choose a specific shared place and add enough context for your partner to identify it."
+        },
+        {
+          "id": "path-address-someone-with-o",
+          "name": "Address someone and make a request",
+          "summary": "Place o after a name or at the beginning of a request.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "jan Tana o, o kute e ni. o pana e lipu tawa mi.",
+                  "Tana, please listen to this. Please give me the paper."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "O after jan Tana addresses the named person. O before a predicate marks a request, instruction, or wish. E keeps identifying what the action affects.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which phrase requests that the paper be given?",
+            "choices": [
+              "jan Tana o",
+              "o pana e lipu tawa mi",
+              "lipu tawa mi"
+            ],
+            "answer": 1,
+            "explanation": "O pana gives the request and e lipu identifies the object."
+          },
+          "practice": "Address a person, give one request, and then ask for two different objects using the same frame."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "A2",
+      "lessons": [
+        {
+          "id": "path-practice-look-up-a-venue",
+          "name": "Find the right place on a notice",
+          "summary": "Tell public buildings apart and choose the right term for a destination.",
+          "sections": [
+            {
+              "title": "Vocabulary in this task",
+              "text": "Compare the meanings before you turn the nouns into destination phrases. If a form changes in a sentence, write that form next to the dictionary form.",
+              "examples": [
+                [
+                  "tomo lipu",
+                  "library"
+                ],
+                [
+                  "tomo sona",
+                  "school"
+                ],
+                [
+                  "esun",
+                  "market"
+                ],
+                [
+                  "tomo",
+                  "house"
+                ]
+              ]
+            }
+          ],
+          "check": {
+            "prompt": "Which entry is the right destination for borrowing a book?",
+            "choices": [
+              "tomo sona",
+              "esun",
+              "tomo",
+              "tomo lipu"
+            ],
+            "answer": 3,
+            "explanation": "In this set, tomo lipu corresponds to “library.”"
+          },
+          "practice": "Make two short notices for the same event in different places. Give a place and time in each. Then give a friend only one notice and ask them to identify the destination."
+        },
+        {
+          "id": "path-practice-read-a-changed-venue",
+          "name": "Find the time and the new venue",
+          "summary": "Read a short notice and locate its time, place, and the reason for a closure.",
+          "sections": [
+            {
+              "title": "Event notice",
+              "text": "",
+              "examples": [
+                [
+                  "lon tenpo nanpa 11 la jan li esun e lipu lon tomo lipu. telo li kama tan sewi la ma kulupu lon insa ala li pini.",
+                  "The book exchange will take place at eleven at the library. The outdoor meeting place is closed because of the rain."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Copy the time and the destination from the first sentence. Use the second sentence to identify the place to avoid and the reason it is unavailable.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "The context before la sets the time. In this written notice the hour uses the numeral 11, and tomo lipu is the place for books.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Where and when should a visitor arrive?",
+            "choices": [
+              "At the library at eleven",
+              "Outside at eleven",
+              "At the library in the evening"
+            ],
+            "answer": 0,
+            "explanation": "The first sentence gives eleven at the library. The second sentence rules out the outdoor meeting spot."
+          },
+          "practice": "Write a one-line reminder. Then move the event to the afternoon and change its location. Keep the two versions as separate messages."
+        },
+        {
+          "id": "path-practice-ask-about-a-late-arrival",
+          "name": "Ask a practical follow-up question",
+          "summary": "Pick out a yes/no request in a short message about plans.",
+          "sections": [
+            {
+              "title": "Visitor message",
+              "text": "",
+              "examples": [
+                [
+                  "mi ken kama lon tenpo nanpa 11. taso jan pona mi li kama lon tenpo kama. esun li pini la mi mute li ken awen e lipu mi mute lon supa anu seme?",
+                  "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Find the two arrival times before you read the request. Read the question separately and find the action the writer wants permission to take.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What permission does the writer ask for?",
+            "choices": [
+              "To leave books at the desk after the exchange",
+              "To move the event outside",
+              "To delay the start until the friend arrives"
+            ],
+            "answer": 0,
+            "explanation": "The writer’s friend will arrive later, and the question asks what can happen to their books after the event."
+          },
+          "practice": "Keep the opening sentence. Ask whether your friend can pick up a book at the desk instead. Give one affirmative reply and one polite refusal."
+        }
+      ]
+    },
+    {
+      "title": "Intermediate",
+      "level": "B1",
+      "lessons": [
+        {
+          "id": "path-retell-a-missing-thing",
+          "name": "Retell a problem and its solution",
+          "summary": "Use repeated references to keep a small vocabulary clear.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "mi alasa e ilo mi. ilo li lon tomo ala. jan pona mi li pana e sona ni: ilo li lon poki loje. mi kama jo e ilo.",
+                  "I looked for my tool. It wasn’t in the room. My friend told me it was in the red container. I got the tool back."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Repeat ilo to retain the referent. Pana e sona ni can introduce information. Kama jo marks coming into possession.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Where was the tool?",
+            "choices": [
+              "In the red container",
+              "In a room with no container",
+              "At the friend’s house"
+            ],
+            "answer": 0,
+            "explanation": "Lon poki loje gives the location."
+          },
+          "practice": "Tell a four-clause story with a problem, new information, and a clear result."
+        },
+        {
+          "id": "path-connect-la-and-tan",
+          "name": "Connect context and cause",
+          "summary": "Use la to set the scene and tan to explain an action.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "tenpo pini la mi wile tawa tomo sona. mi ken ala tawa tan ni: telo sewi li kama mute. tenpo ante la mi tawa.",
+                  "Earlier I wanted to go to the library. I couldn’t go because it was raining hard. I went at another time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "The first la phrase places the plan earlier. Tan ni points to the reason supplied in the next clause. The last la phrase signals a change of time.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Why was the first plan interrupted?",
+            "choices": [
+              "Heavy rain",
+              "The speaker lost a book.",
+              "The library moved."
+            ],
+            "answer": 0,
+            "explanation": "Telo sewi li kama mute supplies the cause in context."
+          },
+          "practice": "Tell a brief story about a changed plan using a time frame, an explicit cause, and a new outcome."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "B1",
+      "lessons": [
+        {
+          "id": "path-practice-retell-a-changed-plan",
+          "name": "Retell a change of plans",
+          "summary": "Connect a reason, a new arrangement, and a visitor’s next step.",
+          "sections": [
+            {
+              "title": "Event notice",
+              "text": "",
+              "examples": [
+                [
+                  "lon tenpo nanpa 11 la jan li esun e lipu lon tomo lipu. telo li kama tan sewi la ma kulupu lon insa ala li pini.",
+                  "The book exchange will take place at eleven at the library. The outdoor meeting place is closed because of the rain."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Visitor message",
+              "text": "",
+              "examples": [
+                [
+                  "mi ken kama lon tenpo nanpa 11. taso jan pona mi li kama lon tenpo kama. esun li pini la mi mute li ken awen e lipu mi mute lon supa anu seme?",
+                  "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Arrange the facts in order. Start with the outdoor spot becoming unavailable, move to the library arrangement, then add what the visitor needs to find out.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "The context before la sets the time. In this written notice the hour uses the numeral 11, and tomo lipu is the place for books.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which sequence preserves the two sources?",
+            "choices": [
+              "The drop-off is rejected, causing the site to move outside.",
+              "The friend arrives first and decides to close the library.",
+              "Rain closes the outdoor spot, the exchange is at the library, and a visitor asks about a late drop-off."
+            ],
+            "answer": 2,
+            "explanation": "The notice explains the venue and the visitor adds a practical question. Neither announces an answer to that question."
+          },
+          "practice": "Retell the change in three sentences, keeping the reason and the unresolved question. Then add a fourth sentence describing what you would do next."
+        },
+        {
+          "id": "path-practice-answer-with-an-alternative",
+          "name": "Offer an alternative in a reply",
+          "summary": "Write a practical response that acknowledges a difficulty and gives a next step.",
+          "sections": [
+            {
+              "title": "Visitor message",
+              "text": "",
+              "examples": [
+                [
+                  "mi ken kama lon tenpo nanpa 11. taso jan pona mi li kama lon tenpo kama. esun li pini la mi mute li ken awen e lipu mi mute lon supa anu seme?",
+                  "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Separate what you can confirm from what you need to propose. As a writing exercise, assume the desk closes after the exchange and a volunteer can meet the friend at the door.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Given the exercise assumptions, which reply is most helpful?",
+            "choices": [
+              "Yes, the desk is open all day.",
+              "The desk will be closed, so ask the friend to meet a volunteer at the door.",
+              "Thanks for letting us know."
+            ],
+            "answer": 1,
+            "explanation": "This reply answers the request, explains the limit, and offers the available alternative."
+          },
+          "practice": "Write the reply in the course language. Then make a second version in which the visitor is allowed to leave the books but needs to label them."
+        },
+        {
+          "id": "path-practice-recount-results-with-a-limit",
+          "name": "Report what happened and name the limit",
+          "summary": "Use a contrast to distinguish a recorded result from a missing observation.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "jan pi lawa esun li sitelen e ni: tenpo ni la jan li esun e lipu mute. tenpo pini la lipu li mute lili. jan li kama tan lukin taso la jan lawa li nanpa ala e ona.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Underline the result in the first sentence and the exclusion in the second. Write two connected clauses that give both facts.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Tan lukin taso restricts the visitors’ purpose. The connective taso in the feedback introduces a contrast.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which contrast is supported?",
+            "choices": [
+              "Fewer books were exchanged, but visits increased.",
+              "More books were exchanged, but people who only looked were omitted from the count.",
+              "More people arrived, so more books were counted."
+            ],
+            "answer": 1,
+            "explanation": "The unit of the recorded result is books. This source also names a group missing from the record."
+          },
+          "practice": "Tell a friend what the organizers found. Use “but” or another natural contrast marker to name the excluded group."
+        }
+      ]
+    },
+    {
+      "title": "Upper intermediate",
+      "level": "B2",
+      "lessons": [
+        {
+          "id": "path-compare-two-plans",
+          "name": "Compare two plans with shared criteria",
+          "summary": "Use taso and repeated criteria to compare alternatives.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "nasin wan la jan lili li ken kama. taso tomo li lili. nasin ante la tomo li suli, taso jan lili li ken ala kama. mi wile sona e nasin pi pona mute.",
+                  "With one plan children can come, but the room is small. With the other the room is big, but children cannot come. I want to know which plan works better."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Use repeated clauses to make the basis of comparison explicit. Taso contrasts advantages with constraints. Pi regroups words after it, and is not a general translation of “of.”",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What distinguishes the second plan?",
+            "choices": [
+              "Children can come and the room is small.",
+              "The room is large, but children cannot come.",
+              "Neither plan has a room."
+            ],
+            "answer": 1,
+            "explanation": "The second nasin clause pairs size with the access limit."
+          },
+          "practice": "Give two choices and compare them using the same pair of criteria."
+        },
+        {
+          "id": "path-control-modifier-grouping-with-pi",
+          "name": "Control modifier grouping with pi",
+          "summary": "Keep the number of things distinct from the degree of an attribute.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "mi jo e kili loje mute. kili ante li kili pi loje mute. ona li wan.",
+                  "I have many red fruits. Another fruit is very red. There is one of that other kind."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "In kili loje mute, mute applies to the whole phrase red fruit and suggests quantity here. In kili pi loje mute, pi groups loje mute together as an intensified color. Ona li wan confirms the number in context.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which phrase most directly describes the very red fruit?",
+            "choices": [
+              "kili loje mute",
+              "kili pi loje mute",
+              "kili mute"
+            ],
+            "answer": 1,
+            "explanation": "Pi groups the color and its modifier."
+          },
+          "practice": "Describe many small houses and one very small house. Read both descriptions to a partner and check how they determine the number."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "B2",
+      "lessons": [
+        {
+          "id": "path-practice-compare-sign-and-location",
+          "name": "Balance a good location with clearer signs",
+          "summary": "Acknowledge what improved and recommend a proportionate change.",
+          "sections": [
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "jan wan pi pana pona li toki e ni: tenpo ni la jan li kama sona e tomo sin kepeken wawa lili. taso jan ante mute lili li ken ala lukin sona e sitelen sona. ona li wile e sitelen sona pi lukin pona lon tenpo kama.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Separate convenience of the room from readability of the sign. State a recommendation that addresses the observed problem while preserving any benefit.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Tan lukin taso restricts the visitors’ purpose. The connective taso in the feedback introduces a contrast.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which recommendation addresses both points?",
+            "choices": [
+              "Keep the easier-to-find room and test a clearer sign.",
+              "Move the exchange outdoors immediately.",
+              "Keep the sign exactly as it is."
+            ],
+            "answer": 0,
+            "explanation": "The room and the sign are separate parts of the visitor experience. Changing the sign can address the problem without giving up the room’s advantage."
+          },
+          "practice": "Make your recommendation in three sentences. Acknowledge the current sign’s purpose and explain what you would test."
+        },
+        {
+          "id": "path-practice-argue-for-a-better-count",
+          "name": "Argue for a better count",
+          "summary": "Propose a measurement that answers a different question from the original count.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "jan pi lawa esun li sitelen e ni: tenpo ni la jan li esun e lipu mute. tenpo pini la lipu li mute lili. jan li kama tan lukin taso la jan lawa li nanpa ala e ona.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "jan wan pi pana pona li toki e ni: tenpo ni la jan li kama sona e tomo sin kepeken wawa lili. taso jan ante mute lili li ken ala lukin sona e sitelen sona. ona li wile e sitelen sona pi lukin pona lon tenpo kama.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "List two outcomes that the organizers might care about. The record counts exchanges, while the feedback suggests a reason some visitors may have had trouble navigating.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Tan lukin taso restricts the visitors’ purpose. The connective taso in the feedback introduces a contrast.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which measurement would add information about who visited?",
+            "choices": [
+              "Count each book twice.",
+              "Ask staff to estimate the number of signs.",
+              "Count arrivals separately from book exchanges."
+            ],
+            "answer": 2,
+            "explanation": "A separate arrival count would cover people who came without exchanging a book."
+          },
+          "practice": "Write a short proposal for separate arrival and exchange counts. Include an objection about effort and a way to keep the task manageable."
+        },
+        {
+          "id": "path-practice-anticipate-a-counterargument",
+          "name": "Anticipate a counterargument",
+          "summary": "Answer an objection without overstating the evidence.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "jan pi lawa esun li sitelen e ni: tenpo ni la jan li esun e lipu mute. tenpo pini la lipu li mute lili. jan li kama tan lukin taso la jan lawa li nanpa ala e ona.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "jan wan pi pana pona li toki e ni: tenpo ni la jan li kama sona e tomo sin kepeken wawa lili. taso jan ante mute lili li ken ala lukin sona e sitelen sona. ona li wile e sitelen sona pi lukin pona lon tenpo kama.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Imagine someone says a clearer sign is unnecessary because the exchange count rose. Test whether that evidence actually addresses readability.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Tan lukin taso restricts the visitors’ purpose. The connective taso in the feedback introduces a contrast.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which reply deals with the objection?",
+            "choices": [
+              "The count proves fewer people could read the sign.",
+              "The count proves the room must be abandoned.",
+              "The exchange count increased, but it does not measure whether visitors could read the sign."
+            ],
+            "answer": 2,
+            "explanation": "Rising exchanges and difficulty reading the sign can coexist. The count measures a different outcome."
+          },
+          "practice": "Write a polite concession followed by a reason to run a small sign test. Say what result would make you change your mind."
+        }
+      ]
+    },
+    {
+      "title": "Advanced",
+      "level": "C1",
+      "lessons": [
+        {
+          "id": "path-clarify-an-ambiguous-description",
+          "name": "Clarify an ambiguous description",
+          "summary": "Use context to narrow down what a phrase refers to.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "jan li toki e ni: ilo suno li ike. mi sona ala e ni: ilo li pakala anu suno li wawa mute? mi wile e toki ante.",
+                  "Someone says that the light device is bad. I don’t know whether the device is broken or the light is too strong. I want a clearer explanation."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Ike can describe an evaluation without identifying its cause. Replace a vague single phrase with concrete alternatives under the same referent.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What is uncertain?",
+            "choices": [
+              "Whether the device exists",
+              "What exactly is wrong with the light",
+              "Whether the speaker can hear"
+            ],
+            "answer": 1,
+            "explanation": "The two readings concern a fault and excessive brightness."
+          },
+          "practice": "Rewrite ilo suno li ike for two specific situations. Add a third sentence that asks the speaker to clarify."
+        },
+        {
+          "id": "path-interpret-tawa-in-context",
+          "name": "Interpret tawa in context",
+          "summary": "Distinguish physical direction from a person’s point of view.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "jan li tawa mi. ona li toki e ni: tawa mi la nasin ni li pona. taso mi wile sona e pilin sina.",
+                  "Someone moves toward me. They say: “In my view this method is good. But I want to know how you feel.”"
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "In the opening sentence tawa is movement directed toward mi. Inside the quotation, tawa mi la places an opinion within the quoted speaker’s frame. Track which person mi refers to after the speech begins.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Whose point of view frames nasin ni li pona?",
+            "choices": [
+              "The quoted speaker’s",
+              "The person addressed by sina",
+              "Nobody’s in particular"
+            ],
+            "answer": 0,
+            "explanation": "Tawa mi la belongs to the person speaking in the quote."
+          },
+          "practice": "Write two brief sentences with tawa that keep physical movement and opinion unmistakable. Then retell both in reported form."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "C1",
+      "lessons": [
+        {
+          "id": "path-practice-preserve-attribution",
+          "name": "Keep claims attached to their sources",
+          "summary": "Distinguish information in a record from a person’s observation.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "jan pi lawa esun li sitelen e ni: tenpo ni la jan li esun e lipu mute. tenpo pini la lipu li mute lili. jan li kama tan lukin taso la jan lawa li nanpa ala e ona.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "jan wan pi pana pona li toki e ni: tenpo ni la jan li kama sona e tomo sin kepeken wawa lili. taso jan ante mute lili li ken ala lukin sona e sitelen sona. ona li wile e sitelen sona pi lukin pona lon tenpo kama.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Trace each claim to the organizers or the volunteer. Identify where the language formally introduces reported speech or uses a phrase equivalent to “according to.”",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Tan lukin taso restricts the visitors’ purpose. The connective taso in the feedback introduces a contrast.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which claim is attributed to the volunteer?",
+            "choices": [
+              "More books were exchanged.",
+              "Some visitors could not read the sign.",
+              "Visitors who only looked were omitted from the count."
+            ],
+            "answer": 1,
+            "explanation": "The second source gives the volunteer’s observations. The organizers provide the count and its limit."
+          },
+          "practice": "Write a two-sentence briefing with a distinct attribution for each source. Then rewrite it as an email without changing who said what."
+        },
+        {
+          "id": "path-practice-detect-an-inference-gap",
+          "name": "Detect a gap between evidence and a claim",
+          "summary": "Identify the evidence required to say whether more people attended.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "jan pi lawa esun li sitelen e ni: tenpo ni la jan li esun e lipu mute. tenpo pini la lipu li mute lili. jan li kama tan lukin taso la jan lawa li nanpa ala e ona.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "jan wan pi pana pona li toki e ni: tenpo ni la jan li kama sona e tomo sin kepeken wawa lili. taso jan ante mute lili li ken ala lukin sona e sitelen sona. ona li wile e sitelen sona pi lukin pona lon tenpo kama.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Separate the unit being counted from the population being discussed. Decide whether both the count and the testimony answer the question of overall attendance.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Tan lukin taso restricts the visitors’ purpose. The connective taso in the feedback introduces a contrast.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What can the sources establish about overall attendance?",
+            "choices": [
+              "They give no complete attendance count.",
+              "They show that every visitor exchanged a book.",
+              "They prove that fewer people came than before."
+            ],
+            "answer": 0,
+            "explanation": "The count covers exchanged books, and the volunteer reports a problem with the sign. Neither gives total attendance."
+          },
+          "practice": "Draft a brief note that gives a supported result, an uncertain finding, and the evidence you would need to resolve it."
+        },
+        {
+          "id": "path-practice-edit-an-overstated-headline",
+          "name": "Edit an overstated headline",
+          "summary": "Make a headline accurate without burying the main result.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "jan pi lawa esun li sitelen e ni: tenpo ni la jan li esun e lipu mute. tenpo pini la lipu li mute lili. jan li kama tan lukin taso la jan lawa li nanpa ala e ona.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Test the headline “Record visitor turnout at the library” against the report. Look for the comparative phrase and the category it describes.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Tan lukin taso restricts the visitors’ purpose. The connective taso in the feedback introduces a contrast.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which rewrite keeps the reported comparison?",
+            "choices": [
+              "More books exchanged at the library event",
+              "All library visitors took part",
+              "No attendance changes this time"
+            ],
+            "answer": 0,
+            "explanation": "The original comparison is between numbers of exchanged books. The headline can state that clearly without claiming a turnout record."
+          },
+          "practice": "Write an accurate headline and a one-sentence caption that identifies the count’s limitation. Then make a version suitable for the organizers’ newsletter."
+        }
+      ]
+    },
+    {
+      "title": "Proficiency",
+      "level": "C2",
+      "lessons": [
+        {
+          "id": "path-mediate-a-shared-space-discussion",
+          "name": "Mediate a discussion using a small vocabulary",
+          "summary": "Preserve two kinds of access and make referents explicit for different audiences.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "jan wan li toki e ni: lupa li open la jan mute li ken kama. taso jan pi sona ala li ken ala lukin e nasin tawa lupa.",
+                  "One person says a lot of people can come if the gate is open. But newcomers cannot identify the way to it."
+                ],
+                [
+                  "jan ante li toki e ni: mi ken sitelen e nasin. taso jan pi lukin ala li wile e nasin ante pi sona.",
+                  "Another person says we can provide a written route. But someone who cannot see needs another way to get the information."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "The first account separates physical entry from finding the entrance. The second separates written information from other ways to share it. Use explicit nouns and more than one clause when the referent could be lost.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which response covers both issues?",
+            "choices": [
+              "Open the gate and assume everyone will find it.",
+              "Make the route clear and offer more than one way to get directions.",
+              "Use a single opaque compound for every problem."
+            ],
+            "answer": 1,
+            "explanation": "The sources identify separate barriers that need separate remedies."
+          },
+          "practice": "Summarize both accounts in Toki Pona, then write a visitor-facing instruction. Check whether the listener can identify the gate, the route, and a way to ask for help."
+        },
+        {
+          "id": "path-mediate-the-meanings-of-free-access",
+          "name": "Mediate two meanings of free access",
+          "summary": "Use separate clauses and concrete criteria to avoid ambiguity in a short public notice.",
+          "sections": [
+            {
+              "title": "Reading",
+              "text": "",
+              "examples": [
+                [
+                  "jan wan li toki e ni: jan li ken kama lon tomo. ona li wile ala pana e mani. ni la mi toki e ni: tomo li pona tawa jan mute.",
+                  "One person says people can come to the room without paying. That is why they say the room serves many people."
+                ],
+                [
+                  "jan ante li toki e ni: mi wile pana ala e mani. taso mi ken kama lon tenpo lili taso. mi wile sona e tenpo open.",
+                  "Another person says they do not want to pay, but can only come at certain times and need to know when the room is open."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Both accounts touch the cost of entering, while the second adds a separate time constraint. Use one clause for cost and another for hours. A broad label may be easy to remember, but the concrete clauses are easier to act on.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What two things belong in a usable notice?",
+            "choices": [
+              "Only the fact that people may enter",
+              "The absence of a fee and the hours people can come",
+              "An unsupported promise that it is open every day"
+            ],
+            "answer": 1,
+            "explanation": "Both cost and timing affect whether a reader can use the place."
+          },
+          "practice": "Write a short Toki Pona notice with a clear fee statement and a separate opening-time statement. Then write an explanation for a learner who reads free as freedom of entry only."
+        }
+      ]
+    },
+    {
+      "title": "Applied practice",
+      "level": "C2",
+      "lessons": [
+        {
+          "id": "path-practice-synthesize-a-decision-note",
+          "name": "Synthesize evidence for a decision",
+          "summary": "Write a recommendation with sources, limits, and a follow-up measure.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "jan pi lawa esun li sitelen e ni: tenpo ni la jan li esun e lipu mute. tenpo pini la lipu li mute lili. jan li kama tan lukin taso la jan lawa li nanpa ala e ona.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "jan wan pi pana pona li toki e ni: tenpo ni la jan li kama sona e tomo sin kepeken wawa lili. taso jan ante mute lili li ken ala lukin sona e sitelen sona. ona li wile e sitelen sona pi lukin pona lon tenpo kama.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Start with what the count establishes, add the volunteer’s observations separately, then recommend a test. Make clear which decision can be taken before the next event and what would need later evidence.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Tan lukin taso restricts the visitors’ purpose. The connective taso in the feedback introduces a contrast.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which brief supports a decision while respecting both sources?",
+            "choices": [
+              "Attendance rose because the new room was universally easier to find.",
+              "The exchange failed because nobody could read the sign.",
+              "More books were exchanged. Test clearer signs and count arrivals separately next time."
+            ],
+            "answer": 2,
+            "explanation": "A limited test can respond to the feedback. Counting arrivals separately would answer the attendance question."
+          },
+          "practice": "Write a decision note of 100–150 words for organizers. Include two pieces of evidence, one unresolved question, and one test with a success criterion."
+        },
+        {
+          "id": "path-practice-write-for-two-audiences",
+          "name": "Write for two audiences from the same record",
+          "summary": "Adapt register and detail while keeping the findings consistent.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "jan pi lawa esun li sitelen e ni: tenpo ni la jan li esun e lipu mute. tenpo pini la lipu li mute lili. jan li kama tan lukin taso la jan lawa li nanpa ala e ona.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "jan wan pi pana pona li toki e ni: tenpo ni la jan li kama sona e tomo sin kepeken wawa lili. taso jan ante mute lili li ken ala lukin sona e sitelen sona. ona li wile e sitelen sona pi lukin pona lon tenpo kama.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Write separately for the event committee and for future visitors. The committee needs the evidence and its limits. Visitors need an action they can take or an expectation they can rely on.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Tan lukin taso restricts the visitors’ purpose. The connective taso in the feedback introduces a contrast.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "Which point can appear accurately in both versions?",
+            "choices": [
+              "The new sign has already been installed.",
+              "The team received a suggestion for a clearer sign.",
+              "The report proves every visitor found the room."
+            ],
+            "answer": 1,
+            "explanation": "A clearer sign is proposed. Neither passage says it has been installed or confirms every visitor’s experience."
+          },
+          "practice": "Draft a formal committee note and a public message. Compare them line by line to check that every statement about what has happened remains consistent."
+        },
+        {
+          "id": "path-practice-revise-a-misleading-summary",
+          "name": "Revise a misleading summary",
+          "summary": "Edit a short summary that overstates both the numbers and the feedback.",
+          "sections": [
+            {
+              "title": "Organizers’ account",
+              "text": "",
+              "examples": [
+                [
+                  "jan pi lawa esun li sitelen e ni: tenpo ni la jan li esun e lipu mute. tenpo pini la lipu li mute lili. jan li kama tan lukin taso la jan lawa li nanpa ala e ona.",
+                  "The organizers recorded more books exchanged this time. They did not count the people who came just to look."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "Volunteer’s feedback",
+              "text": "",
+              "examples": [
+                [
+                  "jan wan pi pana pona li toki e ni: tenpo ni la jan li kama sona e tomo sin kepeken wawa lili. taso jan ante mute lili li ken ala lukin sona e sitelen sona. ona li wile e sitelen sona pi lukin pona lon tenpo kama.",
+                  "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time."
+                ]
+              ],
+              "passage": true
+            },
+            {
+              "title": "What to notice",
+              "text": "Review this draft: “More people came, and everyone found the room easily.” Identify the two changes of scope, then determine which details can be retained in a translation.",
+              "examples": []
+            },
+            {
+              "title": "Language notes",
+              "text": "Tan lukin taso restricts the visitors’ purpose. The connective taso in the feedback introduces a contrast.",
+              "examples": []
+            }
+          ],
+          "check": {
+            "prompt": "What are the two overstatements?",
+            "choices": [
+              "It gives too much detail about the weather and the start time.",
+              "The draft converts books into people and a volunteer’s observation into a claim about everyone.",
+              "It repeats the exact units and attribution of both sources."
+            ],
+            "answer": 1,
+            "explanation": "Neither passage supplies those broad visitor claims. The counts and the feedback should remain distinct."
+          },
+          "practice": "Rewrite the two claims as an accurate brief. Add a translator’s note explaining exactly which words in your draft make the scope clear."
+        }
+      ]
+    }
+  ],
+  "study": [
+    {
+      "id": "guide-toki-pona-guide-to-reading-a-notice",
+      "title": "Read a short notice in Toki Pona",
+      "summary": "Find the time, place, and exception before checking the full translation.",
+      "minutes": 5,
+      "lesson": "path-practice-read-a-changed-venue",
+      "sections": [
+        [
+          "Find the detail you came for",
+          "Hide the English line below and skim the notice. Write the time and destination as separate notes. Underline the phrase that explains why the other meeting spot is closed."
+        ],
+        [
+          "Notice to annotate",
+          "The book exchange will take place at eleven at the library. The outdoor meeting place is closed because of the rain.",
+          "lon tenpo nanpa 11 la jan li esun e lipu lon tomo lipu. telo li kama tan sewi la ma kulupu lon insa ala li pini."
+        ],
+        [
+          "Check one word in context",
+          "Look up “tomo lipu” and compare its entry with the way it appears in the notice. Record the complete place phrase. If the form differs, copy both forms onto the same card."
+        ],
+        [
+          "Test yourself with a new plan",
+          "Change the hour and the place. Write your own notice and give it to a partner. Ask them when and where to go and which place to avoid. Check whether they can answer without translating everything."
+        ]
+      ]
+    },
+    {
+      "id": "guide-toki-pona-guide-to-giving-a-useful-reply",
+      "title": "Write a useful reply in Toki Pona",
+      "summary": "Practice answering a request while preserving its timing and practical details.",
+      "minutes": 5,
+      "lesson": "path-practice-ask-about-a-late-arrival",
+      "sections": [
+        [
+          "Read the visitor’s message",
+          "I can come at eleven, but my friend will arrive later. Can we leave our books at the desk after the exchange?",
+          "mi ken kama lon tenpo nanpa 11. taso jan pona mi li kama lon tenpo kama. esun li pini la mi mute li ken awen e lipu mi mute lon supa anu seme?"
+        ],
+        [
+          "Split the message into two jobs",
+          "Circle what the visitor has already told you about the two arrivals. Underline the question about leaving books. Read it as a request for permission. Plan a reply that directly answers it."
+        ],
+        [
+          "Change how you address the reader",
+          "Write an affirmative response to a friend and a polite refusal from the front desk. Give a brief reason and an alternative in the refusal. Keep the timing consistent in both answers."
+        ],
+        [
+          "Check with a new reader",
+          "Remove the original message and give someone just your reply. Ask them what action they should take. If their answer is uncertain, revise the instruction or the time reference."
+        ]
+      ]
+    },
+    {
+      "id": "guide-toki-pona-guide-to-verb-retrieval",
+      "title": "Retrieve verb forms in Toki Pona",
+      "summary": "Learn a contrast from the trainer, then use both forms in short sentences.",
+      "minutes": 5,
+      "lesson": "path-retell-a-missing-thing",
+      "sections": [
+        [
+          "Start with a single verb",
+          "Filter the trainer to “moku.” Begin with “I do this,” then switch to “They do this.” Read the full prompt each time. Say who or what the form represents before answering."
+        ],
+        [
+          "Put the forms side by side",
+          "Use “mi moku” for “moku” in the first prompt and “ona li moku” for “moku” in the second. Underline the part that changes. If the main verb stays the same, identify the subject, marker, or auxiliary that supplies the difference."
+        ],
+        [
+          "Try the contrast in context",
+          "Write two short sentences that make the contrast useful. Ask someone to read one English gloss and try to say or write the course-language version from memory. Check it against the trainer before switching verbs."
+        ]
+      ]
+    },
+    {
+      "id": "guide-toki-pona-guide-to-summarizing-evidence",
+      "title": "Summarize two sources in Toki Pona",
+      "summary": "Write a short summary that keeps a count, an observation, and an open question distinct.",
+      "minutes": 5,
+      "lesson": "path-practice-synthesize-a-decision-note",
+      "sections": [
+        [
+          "What the organizers recorded",
+          "The organizers recorded more books exchanged this time. They did not count the people who came just to look.",
+          "jan pi lawa esun li sitelen e ni: tenpo ni la jan li esun e lipu mute. tenpo pini la lipu li mute lili. jan li kama tan lukin taso la jan lawa li nanpa ala e ona."
+        ],
+        [
+          "What the volunteer observed",
+          "A volunteer says the new room was easier to find, but some visitors could not read the sign. She suggests a clearer sign next time.",
+          "jan wan pi pana pona li toki e ni: tenpo ni la jan li kama sona e tomo sin kepeken wawa lili. taso jan ante mute lili li ken ala lukin sona e sitelen sona. ona li wile e sitelen sona pi lukin pona lon tenpo kama."
+        ],
+        [
+          "Name the thing being counted",
+          "Write the unit of the first account and identify the group that was omitted. In a second column record the volunteer’s observations and suggestion. Mark which details can be attributed to one source only."
+        ],
+        [
+          "Write for someone deciding what to do",
+          "Draft two sentences that report the findings and one that recommends a reversible test. Keep the suggestion for a clearer sign distinct from what has already happened. Give one question for people who were left out of the records."
+        ]
+      ]
+    }
+  ],
+  "trainer": {
+    "language": "tok",
+    "subjectLabels": {
+      "1": ""
+    },
+    "formLabels": {
+      "first": "I do this",
+      "third": "They do this",
+      "negative": "I do not do this",
+      "desire": "I want to do this"
+    },
+    "characters": [],
+    "verbs": [
+      {
+        "infinitive": "moku",
+        "conjugations": {
+          "first": {
+            "1": "mi moku"
+          },
+          "third": {
+            "1": "ona li moku"
+          },
+          "negative": {
+            "1": "mi moku ala"
+          },
+          "desire": {
+            "1": "mi wile moku"
+          }
+        }
+      },
+      {
+        "infinitive": "lape",
+        "conjugations": {
+          "first": {
+            "1": "mi lape"
+          },
+          "third": {
+            "1": "ona li lape"
+          },
+          "negative": {
+            "1": "mi lape ala"
+          },
+          "desire": {
+            "1": "mi wile lape"
+          }
+        }
+      },
+      {
+        "infinitive": "lukin",
+        "conjugations": {
+          "first": {
+            "1": "mi lukin"
+          },
+          "third": {
+            "1": "ona li lukin"
+          },
+          "negative": {
+            "1": "mi lukin ala"
+          },
+          "desire": {
+            "1": "mi wile lukin"
+          }
+        }
+      },
+      {
+        "infinitive": "toki",
+        "conjugations": {
+          "first": {
+            "1": "mi toki"
+          },
+          "third": {
+            "1": "ona li toki"
+          },
+          "negative": {
+            "1": "mi toki ala"
+          },
+          "desire": {
+            "1": "mi wile toki"
+          }
+        }
+      },
+      {
+        "infinitive": "pali",
+        "conjugations": {
+          "first": {
+            "1": "mi pali"
+          },
+          "third": {
+            "1": "ona li pali"
+          },
+          "negative": {
+            "1": "mi pali ala"
+          },
+          "desire": {
+            "1": "mi wile pali"
+          }
+        }
+      },
+      {
+        "infinitive": "tawa",
+        "conjugations": {
+          "first": {
+            "1": "mi tawa"
+          },
+          "third": {
+            "1": "ona li tawa"
+          },
+          "negative": {
+            "1": "mi tawa ala"
+          },
+          "desire": {
+            "1": "mi wile tawa"
+          }
+        }
+      },
+      {
+        "infinitive": "kama",
+        "conjugations": {
+          "first": {
+            "1": "mi kama"
+          },
+          "third": {
+            "1": "ona li kama"
+          },
+          "negative": {
+            "1": "mi kama ala"
+          },
+          "desire": {
+            "1": "mi wile kama"
+          }
+        }
+      },
+      {
+        "infinitive": "musi",
+        "conjugations": {
+          "first": {
+            "1": "mi musi"
+          },
+          "third": {
+            "1": "ona li musi"
+          },
+          "negative": {
+            "1": "mi musi ala"
+          },
+          "desire": {
+            "1": "mi wile musi"
+          }
+        }
+      },
+      {
+        "infinitive": "awen",
+        "conjugations": {
+          "first": {
+            "1": "mi awen"
+          },
+          "third": {
+            "1": "ona li awen"
+          },
+          "negative": {
+            "1": "mi awen ala"
+          },
+          "desire": {
+            "1": "mi wile awen"
+          }
+        }
+      },
+      {
+        "infinitive": "pana",
+        "conjugations": {
+          "first": {
+            "1": "mi pana"
+          },
+          "third": {
+            "1": "ona li pana"
+          },
+          "negative": {
+            "1": "mi pana ala"
+          },
+          "desire": {
+            "1": "mi wile pana"
+          }
+        }
+      },
+      {
+        "infinitive": "kute",
+        "conjugations": {
+          "first": {
+            "1": "mi kute"
+          },
+          "third": {
+            "1": "ona li kute"
+          },
+          "negative": {
+            "1": "mi kute ala"
+          },
+          "desire": {
+            "1": "mi wile kute"
+          }
+        }
+      },
+      {
+        "infinitive": "alasa",
+        "conjugations": {
+          "first": {
+            "1": "mi alasa"
+          },
+          "third": {
+            "1": "ona li alasa"
+          },
+          "negative": {
+            "1": "mi alasa ala"
+          },
+          "desire": {
+            "1": "mi wile alasa"
+          }
+        }
+      }
+    ],
+    "description": "Write the whole sentence with its subject. Practice omitting li after bare mi and keeping li after ona."
+  }
+}

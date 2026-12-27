@@ -1,3 +1,4 @@
+import { loadCourse } from './courses.js';
 import {
   activity, awardAttempt, dayFor, readSettings, validateAttempt, validateBookmark,
   validateGrammar, validateReading,
@@ -15,7 +16,17 @@ function summarize({ settings, attempts, bookmarks, readings, grammar }, today) 
   const totals = {};
   let todayLessons = 0;
   const mistakes = new Map();
+  const paths = {};
+  const passed = new Set();
   for (const attempt of attempts) {
+    if (attempt.mode === 'lesson') {
+      const path = paths[attempt.course] ??= { last: attempt.lesson, completed: 0 };
+      const key = attempt.course + '/' + attempt.lesson;
+      if (attempt.xp && !passed.has(key)) {
+        passed.add(key);
+        path.completed++;
+      }
+    }
     if (attempt.xp > 0) {
       totals[attempt.day] = (totals[attempt.day] || 0) + attempt.xp;
       if (attempt.day === today && attempt.mode === 'lesson') todayLessons++;
@@ -26,7 +37,7 @@ function summarize({ settings, attempts, bookmarks, readings, grammar }, today) 
     }
   }
   return {
-    ...settings, ...activity(totals, today), todayLessons,
+    ...settings, ...activity(totals, today), todayLessons, paths,
     completed: completedLessons(attempts, course),
     bookmarks: bookmarks[course] || [],
     readStories: readings[course] || [],
@@ -53,6 +64,7 @@ export async function requestLocal(storage, timeZone, route, body, now) {
   const today = dayFor(timeZone, now);
   if (route === 'state') return summarize(progress, today);
 
+  await loadCourse(route === 'bookmark' ? progress.settings.course : body?.course);
   let result;
   switch (route) {
     case 'settings':
